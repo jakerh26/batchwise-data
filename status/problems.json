@@ -1,0 +1,30 @@
+{
+ "generated_at": "2026-12-12T20:15:08+00:00",
+ "count": 4,
+ "problems": [
+  {
+   "kind": "job-note",
+   "name": "prices",
+   "what": "Price averages: CT, MA, CA, MI, MT",
+   "detail": "MI: 2026-10 report posted; prices couldn't be read"
+  },
+  {
+   "kind": "price",
+   "name": "OH",
+   "what": "Ohio price averages",
+   "detail": "weekly figures; newest is 2026-10-10, older than the state normally takes to post"
+  },
+  {
+   "kind": "recalls",
+   "name": "ak-amco-news",
+   "what": "AK recall page",
+   "detail": "couldn't be read on 2026-12-12: https://www.commerce.alaska.gov/web/amco: HTTPError: HTTP Error 403: Forbidden; https://www.commerce.alaska.gov/web/amco/ArchivedHeadlines: HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "kind": "recalls",
+   "name": "md-mca-bulletins",
+   "what": "MD recall page",
+   "detail": "couldn't be read on 2026-12-12: https://content.govdelivery.com/accounts/MDATCC/bulletins: HTTPError: HTTP Error 404: Not Found; https://content.govdelivery.com/accounts/MDMMCC/bulletins: HTTPError: HTTP Error 404: Not Found"
+  }
+ ]
+}
