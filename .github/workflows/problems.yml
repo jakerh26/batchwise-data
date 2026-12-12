@@ -1,0 +1,32 @@
+# Copies the server's daily problems list into status/problems.json for the morning auto-fixer.
+# Runs at 12:15 UTC (7:15 Eastern in winter, 8:15 in summer): after the 05:30 data run, before the 8:38 fixer.
+# Uses GitHub's own job token, so no key has to be set anywhere.
+name: Problems list
+on:
+  schedule:
+    - cron: "15 12 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the list from the server
+        run: |
+          for i in 1 2 3 4 5; do
+            curl -fsS --max-time 90 https://batchwise-api.onrender.com/status/problems -o new.json && break
+            sleep 60
+          done
+          python3 -c "import json; d=json.load(open('new.json')); assert 'generated_at' in d and 'problems' in d; print(d['count'], 'problems')"
+          mkdir -p status
+          python3 -c "import json; json.dump(json.load(open('new.json')), open('status/problems.json','w'), indent=1)"
+          rm new.json
+      - name: Save it
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add status/problems.json
+          git diff --cached --quiet || git commit -m "Problems list $(date -u +%F)"
+          git push
