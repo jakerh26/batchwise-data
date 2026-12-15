@@ -1,30 +1,18 @@
 {
- "generated_at": "2026-12-15T10:02:01+00:00",
- "count": 4,
+ "generated_at": "2026-12-15T13:39:12+00:00",
+ "count": 2,
  "problems": [
-  {
-   "kind": "job",
-   "name": "shipped-lists",
-   "what": "shipped-lists",
-   "detail": "daily job overdue; last success never"
-  },
-  {
-   "kind": "job-note",
-   "name": "prices",
-   "what": "Price averages: CT, MA, CA, MI, MT",
-   "detail": "MI: 2026-10 report posted; prices couldn't be read"
-  },
   {
    "kind": "price",
    "name": "OH",
    "what": "Ohio price averages",
-   "detail": "weekly figures; newest is 2026-10-10, older than the state normally takes to post"
+   "detail": "weekly figures; newest is 2026-11-21, older than the state normally takes to post"
   },
   {
    "kind": "recalls",
    "name": "ak-amco-news",
    "what": "AK recall page",
-   "detail": "couldn't be read on 2026-12-14: https://www.commerce.alaska.gov/web/amco: HTTPError: HTTP Error 403: Forbidden; https://www.commerce.alaska.gov/web/amco/ArchivedHeadlines: HTTPError: HTTP Error 403: Forbidden"
+   "detail": "couldn't be read on 2026-12-15: https://www.commerce.alaska.gov/web/amco: HTTPError: HTTP Error 403: Forbidden; https://www.commerce.alaska.gov/web/amco/ArchivedHeadlines: HTTPError: HTTP Error 403: Forbidden"
   }
  ]
 }
