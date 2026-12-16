@@ -1,7 +1,25 @@
 {
- "generated_at": "2026-12-16T05:55:05+00:00",
- "count": 2,
+ "generated_at": "2026-12-16T21:00:27+00:00",
+ "count": 5,
  "problems": [
+  {
+   "kind": "job-note",
+   "name": "ct-registry",
+   "what": "Connecticut products",
+   "detail": "HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "kind": "job-note",
+   "name": "prices",
+   "what": "Price averages: CT, MA, CA, MI, MT",
+   "detail": "CT: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "kind": "job-note",
+   "name": "ohio-prices",
+   "what": "Ohio price averages",
+   "detail": "ValueError: the By The Numbers PDF the server downloaded still shows 2026-11-15 to 2026-11-21"
+  },
   {
    "kind": "price",
    "name": "OH",
@@ -12,7 +30,7 @@
    "kind": "recalls",
    "name": "ak-amco-news",
    "what": "AK recall page",
-   "detail": "couldn't be read on 2026-12-15: https://www.commerce.alaska.gov/web/amco: HTTPError: HTTP Error 403: Forbidden; https://www.commerce.alaska.gov/web/amco/ArchivedHeadlines: HTTPError: HTTP Error 403: Forbidden"
+   "detail": "couldn't be read on 2026-12-16: https://www.commerce.alaska.gov/web/amco: HTTPError: HTTP Error 403: Forbidden; https://www.commerce.alaska.gov/web/amco/ArchivedHeadlines: HTTPError: HTTP Error 403: Forbidden"
   }
  ]
 }
