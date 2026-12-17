@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:00:27+00:00",
+ "generated_at": "2026-12-17T13:39:03+00:00",
  "count": 5,
  "problems": [
   {
@@ -30,7 +30,7 @@
    "kind": "recalls",
    "name": "ak-amco-news",
    "what": "AK recall page",
-   "detail": "couldn't be read on 2026-12-16: https://www.commerce.alaska.gov/web/amco: HTTPError: HTTP Error 403: Forbidden; https://www.commerce.alaska.gov/web/amco/ArchivedHeadlines: HTTPError: HTTP Error 403: Forbidden"
+   "detail": "couldn't be read on 2026-12-17: https://www.commerce.alaska.gov/web/amco: HTTPError: HTTP Error 403: Forbidden; https://www.commerce.alaska.gov/web/amco/ArchivedHeadlines: HTTPError: HTTP Error 403: Forbidden"
   }
  ]
 }
