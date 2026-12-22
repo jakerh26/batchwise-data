@@ -7,6 +7,10 @@ on:
   schedule:
     - cron: "15 12 * * *"
   workflow_dispatch:
+    inputs:
+      days:
+        description: How far back the recall list goes
+        default: "30"
 permissions:
   contents: write
 jobs:
@@ -27,21 +31,26 @@ jobs:
       - name: Fetch the recall page's list
         if: always()
         run: |
-          for i in 1 2 3 4 5; do
-            curl -fsS --max-time 90 "https://batchwise-api.onrender.com/feed?days=30&limit=100" -o feed.json && break
-            sleep 60
-          done
           python3 - <<'PY'
-          import datetime, json
-          d = json.load(open('feed.json'))
-          items = d['items'] if isinstance(d, dict) else d
-          assert isinstance(items, list)
-          recalls = [x for x in items if str(x.get('id', '')).startswith('r')]
-          json.dump({'generated_at': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'), 'count': len(recalls), 'recalls': recalls},
-                    open('status/recalls.json', 'w'), indent=1, ensure_ascii=False)
-          print(len(recalls), 'recalls')
+          import datetime, json, time, urllib.request
+          days = int("${{ inputs.days }}" or 30)
+          def get(before):
+              u = f"https://batchwise-api.onrender.com/feed?days={days}&limit=100" + (f"&before={before}" if before else "")
+              for i in range(5):
+                  try: return json.load(urllib.request.urlopen(u, timeout=90))
+                  except Exception as e: print(e); time.sleep(60)
+              raise SystemExit("the server didn't answer")
+          items, before = [], None
+          for _ in range(30):
+              d = get(before); items += d["items"]; before = d.get("next")
+              if not before: break
+          seen, recalls = set(), []
+          for x in items:
+              if x["id"].startswith("r") and x["id"] not in seen: seen.add(x["id"]); recalls.append(x)
+          json.dump({"generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "count": len(recalls), "recalls": recalls},
+                    open("status/recalls.json", "w"), indent=1, ensure_ascii=False)
+          print(len(recalls), "recalls")
           PY
-          rm feed.json
       - name: Save it
         if: always()
         run: |
