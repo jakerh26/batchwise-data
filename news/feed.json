@@ -24,7 +24,8 @@
    "image": "img/schedules-explained.jpg",
    "thumb": "img/schedules-explained-sq.jpg",
    "published_at": "2026-12-22T04:04:44+00:00",
-   "minutes": 2
+   "minutes": 2,
+   "importance": 4
   },
   {
    "id": "dea-judge-schedule-i",
@@ -52,7 +53,8 @@
    "related": [
     "schedules-explained",
     "hemp-ban"
-   ]
+   ],
+   "importance": 8
   },
   {
    "id": "maine-grove-cannabis-advisory",
@@ -85,7 +87,8 @@
     "ok-preroll-recalls-december",
     "or-recall",
     "guide-pesticide"
-   ]
+   ],
+   "importance": 7
   },
   {
    "id": "ok-preroll-recalls-december",
@@ -119,7 +122,8 @@
     "maine-grove-cannabis-advisory",
     "guide-pesticide",
     "or-recall"
-   ]
+   ],
+   "importance": 8
   },
   {
    "id": "guide-pesticide",
@@ -149,7 +153,8 @@
     "ok-preroll-recalls-december",
     "or-recall",
     "maine-grove-cannabis-advisory"
-   ]
+   ],
+   "importance": 3
   },
   {
    "id": "guide-potency",
@@ -177,7 +182,8 @@
    "first_edition": true,
    "related": [
     "guide-pesticide"
-   ]
+   ],
+   "importance": 3
   },
   {
    "id": "hemp-ban",
@@ -207,7 +213,8 @@
    "related": [
     "hemp-industry",
     "dea-judge-schedule-i"
-   ]
+   ],
+   "importance": 10
   },
   {
    "id": "hemp-industry",
@@ -231,7 +238,8 @@
    "first_edition": true,
    "related": [
     "hemp-ban"
-   ]
+   ],
+   "importance": 4
   },
   {
    "id": "school-vapes",
@@ -259,7 +267,8 @@
    "published_at": "2026-12-21T20:27:34+00:00",
    "minutes": 2,
    "first_edition": true,
-   "related": []
+   "related": [],
+   "importance": 6
   },
   {
    "id": "stress-study",
@@ -292,7 +301,8 @@
    "related": [
     "memory-study",
     "sex-study"
-   ]
+   ],
+   "importance": 6
   },
   {
    "id": "who-cannabis-smoke-cancer-rating",
@@ -319,7 +329,8 @@
    "published_at": "2026-12-21T20:27:35+00:00",
    "minutes": 2,
    "first_edition": true,
-   "related": []
+   "related": [],
+   "importance": 9
   },
   {
    "id": "or-recall",
@@ -348,7 +359,8 @@
     "ok-preroll-recalls-december",
     "guide-pesticide",
     "maine-grove-cannabis-advisory"
-   ]
+   ],
+   "importance": 7
   },
   {
    "id": "memory-study",
@@ -381,7 +393,8 @@
     "stress-study",
     "driving-study",
     "sex-study"
-   ]
+   ],
+   "importance": 5
   },
   {
    "id": "sex-study",
@@ -414,7 +427,8 @@
    "related": [
     "memory-study",
     "stress-study"
-   ]
+   ],
+   "importance": 5
   },
   {
    "id": "driving-study",
@@ -445,7 +459,8 @@
    "first_edition": true,
    "related": [
     "memory-study"
-   ]
+   ],
+   "importance": 7
   }
  ],
  "disclosure": "This is general information, not medical or legal advice. Stories are checked against the sources listed, but mistakes can happen and details can change. Confirm anything important, like a recall, with the original source before you act on it. TrueBud isn’t responsible for decisions made from this page."

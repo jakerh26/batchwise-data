@@ -93,6 +93,11 @@ giving each batch its own reason when the state gave one shared reason; naming a
 - `headline` up to 80 characters: specific and curious, and true with nothing hidden. `dek` up to 140: the second-best line.
 - Recalls also need `state` (two letters, like `OK`): the app puts them first for people in that state.
 - `tags` decide who the story is for and which topics it is under, so pick every tag that truly fits, usually 2 to 4.
+- `importance`, 1 to 10, decides what goes in everyone's weekly digest. Compare with the ratings already in `feed.json`, and rate what it
+  means for someone who buys cannabis legally, not how catchy it is:
+  **9-10** changes what is legal or safe for most of the country now. **7-8** a recall, a major federal decision that isn't final, a strong
+  health finding. **5-6** a solid study, or a law change in one state. **3-4** an explainer, or a reaction to bigger news. **1-2** nice to know.
+  If later news makes a story matter more or less: `publish.py rate ID N`.
 - `related` is the Suggested list at the bottom of the story. Read the headlines in `feed.json` and pick by hand, closest first, up to 5.
   The test: would someone who just finished *this* story want that one next, because it is about the **same subject** (the same law,
   the same kind of recall, the same question)? Sharing a tag, a section, a product type or the word "federal" is not enough. A pesticide

@@ -186,6 +186,7 @@ def check(s, cover, existing, today):
         need(len(r.get("seen", "")) >= 40, "cover_review.seen: what the reviewer, who hadn't read the story, said the picture shows")
         for q in REVIEW: need(r.get(q) is True, f"cover_review.{q} is not a yes: {REVIEW[q]}")
     # Suggested, at the bottom of the story: picked by hand, so it is really about the same thing
+    need(isinstance(s.get("importance"), int) and 1 <= s["importance"] <= 10, "importance: 1 to 10 (section 3 of NEWSROOM.md); it picks the weekly digest")
     rel = s.get("related"); need(isinstance(rel, list), "related: the ids of published stories about the same subject, closest first ([] if there are none)")
     if isinstance(rel, list): need(len(rel) <= RELATED and s["id"] not in rel and set(rel) <= {x["id"] for x in existing}, f"related: at most {RELATED} ids, all of them in feed.json")
     need(20 <= len(s["image_alt"]) <= 160, "image_alt: say what the picture shows")
@@ -221,6 +222,11 @@ def link(f, i, rel, first=False):
         if x["id"] in rel and i not in x.get("related", []): x["related"] = ([i] + x.get("related", []) if first else x.get("related", []) + [i])[:RELATED]
 
 
+def op_rate(f, today, i, n):                              # change a published story's importance: rate ID 1-10
+    next(x for x in f["stories"] if x["id"] == i)["importance"] = max(1, min(10, int(n)))
+    f["updated_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"); save("feed", f)
+
+
 def op_relate(f, today, i, *ids):                       # set a published story's suggested list: relate ID CLOSEST NEXT ...
     known = {x["id"] for x in f["stories"]}; bad = [x for x in (i, *ids) if x not in known]
     if bad: print("not in the feed:", *bad); return
@@ -252,7 +258,7 @@ def op_remove(f, today, i, why):
     f["stories"] = [{**x, "related": [y for y in x.get("related", []) if y != i]} for x in f["stories"] if x["id"] != i]; (ROOT / "stories" / f"{i}.json").unlink(missing_ok=True); f["updated_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"); save("feed", f); print("took down", i, "-", why)
 
 
-OPS = {"seen": op_seen, "problem": op_problem, "solved": op_solved, "told": op_told, "audited": op_audited, "remove": op_remove, "relate": op_relate}
+OPS = {"seen": op_seen, "problem": op_problem, "solved": op_solved, "told": op_told, "audited": op_audited, "remove": op_remove, "relate": op_relate, "rate": op_rate}
 
 
 def main(cmd, args):
