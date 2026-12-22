@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T01:41:53+00:00",
+ "updated_at": "2026-12-22T02:11:52+00:00",
  "stories": [
   {
    "id": "dea-judge-schedule-i",
@@ -24,6 +24,34 @@
    "published_at": "2026-12-21T20:27:35+00:00",
    "minutes": 2,
    "first_edition": true
+  },
+  {
+   "id": "maine-grove-cannabis-advisory",
+   "cat": "recalls",
+   "kind": "recall",
+   "date": "2026-12-17",
+   "source": "Maine Office of Cannabis Policy",
+   "url": "https://www.maine.gov/dafs/ocp/recalls/grove-cannabis-12-2026",
+   "state": "ME",
+   "tags": [
+    "mold",
+    "preroll",
+    "flower",
+    "medical",
+    "testing"
+   ],
+   "products": [
+    "preroll",
+    "flower"
+   ],
+   "headline": "Maine warns patients: these pre-rolls and flower had unsafe mold and bacteria",
+   "dek": "The state tested them after a patient reported getting sick from a pre-roll.",
+   "image_alt": "Three pre-rolls next to a lab dish with mold growing in it and a card that reads unsafe mold and bacteria",
+   "last_checked": "2026-12-21",
+   "image": "img/maine-grove-cannabis-advisory.jpg",
+   "thumb": "img/maine-grove-cannabis-advisory-sq.jpg",
+   "published_at": "2026-12-22T02:11:52+00:00",
+   "minutes": 2
   },
   {
    "id": "ok-preroll-recalls-december",
