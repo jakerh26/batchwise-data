@@ -1,6 +1,31 @@
 {
- "updated_at": "2026-12-22T02:11:52+00:00",
+ "updated_at": "2026-12-22T04:04:44+00:00",
  "stories": [
+  {
+   "id": "schedules-explained",
+   "cat": "laws",
+   "kind": "guide",
+   "background": true,
+   "date": "2026-12-21",
+   "source": "TrueBud",
+   "url": "",
+   "headline": "Schedule I or Schedule III? Marijuana is now in both",
+   "dek": "Here’s what each label means. Even in Schedule III, recreational weed would still be federally illegal.",
+   "tags": [
+    "federal",
+    "medical"
+   ],
+   "products": [],
+   "related": [
+    "dea-judge-schedule-i"
+   ],
+   "image_alt": "A printed page putting recreational marijuana in Schedule I and medical marijuana in Schedule III, beside two pre-rolls",
+   "last_checked": "2026-12-21",
+   "image": "img/schedules-explained.jpg",
+   "thumb": "img/schedules-explained-sq.jpg",
+   "published_at": "2026-12-22T04:04:44+00:00",
+   "minutes": 2
+  },
   {
    "id": "dea-judge-schedule-i",
    "cat": "laws",
@@ -25,6 +50,7 @@
    "minutes": 2,
    "first_edition": true,
    "related": [
+    "schedules-explained",
     "hemp-ban"
    ]
   },

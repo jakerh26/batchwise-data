@@ -1,0 +1,98 @@
+{
+ "id": "schedules-explained",
+ "cat": "laws",
+ "kind": "guide",
+ "background": true,
+ "date": "2026-12-21",
+ "source": "TrueBud",
+ "url": "",
+ "headline": "Schedule I or Schedule III? Marijuana is now in both",
+ "dek": "Here’s what each label means. Even in Schedule III, recreational weed would still be federally illegal.",
+ "short": [
+  "Schedule I is for drugs with no accepted medical use and a high potential for abuse.",
+  "Schedule III is for drugs with a moderate to low potential for dependence.",
+  "Even in Schedule III, recreational marijuana would still be illegal under federal law."
+ ],
+ "body": [
+  [
+   "p",
+   "The federal government sorts drugs into five groups called schedules. Where a drug lands depends on its accepted medical use and its potential for abuse or dependence."
+  ],
+  [
+   "h",
+   "What Schedule I means"
+  ],
+  [
+   "p",
+   "Schedule I is for drugs the government says have no currently accepted medical use and a high potential for abuse. Heroin and LSD are in this group."
+  ],
+  [
+   "h",
+   "What Schedule III means"
+  ],
+  [
+   "p",
+   "Schedule III is for drugs with a moderate to low potential for physical and psychological dependence. Ketamine and testosterone are in this group."
+  ],
+  [
+   "p",
+   "On April 23, the Justice Department moved some medical marijuana into this group. The order covers marijuana in FDA-approved drugs and marijuana under a state medical license."
+  ],
+  [
+   "stat",
+   "5 schedules",
+   "The number of federal drug groups. Marijuana is in two of them: I and III."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "For patients, the order accepts a state medical marijuana certification if it lists your name and address, names your practitioner, and is signed and dated the day it’s issued. Congress’s research service says the order appears to let patients possess it for medical use without a prescription that meets federal drug law."
+  ],
+  [
+   "p",
+   "For recreational marijuana, the research service says it would stay illegal under federal law even if all marijuana moved to Schedule III. Penalties for some offenses would be lower."
+  ]
+ ],
+ "callout": "On December 18, a DEA judge recommended against moving the rest of marijuana to Schedule III. That isn’t the final decision.",
+ "tags": [
+  "federal",
+  "medical"
+ ],
+ "products": [],
+ "related": [
+  "dea-judge-schedule-i"
+ ],
+ "image_alt": "A printed page putting recreational marijuana in Schedule I and medical marijuana in Schedule III, beside two pre-rolls",
+ "checked_against": [
+  "https://www.dea.gov/drug-information/drug-scheduling",
+  "https://www.everycrsreport.com/files/2026-04-30_LSB11424_bfe6e125eb125e81eded019ee56bf1eab502481f.html",
+  "https://natlawreview.com/article/not-so-fast-dea-judge-recommends-against-broader-marijuana-rescheduling-now-watch"
+ ],
+ "fact_review": {
+  "text": "c268b4d404b51d6e",
+  "pages_opened": [
+   "https://www.dea.gov/drug-information/drug-scheduling",
+   "https://www.everycrsreport.com/files/2026-04-30_LSB11424_bfe6e125eb125e81eded019ee56bf1eab502481f.html",
+   "https://natlawreview.com/article/not-so-fast-dea-judge-recommends-against-broader-marijuana-rescheduling-now-watch"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "590d06e67446212a",
+  "seen": "A printed card on a dark wood table listing recreational marijuana in Schedule I and medical marijuana in Schedule III, beside two pre-rolls. Fits a story on federal marijuana rescheduling. No mistakes; passes for a studio photo at feed size, narrowly.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-21",
+ "image": "img/schedules-explained.jpg",
+ "thumb": "img/schedules-explained-sq.jpg",
+ "published_at": "2026-12-22T04:04:44+00:00",
+ "minutes": 2
+}
