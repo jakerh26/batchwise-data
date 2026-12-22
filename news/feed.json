@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T01:18:14+00:00",
+ "updated_at": "2026-12-22T01:41:53+00:00",
  "stories": [
   {
    "id": "dea-judge-schedule-i",
@@ -24,6 +24,34 @@
    "published_at": "2026-12-21T20:27:35+00:00",
    "minutes": 2,
    "first_edition": true
+  },
+  {
+   "id": "ok-preroll-recalls-december",
+   "cat": "recalls",
+   "kind": "recall",
+   "date": "2026-12-16",
+   "source": "Oklahoma OMMA",
+   "url": "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products.html",
+   "replaces": [
+    "ok-recall"
+   ],
+   "similar_to": "ok-recall",
+   "headline": "Oklahoma has recalled 12 batches of pre-rolls since December 7",
+   "dek": "They passed their first lab tests, then failed a second check for pesticides, yeast or mold. Here’s every batch number.",
+   "tags": [
+    "pesticides",
+    "mold",
+    "preroll",
+    "testing"
+   ],
+   "products": [
+    "preroll"
+   ],
+   "image_alt": "A cardboard tray of eight brown-paper pre-rolls in front of a sign that says Recalled, pre-rolls, check your batch number",
+   "image": "img/ok-preroll-recalls-december.jpg",
+   "thumb": "img/ok-preroll-recalls-december-sq.jpg",
+   "published_at": "2026-12-22T01:41:53+00:00",
+   "minutes": 2
   },
   {
    "id": "guide-pesticide",
@@ -145,29 +173,6 @@
    "image_alt": "Three disposable THC vapes and a pencil on a school notebook",
    "image": "img/school-vapes.jpg",
    "thumb": "img/school-vapes-sq.jpg",
-   "published_at": "2026-12-21T20:27:34+00:00",
-   "minutes": 2,
-   "first_edition": true
-  },
-  {
-   "id": "ok-recall",
-   "cat": "recalls",
-   "kind": "recall",
-   "date": "2026-12-10",
-   "source": "Oklahoma OMMA",
-   "url": "https://oklahoma.gov/omma/about/news/2026/recall-issued-for-pre-rolls-processed-by-gd-cannabis-processing-llc-paaa-pqg6-pqlj.html",
-   "headline": "Check your pre-rolls: Oklahoma pulled a batch over pesticides",
-   "dek": "It made it to shelves. Then a retest found pesticide levels over the state limit.",
-   "tags": [
-    "pesticides",
-    "preroll"
-   ],
-   "products": [
-    "preroll"
-   ],
-   "image_alt": "Five brown-paper pre-rolls on a counter next to a red and white tag that says Recalled, do not use",
-   "image": "img/ok-recall.jpg",
-   "thumb": "img/ok-recall-sq.jpg",
    "published_at": "2026-12-21T20:27:34+00:00",
    "minutes": 2,
    "first_edition": true

@@ -1,0 +1,104 @@
+{
+ "id": "ok-preroll-recalls-december",
+ "cat": "recalls",
+ "kind": "recall",
+ "date": "2026-12-16",
+ "source": "Oklahoma OMMA",
+ "url": "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products.html",
+ "replaces": [
+  "ok-recall"
+ ],
+ "similar_to": "ok-recall",
+ "headline": "Oklahoma has recalled 12 batches of pre-rolls since December 7",
+ "dek": "They passed their first lab tests, then failed a second check for pesticides, yeast or mold. Here’s every batch number.",
+ "short": [
+  "Oklahoma recalled 12 pre-roll batches from seven companies between December 7 and 16.",
+  "They passed testing at first, then failed when the state had them retested.",
+  "Compare your batch number with the list. If it matches, don’t use it."
+ ],
+ "body": [
+  [
+   "p",
+   "If you have Oklahoma pre-rolls at home, find the batch number on the package before you light one."
+  ],
+  [
+   "p",
+   "The Oklahoma Medical Marijuana Authority posted nine pre-roll recalls from December 7 to December 16. Together they cover 12 batches from seven processors."
+  ],
+  [
+   "stat",
+   "12 batches",
+   "Pre-roll batches recalled in Oklahoma from December 7 to 16."
+  ],
+  [
+   "h",
+   "What went wrong"
+  ],
+  [
+   "p",
+   "All of them had passed the lab tests required before sale. The state then retested them in its routine random checks, and they came back over the legal limit for pesticides, yeast and mold, or both."
+  ],
+  [
+   "h",
+   "Recalled for pesticides"
+  ],
+  [
+   "p",
+   "Alora 1112: 1GP-I-BD-04 and 1GP-I-AF-01. White Rabbit Medicinals: tut2.1026. GD Cannabis Processing: P-GC-9162026. Oklafornia: B&C-10.19.26. Pristine and Green: 2610PGPRFPURSUR, 2609PGPRFGLICOB, 2610PGPRFPINJEL and 2610PGPRFTITSPR."
+  ],
+  [
+   "h",
+   "Recalled for yeast and mold"
+  ],
+  [
+   "p",
+   "Notum: 28PK-SG-1013. Pristine and Green: 2610PGPRFSLEPIE. Wild West: OZ-NIP-ICC-92326, which also failed for pesticides."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Match the whole batch number, not just the brand or strain. If yours is on the list, don’t use it. Throw it out or contact the dispensary that sold it."
+  ],
+  [
+   "p",
+   "If you already used some and feel unwell, the state says to contact a doctor and fill out its Health Impact Form. Stores can’t legally sell these batches now."
+  ]
+ ],
+ "callout": "The recall notices don’t say anyone got sick. They also don’t say how far over the limit each batch was. The state may add more, so check its recall page.",
+ "tags": [
+  "pesticides",
+  "mold",
+  "preroll",
+  "testing"
+ ],
+ "products": [
+  "preroll"
+ ],
+ "image_alt": "A cardboard tray of eight brown-paper pre-rolls in front of a sign that says Recalled, pre-rolls, check your batch number",
+ "checked_against": [
+  "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-december-7-2026.html",
+  "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-december-10-2026-paaa-n1q3-y3bd.html",
+  "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-december-10-2026-paaa-vjhf-wft7.html",
+  "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-december-15-2026-paaa-nyhw-pyv4.html",
+  "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-december-15-2026-paaa-ej15-owco.html",
+  "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-december-15-2026-paaa-ng8h-vh9n.html",
+  "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-december-15-2026-paaa-s4jq-k8e4.html",
+  "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-december-16-2026-PAAA-NG8H-VH9N.html"
+ ],
+ "cover_review": {
+  "file": "3a1d096cd35bbce9",
+  "seen": "Eight cannabis pre-rolls in a shallow tan tray on dark wood, with a card behind reading RECALLED, PRE-ROLLS, Check your batch number. Fits a pre-roll recall where buyers should check batch numbers.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "image": "img/ok-preroll-recalls-december.jpg",
+ "thumb": "img/ok-preroll-recalls-december-sq.jpg",
+ "published_at": "2026-12-22T01:41:53+00:00",
+ "minutes": 2
+}
