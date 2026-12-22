@@ -30,7 +30,7 @@ TAGS = {"pesticides", "preroll", "vape", "edible", "flower", "hemp", "stress", "
 PRODUCTS = {"preroll", "vape", "edible", "flower", "concentrate", "tincture", "topical"}
 EVIDENCE = {1: "lab or animal", 2: "observational", 3: "small human trial", 4: "randomized trial", 5: "review of many trials"}
 PER_DAY = 6         # ordinary stories a day at most, so quality stays high; recalls always go out
-RELATED = 5         # suggested stories kept per story; the app shows the first 3 it can
+RELATED = 5         # suggested stories kept per story; the app shows 3, these first
 BACKGROUND = 3      # background stories a day at most (section 1b), inside PER_DAY
 KEEP = 150          # stories in feed.json; older ones stay readable by link
 # never shipped: medical promises, selling, slang aimed at teens

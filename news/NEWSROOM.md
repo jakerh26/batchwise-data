@@ -96,7 +96,8 @@ giving each batch its own reason when the state gave one shared reason; naming a
 - `related` is the Suggested list at the bottom of the story. Read the headlines in `feed.json` and pick by hand, closest first, up to 5.
   The test: would someone who just finished *this* story want that one next, because it is about the **same subject** (the same law,
   the same kind of recall, the same question)? Sharing a tag, a section, a product type or the word "federal" is not enough. A pesticide
-  recall is never suggested on a law story. None that fit? `[]`: showing nothing beats showing something off topic. The app adds the link both ways.
+  recall is never suggested on a law story. None that fit? `[]`. The app always shows 3: your picks first, then the next most
+  related it can work out itself, so never add a loose match here to fill it up. The app adds the link both ways.
   Fix a published story's list with `publish.py relate ID CLOSEST NEXT ...`.
 - `short`: exactly 3 lines that would be enough on their own.
 - `body`: 90 to 330 words. Paragraphs up to 55 words. At least two `h` subheadings, one of them "What it means for you" or
