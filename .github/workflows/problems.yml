@@ -1,4 +1,5 @@
-# Copies the server's daily problems list into status/problems.json for the morning auto-fixer.
+# Copies two of the server's daily lists here: its problems (status/problems.json, for the morning auto-fixer) and the recall
+# page's newest recalls (status/recalls.json, for Daily News, so recalls are only ever checked once a day, by the server).
 # Runs at 12:15 UTC (7:15 Eastern in winter, 8:15 in summer): after the 05:30 data run, before the 8:38 fixer.
 # Uses GitHub's own job token, so no key has to be set anywhere.
 name: Problems list
@@ -23,10 +24,29 @@ jobs:
           mkdir -p status
           python3 -c "import json; json.dump(json.load(open('new.json')), open('status/problems.json','w'), indent=1)"
           rm new.json
+      - name: Fetch the recall page's list
+        if: always()
+        run: |
+          for i in 1 2 3 4 5; do
+            curl -fsS --max-time 90 "https://batchwise-api.onrender.com/feed?days=30&limit=100" -o feed.json && break
+            sleep 60
+          done
+          python3 - <<'PY'
+          import datetime, json
+          d = json.load(open('feed.json'))
+          items = d['items'] if isinstance(d, dict) else d
+          assert isinstance(items, list)
+          recalls = [x for x in items if str(x.get('id', '')).startswith('r')]
+          json.dump({'generated_at': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'), 'count': len(recalls), 'recalls': recalls},
+                    open('status/recalls.json', 'w'), indent=1, ensure_ascii=False)
+          print(len(recalls), 'recalls')
+          PY
+          rm feed.json
       - name: Save it
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add status/problems.json
-          git diff --cached --quiet || git commit -m "Problems list $(date -u +%F)"
-          git push
+          git add status
+          git diff --cached --quiet || git commit -m "Daily lists $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase && git push && break; sleep 5; done
