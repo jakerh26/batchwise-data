@@ -1,0 +1,83 @@
+{
+ "id": "who-cannabis-smoke-cancer-rating",
+ "cat": "health",
+ "kind": "news",
+ "date": "2026-12-04",
+ "source": "World Health Organization (IARC)",
+ "url": "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-cannabis-smoking/",
+ "checked_against": [
+  "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-cannabis-smoking/",
+  "https://medicalxpress.com/news/2026-12-carcinogenicity-cannabis.html"
+ ],
+ "headline": "Smoking weed just got a cancer rating. Here’s what it really means.",
+ "dek": "The WHO’s cancer agency calls it “probably carcinogenic.” That sounds scarier, and vaguer, than it is.",
+ "short": [
+  "The WHO’s cancer agency rated cannabis smoking “probably carcinogenic” on December 4.",
+  "The human evidence is limited, and it’s about testicular cancer.",
+  "The rating covers smoking only, not vapes or edibles."
+ ],
+ "body": [
+  [
+   "p",
+   "For the first time, the World Health Organization’s cancer agency has formally reviewed cannabis smoke. Its answer: it probably can cause cancer."
+  ],
+  [
+   "p",
+   "Twenty experts from 10 countries met in France in November to go through the research. They put cannabis smoking in Group 2A, the agency’s second-highest category."
+  ],
+  [
+   "stat",
+   "Group 2A",
+   "Probably carcinogenic. Red meat is in the same group. Tobacco smoke is one step higher, in Group 1."
+  ],
+  [
+   "h",
+   "What the evidence shows"
+  ],
+  [
+   "p",
+   "Studies in people gave limited evidence of a link to one cancer: testicular germ cell tumors. The stronger evidence was about how the smoke acts on cells in ways tied to cancer."
+  ],
+  [
+   "h",
+   "What the rating doesn’t tell you"
+  ],
+  [
+   "p",
+   "It says smoking cannabis can be a hazard. It doesn’t say how likely you are to get cancer, or how much smoking matters."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "The review looked at smoking only. Vapes and edibles weren’t rated, which isn’t the same as being cleared. If you mix cannabis with tobacco, that counts as Group 1."
+  ]
+ ],
+ "callout": "A hazard rating isn’t your personal risk. If you smoke often or notice a lump or other change, a doctor can help you think it through.",
+ "tags": [
+  "cancer",
+  "lungs",
+  "flower",
+  "preroll"
+ ],
+ "products": [
+  "preroll",
+  "flower"
+ ],
+ "image_alt": "A half-smoked brown-paper pre-roll lying in a black ashtray with flecks of ash",
+ "image": "img/who-cannabis-smoke-cancer-rating.jpg",
+ "thumb": "img/who-cannabis-smoke-cancer-rating-sq.jpg",
+ "published_at": "2026-12-21T20:27:35+00:00",
+ "minutes": 2,
+ "cover_review": {
+  "file": "e6cd3aa2b1cfcb77",
+  "seen": "A half-smoked brown-paper pre-roll lying in a black ashtray with flecks of ash. (First edition: checked by the maker and approved by Jake.)",
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true,
+  "obvious": true
+ }
+}

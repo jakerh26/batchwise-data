@@ -1,0 +1,71 @@
+{
+ "id": "ok-recall",
+ "cat": "recalls",
+ "kind": "recall",
+ "date": "2026-12-10",
+ "source": "Oklahoma OMMA",
+ "url": "https://oklahoma.gov/omma/about/news/2026/recall-issued-for-pre-rolls-processed-by-gd-cannabis-processing-llc-paaa-pqg6-pqlj.html",
+ "headline": "Check your pre-rolls: Oklahoma pulled a batch over pesticides",
+ "dek": "It made it to shelves. Then a retest found pesticide levels over the state limit.",
+ "short": [
+  "Oklahoma recalled pre-roll packages from batch P-GC-9162026.",
+  "They were processed by GD Cannabis Processing, LLC.",
+  "A retest found pesticides above the legal limit."
+ ],
+ "body": [
+  [
+   "p",
+   "If you buy pre-rolls in Oklahoma, take a quick look at your stash."
+  ],
+  [
+   "p",
+   "On December 10, the Oklahoma Medical Marijuana Authority recalled pre-roll packages from one production batch. The pre-rolls were processed by GD Cannabis Processing, LLC."
+  ],
+  [
+   "h",
+   "What went wrong"
+  ],
+  [
+   "p",
+   "When the products were tested again, they came back with pesticide levels above what Oklahoma allows. That was enough for the state to pull them."
+  ],
+  [
+   "stat",
+   "P-GC-9162026",
+   "The batch number to look for on the label."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Find the batch number on your package. If it matches, stop using it. The state’s notice lists every dispensary that had it, and those stores have to help with the recall."
+  ]
+ ],
+ "callout": "A recall means a product broke a testing rule. It doesn’t mean anyone got sick.",
+ "tags": [
+  "pesticides",
+  "preroll"
+ ],
+ "products": [
+  "preroll"
+ ],
+ "image_alt": "Five brown-paper pre-rolls on a counter next to a red and white tag that says Recalled, do not use",
+ "checked_against": [
+  "https://oklahoma.gov/omma/about/news/2026/recall-issued-for-pre-rolls-processed-by-gd-cannabis-processing-llc-paaa-pqg6-pqlj.html"
+ ],
+ "image": "img/ok-recall.jpg",
+ "thumb": "img/ok-recall-sq.jpg",
+ "published_at": "2026-12-21T20:27:34+00:00",
+ "minutes": 2,
+ "cover_review": {
+  "file": "bcfdf6d4ad84378b",
+  "seen": "Five brown-paper pre-rolls on a counter next to a red and white tag that says Recalled, do not use. (First edition: checked by the maker and approved by Jake.)",
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true,
+  "obvious": true
+ }
+}

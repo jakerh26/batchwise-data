@@ -1,0 +1,71 @@
+{
+ "id": "or-recall",
+ "cat": "recalls",
+ "kind": "recall",
+ "date": "2026-11-23",
+ "source": "Oregon OLCC",
+ "url": "https://www.oregon.gov/olcc/Pages/Cannabis-Recall-Pesticide-112026.aspx",
+ "headline": "It passed its first test. Then Oregon found a pesticide in it.",
+ "dek": "Extract products sold from June to November are being pulled, and the state wants to know how testing missed it.",
+ "short": [
+  "Oregon recalled products made with several batches of cannabis extract.",
+  "A retest found bifenthrin, a pesticide, after the batches first passed.",
+  "They were sold at recreational stores from June 16 to November 23."
+ ],
+ "body": [
+  [
+   "p",
+   "Oregon’s cannabis regulator says some extract got past the testing that should have caught it."
+  ],
+  [
+   "p",
+   "On November 23, the Oregon Liquor and Cannabis Commission recalled products made with several batches of cannabis extract. The batches passed their first tests. When they were retested, they contained the pesticide bifenthrin."
+  ],
+  [
+   "stat",
+   "5 months",
+   "How long the products were on sale, from June 16 to November 23."
+  ],
+  [
+   "h",
+   "The bigger question"
+  ],
+  [
+   "p",
+   "The commission opened an investigation into why the first tests didn’t flag the pesticide. In the meantime, the products shouldn’t be sold or used."
+  ],
+  [
+   "h",
+   "How to check yours"
+  ],
+  [
+   "p",
+   "Oregon labels list the product name, the maker, the lab that tested it, the test date and a unique ID. Compare those with the state’s recall bulletin."
+  ]
+ ],
+ "callout": "A passing test isn’t a guarantee. Retests and audits are how problems like this get caught.",
+ "tags": [
+  "pesticides",
+  "vape"
+ ],
+ "products": [
+  "vape"
+ ],
+ "image_alt": "Two matching vape cartridges, one on a card marked first test pass, one on a card marked second test fail",
+ "checked_against": [
+  "https://www.oregon.gov/olcc/Pages/Cannabis-Recall-Pesticide-112026.aspx"
+ ],
+ "image": "img/or-recall.jpg",
+ "thumb": "img/or-recall-sq.jpg",
+ "published_at": "2026-12-21T20:27:34+00:00",
+ "minutes": 2,
+ "cover_review": {
+  "file": "a5478a519cb5f035",
+  "seen": "Two matching vape cartridges, one on a card marked first test pass, one on a card marked second test fail. (First edition: looked over by the maker at full size, not by a separate blind reviewer.)",
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true,
+  "obvious": true
+ }
+}

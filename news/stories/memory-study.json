@@ -1,0 +1,80 @@
+{
+ "id": "memory-study",
+ "cat": "research",
+ "kind": "research",
+ "date": "2026-11-22",
+ "source": "Psychopharmacology",
+ "url": "https://www.psypost.org/low-dose-thc-makes-people-feel-high-without-relieving-distress-from-stressful-memories/",
+ "headline": "Low-dose THC got people high, not less stressed",
+ "dek": "5 or 10 mg didn’t take the sting out of reliving a stressful moment.",
+ "who": "36 occasional users",
+ "journal": "Psychopharmacology",
+ "design": "Randomized, double-blind, placebo-controlled study",
+ "ev": 3,
+ "short": [
+  "36 occasional users took a placebo, 5 mg or 10 mg THC capsule.",
+  "Then they rewatched clips of themselves in a stressful mock interview.",
+  "THC didn’t lower their distress."
+ ],
+ "body": [
+  [
+   "p",
+   "A lot of people reach for THC to take the edge off a bad memory. This study tested that idea on a small scale."
+  ],
+  [
+   "p",
+   "Thirty-six occasional users did a stressful mock job interview on camera. A week later, they took a capsule with no THC, 5 mg or 10 mg, then watched clips of their interview."
+  ],
+  [
+   "h",
+   "What happened"
+  ],
+  [
+   "p",
+   "Both doses made people feel high. Neither one lowered their distress, bad mood or body stress signs while watching. A week later, there was still no difference."
+  ],
+  [
+   "stat",
+   "0 difference",
+   "In distress between THC and placebo while people relived the stressful clips."
+  ],
+  [
+   "p",
+   "People who took 10 mg also liked the effects less than people who took placebo."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "If you use small doses of THC to calm upsetting memories, this study found no sign that it helps, and the researchers note higher doses can raise anxiety."
+  ]
+ ],
+ "callout": "The groups were small, and the stress was a staged interview, not a real trauma. Nobody in the study had PTSD or an anxiety disorder.",
+ "tags": [
+  "stress",
+  "edible",
+  "dosing"
+ ],
+ "products": [
+  "edible"
+ ],
+ "image_alt": "A bottle of low-dose THC beside a printed study: felt high is checked, less stressed is crossed out",
+ "checked_against": [
+  "https://www.psypost.org/low-dose-thc-makes-people-feel-high-without-relieving-distress-from-stressful-memories/"
+ ],
+ "image": "img/memory-study.jpg",
+ "thumb": "img/memory-study-sq.jpg",
+ "published_at": "2026-12-21T20:27:34+00:00",
+ "minutes": 2,
+ "cover_review": {
+  "file": "78ac84925a0d6482",
+  "seen": "A bottle of low-dose THC beside a printed study: felt high is checked, less stressed is crossed out. (First edition: checked by the maker and approved by Jake.)",
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true,
+  "obvious": true
+ }
+}

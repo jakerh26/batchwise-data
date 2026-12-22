@@ -1,0 +1,81 @@
+{
+ "id": "stress-study",
+ "cat": "research",
+ "kind": "research",
+ "date": "2026-12-10",
+ "source": "Neuropsychopharmacology",
+ "url": "https://www.psypost.org/expectations-may-play-a-bigger-role-in-cannabis-stress-relief-than-thc-itself-study-suggests/",
+ "headline": "Feel calmer after a hit? The THC might not be why.",
+ "dek": "In a new study, people who vaped placebo weed felt just as relaxed as people who got real THC.",
+ "who": "120 regular users",
+ "journal": "Neuropsychopharmacology",
+ "design": "Randomized, placebo-controlled lab study at Washington State University",
+ "ev": 4,
+ "short": [
+  "120 regular users vaped placebo, about 20 mg or about 40 mg of THC.",
+  "Stress dropped in every group, about the same amount.",
+  "The bigger dose raised heart rate more."
+ ],
+ "body": [
+  [
+   "p",
+   "Lots of people use cannabis to unwind. A new study suggests part of that calm comes from the ritual, not the THC."
+  ],
+  [
+   "p",
+   "Researchers brought 120 regular cannabis users into the lab. Each person vaped flower for about 10 minutes. Some got flower with about 20 or 40 mg of THC. Others got placebo flower with almost none. Nobody knew which they had."
+  ],
+  [
+   "h",
+   "What happened"
+  ],
+  [
+   "p",
+   "Everyone said they felt less stressed afterward, including the placebo group. The THC groups didn’t feel any more relaxed than placebo."
+  ],
+  [
+   "stat",
+   "3 groups",
+   "Placebo, medium dose and high dose. All three felt about the same drop in stress."
+  ],
+  [
+   "p",
+   "The high dose did change the body. Cortisol dipped for a few minutes, and heart rate rose more than with placebo."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "Expecting relief, and the routine itself, may do a lot of the work. And more THC didn’t mean more calm."
+  ]
+ ],
+ "callout": "Nobody was under stress during the test, and everyone used cannabis regularly. It doesn’t show how THC works in a stressful moment or for occasional users.",
+ "tags": [
+  "stress",
+  "vape",
+  "dosing"
+ ],
+ "products": [
+  "vape",
+  "flower"
+ ],
+ "image_alt": "Two matching jars of cannabis, one labeled THC and one labeled Placebo",
+ "checked_against": [
+  "https://www.psypost.org/expectations-may-play-a-bigger-role-in-cannabis-stress-relief-than-thc-itself-study-suggests/"
+ ],
+ "image": "img/stress-study.jpg",
+ "thumb": "img/stress-study-sq.jpg",
+ "published_at": "2026-12-21T20:27:34+00:00",
+ "minutes": 2,
+ "cover_review": {
+  "file": "2bbafddb673242bd",
+  "seen": "Two matching jars of cannabis, one labeled THC and one labeled Placebo. (First edition: looked over by the maker at full size, not by a separate blind reviewer.)",
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true,
+  "obvious": true
+ }
+}

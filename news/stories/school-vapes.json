@@ -1,0 +1,75 @@
+{
+ "id": "school-vapes",
+ "cat": "health",
+ "kind": "research",
+ "date": "2026-12-11",
+ "source": "JAMA Network Open",
+ "url": "https://www.contemporarypediatrics.com/view/disposable-vapes-dominate-cannabis-products-collected-in-us-schools",
+ "headline": "87% of the weed schools confiscate is now a disposable vape",
+ "dek": "A few years ago it was about 1 in 5. Here’s why that matters at home.",
+ "who": "354 products from schools",
+ "journal": "JAMA Network Open",
+ "design": "Observational: schools sent in what they confiscated, 2021 to 2026",
+ "ev": 2,
+ "short": [
+  "Disposable vapes were 86.6% of cannabis products collected in 2025-26.",
+  "That’s up from 22.4% in 2021-23.",
+  "They’ve passed cartridge vapes as the most common type."
+ ],
+ "body": [
+  [
+   "p",
+   "When schools take cannabis from students, it’s almost always the same thing now: a disposable vape."
+  ],
+  [
+   "p",
+   "Researchers at Rutgers asked schools to send in cannabis products they’d confiscated. They catalogued 354 of them, collected between 2021 and 2026."
+  ],
+  [
+   "h",
+   "How fast it changed"
+  ],
+  [
+   "stat",
+   "22% → 87%",
+   "Disposable vapes’ share of what schools collected, from 2021-23 to 2025-26."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "Disposable THC vapes are small, easy to hide and easy to pass around. If there are teens at home, lock your products up."
+  ],
+  [
+   "p",
+   "And buy vapes only from licensed dispensaries, where they go through state testing."
+  ]
+ ],
+ "callout": "Schools chose whether to take part, so this isn’t a national picture, and it doesn’t measure how many teens use cannabis.",
+ "tags": [
+  "youth",
+  "vape"
+ ],
+ "products": [
+  "vape"
+ ],
+ "image_alt": "Three disposable THC vapes and a pencil on a school notebook",
+ "checked_against": [
+  "https://www.contemporarypediatrics.com/view/disposable-vapes-dominate-cannabis-products-collected-in-us-schools"
+ ],
+ "image": "img/school-vapes.jpg",
+ "thumb": "img/school-vapes-sq.jpg",
+ "published_at": "2026-12-21T20:27:34+00:00",
+ "minutes": 2,
+ "cover_review": {
+  "file": "3d11aa9febeb3194",
+  "seen": "Three disposable THC vapes and a pencil on a school notebook. (First edition: looked over by the maker at full size, not by a separate blind reviewer.)",
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true,
+  "obvious": true
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "updated_at": "2026-12-22T01:18:14+00:00",
+ "stories": [
+  {
+   "id": "dea-judge-schedule-i",
+   "cat": "laws",
+   "kind": "news",
+   "date": "2026-12-18",
+   "source": "Marijuana Moment",
+   "replaces": [
+    "reschedule"
+   ],
+   "url": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/",
+   "headline": "A DEA judge just said no to moving recreational weed off Schedule I",
+   "dek": "It isn’t the final word. Here’s who decides next, and why medical marijuana isn’t affected.",
+   "tags": [
+    "federal",
+    "medical"
+   ],
+   "products": [],
+   "image_alt": "A wooden gavel resting on its block beside a folder labeled Schedule I, Marijuana",
+   "image": "img/dea-judge-schedule-i.jpg",
+   "thumb": "img/dea-judge-schedule-i-sq.jpg",
+   "published_at": "2026-12-21T20:27:35+00:00",
+   "minutes": 2,
+   "first_edition": true
+  },
+  {
+   "id": "guide-pesticide",
+   "cat": "education",
+   "kind": "guide",
+   "date": "2026-12-15",
+   "source": "TrueBud",
+   "url": "",
+   "headline": "“Failed for pesticides”: what that recall line actually means",
+   "dek": "Why a product can pass, get sold, and get recalled anyway.",
+   "tags": [
+    "pesticides",
+    "labels"
+   ],
+   "products": [
+    "preroll",
+    "vape",
+    "flower"
+   ],
+   "image_alt": "A magnifying glass over the words failed for pesticides on a product recall notice",
+   "image": "img/guide-pesticide.jpg",
+   "thumb": "img/guide-pesticide-sq.jpg",
+   "published_at": "2026-12-21T20:27:34+00:00",
+   "minutes": 2,
+   "first_edition": true
+  },
+  {
+   "id": "guide-potency",
+   "cat": "product",
+   "kind": "guide",
+   "date": "2026-12-14",
+   "source": "TrueBud",
+   "url": "",
+   "headline": "Is your label lying about THC? Sometimes, yes.",
+   "dek": "Why the number on the package and the lab result don’t always match.",
+   "tags": [
+    "potency",
+    "labels",
+    "flower"
+   ],
+   "products": [
+    "flower",
+    "preroll"
+   ],
+   "image_alt": "A jar labeled 30 percent THC beside a lab result that says 24 percent",
+   "image": "img/guide-potency.jpg",
+   "thumb": "img/guide-potency-sq.jpg",
+   "published_at": "2026-12-21T20:27:34+00:00",
+   "minutes": 2,
+   "first_edition": true
+  },
+  {
+   "id": "hemp-ban",
+   "cat": "laws",
+   "kind": "news",
+   "date": "2026-12-11",
+   "source": "Medical News Today",
+   "url": "https://www.medicalnewstoday.com/articles/how-the-new-us-hemp-ban-will-affect-access-to-thc-gummies-and-drinks",
+   "headline": "Those gas station THC gummies just lost their legal loophole",
+   "dek": "Since Dec 11, anything over 0.4 mg of THC per package no longer counts as hemp. Here’s what changed.",
+   "tags": [
+    "hemp",
+    "federal",
+    "edible",
+    "vape"
+   ],
+   "products": [
+    "edible",
+    "vape"
+   ],
+   "image_alt": "A bag of hemp THC gummies with sugar-coated gummies in front and a sign saying no longer sold as of Dec 11",
+   "image": "img/hemp-ban.jpg",
+   "thumb": "img/hemp-ban-sq.jpg",
+   "published_at": "2026-12-21T20:27:34+00:00",
+   "minutes": 2,
+   "first_edition": true
+  },
+  {
+   "id": "hemp-industry",
+   "cat": "industry",
+   "kind": "news",
+   "date": "2026-12-11",
+   "source": "FOX19",
+   "url": "https://www.fox19.com/2026/12/11/hemp-industry-calls-ban-that-takes-effect-friday-devastating-hope-dims-last-minute-deal/",
+   "headline": "Hemp sellers say the new ban even catches CBD lotions",
+   "dek": "The industry lost its last-minute fight. Now it says products that don’t get you high are caught too.",
+   "tags": [
+    "hemp",
+    "cbd"
+   ],
+   "products": [],
+   "image_alt": "CBD lotion and oil drops being packed into a cardboard box",
+   "image": "img/hemp-industry.jpg",
+   "thumb": "img/hemp-industry-sq.jpg",
+   "published_at": "2026-12-21T20:27:34+00:00",
+   "minutes": 2,
+   "first_edition": true
+  },
+  {
+   "id": "school-vapes",
+   "cat": "health",
+   "kind": "research",
+   "date": "2026-12-11",
+   "source": "JAMA Network Open",
+   "url": "https://www.contemporarypediatrics.com/view/disposable-vapes-dominate-cannabis-products-collected-in-us-schools",
+   "headline": "87% of the weed schools confiscate is now a disposable vape",
+   "dek": "A few years ago it was about 1 in 5. Here’s why that matters at home.",
+   "who": "354 products from schools",
+   "journal": "JAMA Network Open",
+   "design": "Observational: schools sent in what they confiscated, 2021 to 2026",
+   "ev": 2,
+   "tags": [
+    "youth",
+    "vape"
+   ],
+   "products": [
+    "vape"
+   ],
+   "image_alt": "Three disposable THC vapes and a pencil on a school notebook",
+   "image": "img/school-vapes.jpg",
+   "thumb": "img/school-vapes-sq.jpg",
+   "published_at": "2026-12-21T20:27:34+00:00",
+   "minutes": 2,
+   "first_edition": true
+  },
+  {
+   "id": "ok-recall",
+   "cat": "recalls",
+   "kind": "recall",
+   "date": "2026-12-10",
+   "source": "Oklahoma OMMA",
+   "url": "https://oklahoma.gov/omma/about/news/2026/recall-issued-for-pre-rolls-processed-by-gd-cannabis-processing-llc-paaa-pqg6-pqlj.html",
+   "headline": "Check your pre-rolls: Oklahoma pulled a batch over pesticides",
+   "dek": "It made it to shelves. Then a retest found pesticide levels over the state limit.",
+   "tags": [
+    "pesticides",
+    "preroll"
+   ],
+   "products": [
+    "preroll"
+   ],
+   "image_alt": "Five brown-paper pre-rolls on a counter next to a red and white tag that says Recalled, do not use",
+   "image": "img/ok-recall.jpg",
+   "thumb": "img/ok-recall-sq.jpg",
+   "published_at": "2026-12-21T20:27:34+00:00",
+   "minutes": 2,
+   "first_edition": true
+  },
+  {
+   "id": "stress-study",
+   "cat": "research",
+   "kind": "research",
+   "date": "2026-12-10",
+   "source": "Neuropsychopharmacology",
+   "url": "https://www.psypost.org/expectations-may-play-a-bigger-role-in-cannabis-stress-relief-than-thc-itself-study-suggests/",
+   "headline": "Feel calmer after a hit? The THC might not be why.",
+   "dek": "In a new study, people who vaped placebo weed felt just as relaxed as people who got real THC.",
+   "who": "120 regular users",
+   "journal": "Neuropsychopharmacology",
+   "design": "Randomized, placebo-controlled lab study at Washington State University",
+   "ev": 4,
+   "tags": [
+    "stress",
+    "vape",
+    "dosing"
+   ],
+   "products": [
+    "vape",
+    "flower"
+   ],
+   "image_alt": "Two matching jars of cannabis, one labeled THC and one labeled Placebo",
+   "image": "img/stress-study.jpg",
+   "thumb": "img/stress-study-sq.jpg",
+   "published_at": "2026-12-21T20:27:34+00:00",
+   "minutes": 2,
+   "first_edition": true
+  },
+  {
+   "id": "who-cannabis-smoke-cancer-rating",
+   "cat": "health",
+   "kind": "news",
+   "date": "2026-12-04",
+   "source": "World Health Organization (IARC)",
+   "url": "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-cannabis-smoking/",
+   "headline": "Smoking weed just got a cancer rating. Here’s what it really means.",
+   "dek": "The WHO’s cancer agency calls it “probably carcinogenic.” That sounds scarier, and vaguer, than it is.",
+   "tags": [
+    "cancer",
+    "lungs",
+    "flower",
+    "preroll"
+   ],
+   "products": [
+    "preroll",
+    "flower"
+   ],
+   "image_alt": "A half-smoked brown-paper pre-roll lying in a black ashtray with flecks of ash",
+   "image": "img/who-cannabis-smoke-cancer-rating.jpg",
+   "thumb": "img/who-cannabis-smoke-cancer-rating-sq.jpg",
+   "published_at": "2026-12-21T20:27:35+00:00",
+   "minutes": 2,
+   "first_edition": true
+  },
+  {
+   "id": "or-recall",
+   "cat": "recalls",
+   "kind": "recall",
+   "date": "2026-11-23",
+   "source": "Oregon OLCC",
+   "url": "https://www.oregon.gov/olcc/Pages/Cannabis-Recall-Pesticide-112026.aspx",
+   "headline": "It passed its first test. Then Oregon found a pesticide in it.",
+   "dek": "Extract products sold from June to November are being pulled, and the state wants to know how testing missed it.",
+   "tags": [
+    "pesticides",
+    "vape"
+   ],
+   "products": [
+    "vape"
+   ],
+   "image_alt": "Two matching vape cartridges, one on a card marked first test pass, one on a card marked second test fail",
+   "image": "img/or-recall.jpg",
+   "thumb": "img/or-recall-sq.jpg",
+   "published_at": "2026-12-21T20:27:34+00:00",
+   "minutes": 2,
+   "first_edition": true
+  },
+  {
+   "id": "memory-study",
+   "cat": "research",
+   "kind": "research",
+   "date": "2026-11-22",
+   "source": "Psychopharmacology",
+   "url": "https://www.psypost.org/low-dose-thc-makes-people-feel-high-without-relieving-distress-from-stressful-memories/",
+   "headline": "Low-dose THC got people high, not less stressed",
+   "dek": "5 or 10 mg didn’t take the sting out of reliving a stressful moment.",
+   "who": "36 occasional users",
+   "journal": "Psychopharmacology",
+   "design": "Randomized, double-blind, placebo-controlled study",
+   "ev": 3,
+   "tags": [
+    "stress",
+    "edible",
+    "dosing"
+   ],
+   "products": [
+    "edible"
+   ],
+   "image_alt": "A bottle of low-dose THC beside a printed study: felt high is checked, less stressed is crossed out",
+   "image": "img/memory-study.jpg",
+   "thumb": "img/memory-study-sq.jpg",
+   "published_at": "2026-12-21T20:27:34+00:00",
+   "minutes": 2,
+   "first_edition": true
+  },
+  {
+   "id": "sex-study",
+   "cat": "research",
+   "kind": "research",
+   "date": "2026-11-06",
+   "source": "Neuropsychopharmacology",
+   "url": "https://www.uclahealth.org/news/release/study-challenges-belief-women-are-more-sensitive-effects",
+   "headline": "Guys who rarely smoke may feel it way harder than women",
+   "dek": "A UCLA study flips the old idea that women are more sensitive to cannabis.",
+   "who": "44 adults, 21 to 55",
+   "journal": "Neuropsychopharmacology",
+   "design": "Blinded, placebo-controlled sessions at UCLA",
+   "ev": 3,
+   "tags": [
+    "dosing",
+    "flower",
+    "preroll"
+   ],
+   "products": [
+    "preroll",
+    "flower"
+   ],
+   "image_alt": "Two identical brown-paper pre-rolls, one on a card reading Men and one on a card reading Women",
+   "image": "img/sex-study.jpg",
+   "thumb": "img/sex-study-sq.jpg",
+   "published_at": "2026-12-21T20:27:34+00:00",
+   "minutes": 2,
+   "first_edition": true
+  },
+  {
+   "id": "driving-study",
+   "cat": "research",
+   "kind": "research",
+   "date": "2026-08-31",
+   "source": "JAMA Network Open",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.31306",
+   "headline": "One 10 mg gummy was enough to throw off drivers",
+   "dek": "And their blood THC stayed under 5 ng/mL, a legal limit some places use.",
+   "who": "40 adults who use edibles",
+   "journal": "JAMA Network Open",
+   "design": "Randomized, double-blind crossover trial in Toronto",
+   "ev": 3,
+   "tags": [
+    "driving",
+    "edible",
+    "dosing"
+   ],
+   "products": [
+    "edible"
+   ],
+   "image_alt": "Four square, sugar-coated THC gummies beside a car key",
+   "image": "img/driving-study.jpg",
+   "thumb": "img/driving-study-sq.jpg",
+   "published_at": "2026-12-21T20:27:34+00:00",
+   "minutes": 2,
+   "first_edition": true
+  }
+ ]
+}

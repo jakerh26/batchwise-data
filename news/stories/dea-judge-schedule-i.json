@@ -1,0 +1,81 @@
+{
+ "id": "dea-judge-schedule-i",
+ "cat": "laws",
+ "kind": "news",
+ "date": "2026-12-18",
+ "source": "Marijuana Moment",
+ "replaces": [
+  "reschedule"
+ ],
+ "url": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/",
+ "checked_against": [
+  "https://www.foxrothschild.com/publications/dea-judge-wants-adult-use-marijuana-to-stay-in-schedule-i",
+  "https://natlawreview.com/article/not-so-fast-dea-judge-recommends-against-broader-marijuana-rescheduling-now-watch"
+ ],
+ "headline": "A DEA judge just said no to moving recreational weed off Schedule I",
+ "dek": "It isn’t the final word. Here’s who decides next, and why medical marijuana isn’t affected.",
+ "short": [
+  "The judge says recreational marijuana should stay in Schedule I.",
+  "It’s a recommendation. The head of the DEA makes the final call.",
+  "State-licensed medical marijuana stays in Schedule III."
+ ],
+ "body": [
+  [
+   "p",
+   "A lot of people expected 2026 to end with marijuana moved to a lower drug category. On December 18, that plan hit a wall."
+  ],
+  [
+   "p",
+   "DEA Chief Administrative Law Judge Derek Julius recommended that recreational marijuana stay in Schedule I. He said the government didn’t prove its case for moving it to Schedule III."
+  ],
+  [
+   "h",
+   "Medical is a different story"
+  ],
+  [
+   "p",
+   "State-licensed medical marijuana and FDA-approved products moved to Schedule III in April. This recommendation doesn’t touch them."
+  ],
+  [
+   "stat",
+   "2 schedules",
+   "Where the same plant sits right now: medical in Schedule III, everything else in Schedule I."
+  ],
+  [
+   "h",
+   "What happens next"
+  ],
+  [
+   "p",
+   "Both sides can file objections. After at least 25 days, the case goes to DEA Administrator Terrance Cole. He can accept the recommendation, reject it or change it."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "Nothing changes at your dispensary today. State laws still decide what you can buy, and recreational marijuana is still illegal under federal law, just like before."
+  ]
+ ],
+ "callout": "This is where things stood on December 21, 2026. The final decision could go either way, and it could end up in court.",
+ "tags": [
+  "federal",
+  "medical"
+ ],
+ "products": [],
+ "image_alt": "A wooden gavel resting on its block beside a folder labeled Schedule I, Marijuana",
+ "image": "img/dea-judge-schedule-i.jpg",
+ "thumb": "img/dea-judge-schedule-i-sq.jpg",
+ "published_at": "2026-12-21T20:27:35+00:00",
+ "minutes": 2,
+ "cover_review": {
+  "file": "a95e1cdc987b35b7",
+  "seen": "A wooden gavel resting on its block beside a folder labeled Schedule I, Marijuana. (First edition: looked over by the maker at full size, not by a separate blind reviewer.)",
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true,
+  "obvious": true
+ }
+}

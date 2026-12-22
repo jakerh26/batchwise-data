@@ -1,0 +1,173 @@
+"""Checks new stories, then puts them in the feed. Nothing that breaks a rule gets published.
+
+    python3 publish.py check  drafts/ID.json ...     only check
+    python3 publish.py add    drafts/ID.json ...     check, make the image sizes, add to feed.json
+    python3 publish.py seen                          pages already judged in the last 21 days (don't look at them again)
+    python3 publish.py seen URL "why not" ...        note pages you looked at and passed on
+    python3 publish.py today                         how many stories went out today
+    python3 publish.py fingerprint ID            the code for cover_review.file
+    python3 publish.py remove ID "reason"            take a story down
+
+A draft is one JSON file; its cover is covers-out/ID.jpg (1200x750). See NEWSROOM.md for how to write one.
+"""
+import datetime as dt, difflib, hashlib, json, re, sys
+from pathlib import Path
+from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
+from PIL import Image, ImageChops, ImageFilter, ImageStat
+
+ROOT = Path(__file__).resolve().parent
+CATS = {"health", "research", "recalls", "laws", "medical", "product", "industry", "education"}
+KINDS = {"news", "research", "recall", "guide"}
+TAGS = {"pesticides", "preroll", "vape", "edible", "flower", "hemp", "stress", "driving", "dosing", "youth", "federal", "cbd", "potency", "labels",
+        "mold", "metals", "sleep", "pain", "heart", "lungs", "cancer", "brain", "pregnancy", "medical", "concentrate", "drinks", "state-law", "taxes", "testing"}
+PRODUCTS = {"preroll", "vape", "edible", "flower", "concentrate", "tincture", "topical"}
+EVIDENCE = {1: "lab or animal", 2: "observational", 3: "small human trial", 4: "randomized trial", 5: "review of many trials"}
+PER_DAY = 6         # ordinary stories a day at most, so quality stays high; recalls always go out
+KEEP = 150          # stories in feed.json; older ones stay readable by link
+# never shipped: medical promises, selling, slang aimed at teens
+BANNED = re.compile(r"\b(cures?|miracle|proven to (treat|heal|cure)|doctors hate|you won't believe|shocking|buy now|best deal|guaranteed|safe to drive)\b", re.I)
+CAUSAL = re.compile(r"\b(causes?|prevents?|leads to|makes you)\b", re.I)
+
+
+REVIEW = {"obvious": "would a reader get it at a glance, with nobody explaining what an object stands for?", "matches_story": "does what the reviewer saw fit this story, with nothing the story doesn't say?", "no_mistakes": "no overlaps, floating things, wrong sizes, cut-off words or misspellings at full size?",
+          "looks_real": "would someone scrolling take it for a studio photo?", "square_ok": "does the small square version still make sense?"}
+LOOKALIKE = .72     # how alike two covers may look (1 = the same picture) before the new one is turned down
+
+
+def look(path):
+    """A cover boiled down to its outlines, so the same scene in new colors still counts as the same picture."""
+    im = Image.open(path).convert("RGB").resize((480, 300)).filter(ImageFilter.GaussianBlur(1.5))
+    e = ImageChops.lighter(*[ImageChops.lighter(c.filter(ImageFilter.Kernel((3, 3), (-1, 0, 1, -2, 0, 2, -1, 0, 1), 4, 128)).point(lambda v: abs(v - 128) * 2),
+                                                 c.filter(ImageFilter.Kernel((3, 3), (-1, -2, -1, 0, 0, 0, 1, 2, 1), 4, 128)).point(lambda v: abs(v - 128) * 2)) for c in im.split()[:2]])
+    e = e.point(lambda v: 255 if v > 14 else 0).crop((4, 4, 476, 296)).filter(ImageFilter.GaussianBlur(5)).resize((48, 30), Image.BOX)
+    g = list(e.tobytes()); m = sum(g) / len(g); v = [x - m for x in g]; n = sum(x * x for x in v) ** .5 or 1
+    return [x / n for x in v]
+
+
+def alike(a, b): return max(0, sum(x * y for x, y in zip(a, b)))
+
+
+def fingerprint(path): return hashlib.sha256(Path(path).read_bytes()).hexdigest()[:16]
+
+
+def words(t): return len(t.split())
+def feed():
+    p = ROOT / "feed.json"
+    return json.loads(p.read_text()) if p.exists() else {"updated_at": None, "stories": []}
+
+
+def check(s, cover, existing, today):
+    e = []
+    def need(ok, msg):
+        if not ok: e.append(msg)
+    for k in ("id", "cat", "kind", "date", "source", "headline", "dek", "short", "body", "callout", "tags", "products", "image_alt"):
+        need(k in s, f"missing {k}")
+    if e: return e
+    need(re.fullmatch(r"[a-z0-9][a-z0-9-]{4,60}", s["id"]), "id: lower case words joined by -")
+    need(s["cat"] in CATS, f"cat not one of {sorted(CATS)}"); need(s["kind"] in KINDS, f"kind not one of {sorted(KINDS)}")
+    need(set(s["tags"]) <= TAGS and s["tags"], f"unknown or no tags: {set(s['tags']) - TAGS}"); need(set(s["products"]) <= PRODUCTS, "unknown products")
+    try:
+        age = (today - dt.date.fromisoformat(s["date"])).days
+        need(age >= 0, "date is in the future"); need(age <= s.get("max_age_days", 45 if s["kind"] == "research" else 21), f"too old ({age} days)")
+    except ValueError: e.append("date must be YYYY-MM-DD")
+    if s["kind"] != "guide":
+        u = urlsplit(s.get("url", "")); need(u.scheme == "https" and "." in u.netloc, "url: the https page the story is based on")
+        need(len(s.get("checked_against", [])) >= 1, "checked_against: at least one page you opened to confirm the facts")
+        if s["kind"] == "news": need(len({urlsplit(x).netloc for x in s.get("checked_against", []) + [s.get("url", "")]}) >= 2 or u.netloc.endswith((".gov", "who.int")), "news needs two different sites, or one official one")
+        if s["kind"] == "recall": need(".gov" in u.netloc or "state." in u.netloc or u.netloc.endswith("oklahoma.gov"), "a recall must come from the state's own page")
+    need(20 <= len(s["headline"]) <= 80, f"headline is {len(s['headline'])} characters (20-80)"); need(len(s["dek"]) <= 140, f"dek is {len(s['dek'])} characters (max 140)")
+    need(len(s["short"]) == 3 and all(words(x) <= 18 for x in s["short"]), "short: exactly 3 lines, 18 words each at most")
+    n = 0
+    for b in s["body"]:
+        need(b[0] in ("p", "h", "stat") and len(b) == (3 if b[0] == "stat" else 2), f"bad block {b[0]}")
+        n += words(b[-1])
+        if b[0] == "p":
+            need(words(b[1]) <= 55, f"paragraph too long ({words(b[1])} words): {b[1][:50]}")
+            for x in re.split(r"(?<=[.!?])\s+", b[1]): need(words(x) <= 30, f"sentence too long ({words(x)} words): {x[:50]}")
+        if b[0] == "stat": need(len(b[1]) <= 13, f"stat too long: {b[1]}")
+    need(90 <= n <= 330, f"body is {n} words (90-330)"); need(sum(b[0] == "h" for b in s["body"]) >= 2, "needs at least two subheadings"); need(words(s["callout"]) <= 45, "callout over 45 words")
+    everything = " ".join([s["headline"], s["dek"], s["callout"], *s["short"], *[b[-1] for b in s["body"]]])
+    m = BANNED.search(everything); need(not m, f"not allowed: {m and m.group(0)}"); need("\u2014" not in everything, "no em dashes")
+    for q in re.findall(r"\u201c([^\u201d]+)\u201d", everything): need(words(q) <= 14, "a quote is over 14 words: use your own words")
+    if s["kind"] == "research":
+        need(s.get("ev") in EVIDENCE and all(s.get(k) for k in ("who", "journal", "design")), f"research needs who, journal, design and ev {EVIDENCE}")
+        if s.get("ev") in (1, 2): need(not CAUSAL.search(s["headline"]), "weak evidence can't have a cause-and-effect headline")
+    for x in existing:
+        if x["id"] == s["id"] or x["id"] in s.get("replaces", []): continue
+        need(not s.get("url") or x.get("url") != s["url"], f"same page as {x['id']}")
+        need(difflib.SequenceMatcher(None, x["headline"].lower(), s["headline"].lower()).ratio() < .72, f"headline too close to {x['id']}")
+    if not cover.exists(): e.append(f"no cover at {cover}")
+    else:
+        im = Image.open(cover).convert("RGB"); need(im.size == (1200, 750), f"cover is {im.size}, not 1200x750")
+        need(max(ImageStat.Stat(im).stddev) > 18, "cover looks blank"); need(sum(ImageStat.Stat(im).mean) / 3 > 35, "cover is too dark")
+        me = look(cover); twin = s.get("similar_to")
+        for x in existing:
+            old = ROOT / x.get("image", "none")
+            if x["id"] == s["id"] or not old.exists(): continue
+            v = alike(me, look(old))
+            if v > LOOKALIKE:
+                related = x["id"] == twin and x["cat"] == s["cat"] and set(x["tags"]) & set(s["tags"])
+                need(related and v < .97, f"cover looks too much like {x['id']} ({v:.2f}): make a different picture" + (", or set similar_to if the stories are nearly the same" if not twin else ""))
+        for x in existing:
+            need(x["id"] in (twin, s["id"]) or x.get("image_alt", "").lower() != s["image_alt"].lower(), f"same picture description as {x['id']}")
+        # the slip render() writes: proof the scene passed the mistake check, at full quality, and that nobody touched the picture since
+        slip = cover.with_name(cover.stem + ".check.json"); c = json.loads(slip.read_text()) if slip.exists() else {}
+        need(c.get("scene") == "passed", "no passed scene check for this picture: make it with render()")
+        need(c.get("file") == fingerprint(cover), "the picture isn't the one that passed the scene check")
+        need(c.get("samples", 0) >= 48 and c.get("scale") == 1, "this is a test-quality picture: render it at full size, without TB_SCALE, TB_SAMPLES 56")
+        g = im.convert("L").histogram(); need(sum(g[250:]) / sum(g) < .2, "cover is washed out"); need(sum(g[:8]) / sum(g) < .35, "cover has too much solid black")
+        # the picture review (NEWSROOM.md, step 5): tied to this exact file, so changing the picture means reviewing it again
+        r = s.get("cover_review", {}); sq = cover.with_name(cover.stem + "-sq.jpg")
+        need(sq.exists() and Image.open(sq).size == (480, 480), "no square version of the cover (render() makes it)")
+        need(sq.exists() and c.get("square") == fingerprint(sq), "the square version isn't the one render() made")
+        need(r.get("file") == fingerprint(cover), "cover_review.file doesn't match this picture: review it, then use `publish.py fingerprint ID`")
+        need(len(r.get("seen", "")) >= 40, "cover_review.seen: what the reviewer, who hadn't read the story, said the picture shows")
+        for q in REVIEW: need(r.get(q) is True, f"cover_review.{q} is not a yes: {REVIEW[q]}")
+    need(20 <= len(s["image_alt"]) <= 160, "image_alt: say what the picture shows")
+    return e
+
+
+def eastern(): return dt.datetime.now(ZoneInfo("America/New_York")).date()
+def published_today(f): return [x for x in f["stories"] if x["kind"] != "recall" and not x.get("first_edition") and dt.datetime.fromisoformat(x["published_at"]).astimezone(ZoneInfo("America/New_York")).date() == eastern()]
+
+
+def main(cmd, args):
+    f = feed(); today = eastern()
+    if cmd == "today":
+        n = len(published_today(f)); print(n, "published today,", max(0, PER_DAY - n), "left (recalls don't count)"); return 0
+    if cmd == "seen":
+        q = ROOT / "seen.json"; d = json.loads(q.read_text()) if q.exists() else []; d = [x for x in d if (today - dt.date.fromisoformat(x["on"])).days <= 21]
+        if not args: [print(x["on"], x["url"], "-", x["why"]) for x in d]; return 0
+        for u, why in zip(args[::2], args[1::2]): d = [x for x in d if x["url"] != u] + [{"url": u, "why": why[:120], "on": str(today)}]
+        q.write_text(json.dumps(d, ensure_ascii=False, indent=1)); return 0
+    if cmd == "fingerprint":
+        for a in args: print(a, fingerprint(ROOT / "covers-out" / f"{a}.jpg"))
+        return 0
+    if cmd == "remove":
+        f["stories"] = [x for x in f["stories"] if x["id"] != args[0]]; (ROOT / "stories" / f"{args[0]}.json").unlink(missing_ok=True)
+    else:
+        bad = 0; good = []
+        for a in args:
+            s = json.loads(Path(a).read_text()); cover = ROOT / "covers-out" / f"{s.get('id')}.jpg"
+            e = check(s, cover, f["stories"] + [g for g, _ in good], today); print(("FAIL " if e else "ok   ") + str(s.get("id"))); [print("   -", x) for x in e]
+            bad += bool(e); good += [] if e else [(s, cover)]
+        known = {x["id"] for x in f["stories"]}; fresh = [s for s, _ in good if s["kind"] != "recall" and s["id"] not in known]
+        if len(published_today(f)) + len(fresh) > PER_DAY: print(f"FAIL over the limit of {PER_DAY} stories a day: keep the rest for tomorrow"); bad += 1
+        if cmd == "check" or bad: return 1 if bad else 0
+        now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+        for s, cover in good:
+            im = Image.open(cover).convert("RGB"); (ROOT / "img").mkdir(exist_ok=True); (ROOT / "stories").mkdir(exist_ok=True)
+            im.save(ROOT / "img" / f"{s['id']}.jpg", quality=84, optimize=True, progressive=True); Image.open(cover.with_name(cover.stem + "-sq.jpg")).convert("RGB").resize((360, 360), Image.LANCZOS).save(ROOT / "img" / f"{s['id']}-sq.jpg", quality=84)
+            s.pop("max_age_days", None); s["image"], s["thumb"] = f"img/{s['id']}.jpg", f"img/{s['id']}-sq.jpg"; s.setdefault("published_at", now)
+            s["minutes"] = max(2, round((sum(words(b[-1]) for b in s["body"]) + words(" ".join(s["short"])) + words(s["callout"])) / 180))
+            (ROOT / "stories" / f"{s['id']}.json").write_text(json.dumps(s, ensure_ascii=False, indent=1))
+            gone = {s["id"], *s.get("replaces", [])}
+            f["stories"] = [x for x in f["stories"] if x["id"] not in gone] + [{k: v for k, v in s.items() if k not in ("body", "callout", "short", "checked_against", "cover_review")}]
+        f["stories"].sort(key=lambda x: (x["date"], x["published_at"]), reverse=True); f["stories"] = f["stories"][:KEEP]
+    f["updated_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    (ROOT / "feed.json").write_text(json.dumps(f, ensure_ascii=False, indent=1)); print(len(f["stories"]), "stories in the feed"); return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1], sys.argv[2:]))

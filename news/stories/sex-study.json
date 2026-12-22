@@ -1,0 +1,81 @@
+{
+ "id": "sex-study",
+ "cat": "research",
+ "kind": "research",
+ "date": "2026-11-06",
+ "source": "Neuropsychopharmacology",
+ "url": "https://www.uclahealth.org/news/release/study-challenges-belief-women-are-more-sensitive-effects",
+ "headline": "Guys who rarely smoke may feel it way harder than women",
+ "dek": "A UCLA study flips the old idea that women are more sensitive to cannabis.",
+ "who": "44 adults, 21 to 55",
+ "journal": "Neuropsychopharmacology",
+ "design": "Blinded, placebo-controlled sessions at UCLA",
+ "ev": 3,
+ "short": [
+  "44 adults smoked placebo, low-THC and high-THC cannabis on separate days.",
+  "Occasional male users felt more high, sedated and anxious.",
+  "Daily users of both sexes reacted about the same."
+ ],
+ "body": [
+  [
+   "p",
+   "You may have heard that women feel cannabis more than men. A new UCLA study found the opposite, at least for people who don’t use much."
+  ],
+  [
+   "p",
+   "Researchers had 44 adults smoke cannabis in three sessions: placebo, lower THC and higher THC. Nobody knew which they got. Half were women, and half used about weekly while the rest used daily."
+  ],
+  [
+   "h",
+   "What they found"
+  ],
+  [
+   "p",
+   "Among occasional users, men felt more high, sleepy and impaired than women, and they had more anxiety. They were also the only group whose heart rate rose much."
+  ],
+  [
+   "stat",
+   "Same THC",
+   "Occasional men and women had about the same THC in their blood. The men still felt it more."
+  ],
+  [
+   "p",
+   "Among daily users, men and women reacted about the same, and both liked the effects more than occasional users did."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "How often you use may matter as much as your sex. If you only use now and then, a dose a daily user calls light could hit you hard."
+  ]
+ ],
+ "callout": "It’s a small study, and some findings rest on a handful of occasional male users. It only tested smoked cannabis.",
+ "tags": [
+  "dosing",
+  "flower",
+  "preroll"
+ ],
+ "products": [
+  "preroll",
+  "flower"
+ ],
+ "image_alt": "Two identical brown-paper pre-rolls, one on a card reading Men and one on a card reading Women",
+ "checked_against": [
+  "https://www.uclahealth.org/news/release/study-challenges-belief-women-are-more-sensitive-effects"
+ ],
+ "image": "img/sex-study.jpg",
+ "thumb": "img/sex-study-sq.jpg",
+ "published_at": "2026-12-21T20:27:34+00:00",
+ "minutes": 2,
+ "cover_review": {
+  "file": "e6cd3ba87ffb92b1",
+  "seen": "Two identical brown-paper pre-rolls, one on a card reading Men and one on a card reading Women. (First edition: checked by the maker and approved by Jake.)",
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true,
+  "obvious": true
+ }
+}

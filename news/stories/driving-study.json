@@ -1,0 +1,80 @@
+{
+ "id": "driving-study",
+ "cat": "research",
+ "kind": "research",
+ "date": "2026-08-31",
+ "source": "JAMA Network Open",
+ "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.31306",
+ "headline": "One 10 mg gummy was enough to throw off drivers",
+ "dek": "And their blood THC stayed under 5 ng/mL, a legal limit some places use.",
+ "who": "40 adults who use edibles",
+ "journal": "JAMA Network Open",
+ "design": "Randomized, double-blind crossover trial in Toronto",
+ "ev": 3,
+ "short": [
+  "40 adults took 0, 2, 10 or 20 mg THC gummies, then drove a simulator.",
+  "10 and 20 mg made people weave more in their lane.",
+  "Average peak blood THC was 3.4 ng/mL at the highest dose."
+ ],
+ "body": [
+  [
+   "p",
+   "Edibles feel slow and gentle to a lot of people. A new trial shows they can still mess with your driving."
+  ],
+  [
+   "p",
+   "Researchers gave 40 adults gummies with 0, 2, 10 or 20 mg of THC on different days. Nobody knew which dose they got. Then each person drove a simulator."
+  ],
+  [
+   "h",
+   "What happened"
+  ],
+  [
+   "p",
+   "At 10 mg and 20 mg, drivers drifted around their lane more. At 20 mg, they also reacted slower and had a harder time holding a steady speed. At 2 mg there was no clear effect."
+  ],
+  [
+   "stat",
+   "3.4 ng/mL",
+   "Peak blood THC after a 20 mg gummy. Some places use 2 or 5 ng/mL as the legal limit."
+  ],
+  [
+   "p",
+   "People also felt less willing to drive as the dose went up. But at a 5 ng/mL limit, the average reading would have passed."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "A low blood test doesn’t mean you’re fine to drive, and neither does feeling okay. If you take an edible, plan a ride."
+  ]
+ ],
+ "callout": "The simulator drive was a simple country road, not city traffic. It didn’t test braking or spotting hazards, and how long impairment lasts is still unclear.",
+ "tags": [
+  "driving",
+  "edible",
+  "dosing"
+ ],
+ "products": [
+  "edible"
+ ],
+ "image_alt": "Four square, sugar-coated THC gummies beside a car key",
+ "checked_against": [
+  "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.31306"
+ ],
+ "image": "img/driving-study.jpg",
+ "thumb": "img/driving-study-sq.jpg",
+ "published_at": "2026-12-21T20:27:34+00:00",
+ "minutes": 2,
+ "cover_review": {
+  "file": "5c2f600344c93817",
+  "seen": "Four square, sugar-coated THC gummies beside a car key. (First edition: looked over by the maker at full size, not by a separate blind reviewer.)",
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true,
+  "obvious": true
+ }
+}

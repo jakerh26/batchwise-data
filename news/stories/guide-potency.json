@@ -1,0 +1,66 @@
+{
+ "id": "guide-potency",
+ "cat": "product",
+ "kind": "guide",
+ "date": "2026-12-14",
+ "source": "TrueBud",
+ "url": "",
+ "headline": "Is your label lying about THC? Sometimes, yes.",
+ "dek": "Why the number on the package and the lab result don’t always match.",
+ "short": [
+  "Studies have found some cannabis labels overstate THC.",
+  "Potency varies from plant to plant and batch to batch.",
+  "TrueBud shows the lab number when we have it."
+ ],
+ "body": [
+  [
+   "p",
+   "Higher THC sells, so the number on the front of the package matters to a lot of buyers. It isn’t always right."
+  ],
+  [
+   "h",
+   "Why the numbers differ"
+  ],
+  [
+   "p",
+   "Independent studies have repeatedly found labels that claim more THC than the product actually has. Potency also varies naturally between plants, so one batch can test differently from the next."
+  ],
+  [
+   "h",
+   "How TrueBud handles it"
+  ],
+  [
+   "p",
+   "When a product’s lab report, called a certificate of analysis, is available, TrueBud shows that number and marks it “(lab).”"
+  ],
+  [
+   "p",
+   "Clean Scores don’t reward high THC. They grade safety results like pesticides and contaminants."
+  ]
+ ],
+ "callout": "If you dose by the label, an inflated number means you may get less than you expect. Start low either way.",
+ "tags": [
+  "potency",
+  "labels",
+  "flower"
+ ],
+ "products": [
+  "flower",
+  "preroll"
+ ],
+ "image_alt": "A jar labeled 30 percent THC beside a lab result that says 24 percent",
+ "checked_against": [],
+ "image": "img/guide-potency.jpg",
+ "thumb": "img/guide-potency-sq.jpg",
+ "published_at": "2026-12-21T20:27:34+00:00",
+ "minutes": 2,
+ "cover_review": {
+  "file": "a22fd42e24cbbe65",
+  "seen": "A jar labeled 30 percent THC beside a lab result that says 24 percent. (First edition: looked over by the maker at full size, not by a separate blind reviewer.)",
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true,
+  "obvious": true
+ }
+}

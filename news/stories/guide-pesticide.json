@@ -1,0 +1,74 @@
+{
+ "id": "guide-pesticide",
+ "cat": "education",
+ "kind": "guide",
+ "date": "2026-12-15",
+ "source": "TrueBud",
+ "url": "",
+ "headline": "“Failed for pesticides”: what that recall line actually means",
+ "dek": "Why a product can pass, get sold, and get recalled anyway.",
+ "short": [
+  "Each state sets limits for specific pesticides.",
+  "A retest can catch what a first test missed.",
+  "The batch number on your label is how you match a recall."
+ ],
+ "body": [
+  [
+   "p",
+   "You’ll see the phrase on a lot of recalls. Here’s what’s behind it."
+  ],
+  [
+   "h",
+   "Every state sets its own limits"
+  ],
+  [
+   "p",
+   "States decide which pesticides are tested and how much is allowed. A product fails when a lab finds more than that. The list and the limits differ from state to state."
+  ],
+  [
+   "h",
+   "Why things fail after they’re sold"
+  ],
+  [
+   "p",
+   "Products are tested before they go on sale, but regulators also retest and audit. That’s how Oregon caught bifenthrin in extract that had already passed."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Keep the package until you finish the product. If a recall comes out, match the batch or lot number. If yours matches, stop using it and follow the state’s notice."
+  ],
+  [
+   "p",
+   "If a product on your I have this list gets recalled, TrueBud alerts you."
+  ]
+ ],
+ "callout": "A recall is about breaking a testing rule. How risky a level is depends on the pesticide and how the product is used.",
+ "tags": [
+  "pesticides",
+  "labels"
+ ],
+ "products": [
+  "preroll",
+  "vape",
+  "flower"
+ ],
+ "image_alt": "A magnifying glass over the words failed for pesticides on a product recall notice",
+ "checked_against": [],
+ "image": "img/guide-pesticide.jpg",
+ "thumb": "img/guide-pesticide-sq.jpg",
+ "published_at": "2026-12-21T20:27:34+00:00",
+ "minutes": 2,
+ "cover_review": {
+  "file": "1bdec61533607fe5",
+  "seen": "A magnifying glass over the words failed for pesticides on a product recall notice. (First edition: looked over by the maker at full size, not by a separate blind reviewer.)",
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true,
+  "obvious": true
+ }
+}
