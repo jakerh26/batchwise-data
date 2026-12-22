@@ -17,6 +17,7 @@ A draft is one JSON file; its cover is covers-out/ID.jpg (1200x750). See NEWSROO
 """
 import datetime as dt, difflib, hashlib, json, re, sys
 from pathlib import Path
+import subprocess
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 from PIL import Image, ImageChops, ImageFilter, ImageStat
@@ -227,6 +228,20 @@ def op_relate(f, today, i, *ids):                       # set a published story'
     f["updated_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"); save("feed", f)
 
 
+def page(u): return u.split("#")[0].rstrip("/").lower()
+
+
+def new_recalls(f, today):
+    """The recall page's list (the server checks every state once a day; status/recalls.json is its copy), minus what's been dealt with."""
+    r = subprocess.run(["git", "show", "origin/main:status/recalls.json"], capture_output=True, text=True, cwd=ROOT)
+    if r.returncode: return None, []
+    d = json.loads(r.stdout); done = {page(x["url"]) for x in load("seen")}; out = {}
+    for x in f["stories"]: done |= {page(u) for u in [x.get("url", ""), *x.get("notices", [])]}
+    for x in d["recalls"]:
+        if (today - dt.date.fromisoformat(x["date"])).days <= 14 and page(x["url"]) not in done: out.setdefault(page(x["url"]), x)
+    return d["generated_at"], list(out.values())
+
+
 def op_audited(f, today, *ids):
     for i in ids:
         q = ROOT / "stories" / f"{i}.json"
@@ -252,10 +267,16 @@ def main(cmd, args):
         for x in f["stories"]:
             if len(x.get("related", [])) < 3 and (today - dt.date.fromisoformat(x["date"])).days <= 14 and not x.get("background"): print(x["id"], len(x.get("related", [])), "-", x["headline"])
         return 0
-    if cmd == "due":                                   # stories to compare with their sources again: fresh recalls daily, everything else once a week
+    if cmd == "recalls":
+        when, new = new_recalls(f, today)
+        if not when: print("no recall list yet: see section 1a"); return 1
+        print("recall page copied", dt.datetime.fromisoformat(when).astimezone(ZoneInfo("America/New_York")).strftime("%Y-%m-%d %I:%M %p"), "-", len(new), "not dealt with yet")
+        for x in new: print(json.dumps({k: x[k] for k in ("state", "date", "undated", "title", "company", "reason", "url")}, ensure_ascii=False))
+        return 0
+    if cmd == "due":                                   # stories to compare with their sources again, once a week (the server rereads open recalls every day)
         for x in f["stories"]:
             s = json.loads((ROOT / "stories" / f"{x['id']}.json").read_text()); n = (today - dt.date.fromisoformat(s.get("last_checked", "2020-01-01"))).days
-            if (today - dt.date.fromisoformat(s["date"])).days <= 60 and n >= (1 if s["kind"] == "recall" and (today - dt.date.fromisoformat(s["date"])).days <= 14 else 7): print(s["id"], "-", s.get("url") or s.get("checked_against"))
+            if (today - dt.date.fromisoformat(s["date"])).days <= 60 and n >= 7: print(s["id"], "-", s.get("url") or s.get("checked_against"))
         return 0
     if cmd in OPS and args or cmd == "replay":         # small changes are written down, so ship.sh can redo them on top of another run's version
         q = ROOT / "drafts" / "ops.jsonl"
