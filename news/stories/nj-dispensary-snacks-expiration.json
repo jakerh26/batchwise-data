@@ -1,0 +1,98 @@
+{
+ "id": "nj-dispensary-snacks-expiration",
+ "cat": "laws",
+ "kind": "news",
+ "date": "2026-12-17",
+ "source": "NJBIZ",
+ "url": "https://njbiz.com/new-nj-laws-cannabis-state-police-overtime/",
+ "tags": [
+  "state-law",
+  "labels"
+ ],
+ "products": [
+  "flower",
+  "edible",
+  "preroll"
+ ],
+ "importance": 4,
+ "related": [],
+ "image_alt": "A jar of cannabis flower, a bag of pretzels and a bottle of juice beside a sign saying New Jersey dispensaries can sell snacks and drinks",
+ "checked_against": [
+  "https://njbiz.com/new-nj-laws-cannabis-state-police-overtime/",
+  "https://www.onnj.com/new-jersey-cannabis-dispensary-food-law/",
+  "https://themarijuanaherald.com/2026/12/new-jersey-governor-signs-sweeping-marijuana-reform-bill-into-law/",
+  "https://headynj.com/politics/nj-unpaid-invoices-cannabis-changes-bills-pass-legislature-signed-into-law/"
+ ],
+ "headline": "New Jersey dispensaries can now sell snacks and drinks",
+ "dek": "The same new law moves the default expiration date for nonliquid products from six months to one year.",
+ "short": [
+  "Cannabis retailers can sell packaged food and nonalcoholic drinks.",
+  "Nonliquid products get a default expiration date of one year, up from six months.",
+  "Free samples for shoppers are still not allowed."
+ ],
+ "body": [
+  [
+   "p",
+   "New Jersey’s governor signed the law on December 17, the same day it got final approval from lawmakers."
+  ],
+  [
+   "h",
+   "Snacks at the dispensary"
+  ],
+  [
+   "p",
+   "Cannabis retailers, including ones with consumption lounges, can sell packaged food and nonalcoholic drinks or give them out for free. Food and drinks can’t be more than 10% of a store’s yearly gross revenue."
+  ],
+  [
+   "h",
+   "Longer expiration dates"
+  ],
+  [
+   "stat",
+   "1 year",
+   "The new default expiration date for nonliquid cannabis products, up from six months."
+  ],
+  [
+   "p",
+   "Medical marijuana products are included. State regulators can still set shorter periods when scientific evidence supports it."
+  ],
+  [
+   "p",
+   "For liquid formulas, the 14-day limit becomes one that regulators set, based on the formulation and evidence of product safety."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "Check the expiration date on the package. If freshness matters to you, ask the store when the product was made."
+  ]
+ ],
+ "callout": "News reports describe the start of the longer dates differently. One says January 1, 2027. Another says right away, for products made after the law takes effect.",
+ "fact_review": {
+  "text": "d38a094b21c104d5",
+  "pages_opened": [
+   "https://njbiz.com/new-nj-laws-cannabis-state-police-overtime/",
+   "https://www.onnj.com/new-jersey-cannabis-dispensary-food-law/",
+   "https://themarijuanaherald.com/2026/12/new-jersey-governor-signs-sweeping-marijuana-reform-bill-into-law/",
+   "https://headynj.com/politics/nj-unpaid-invoices-cannabis-changes-bills-pass-legislature-signed-into-law/"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "37c64ae431887b1d",
+  "seen": "A jar of cannabis flower, a pretzel pouch, a bottle of orange juice and a card saying New Jersey dispensaries can sell snacks and drinks. Story: New Jersey letting dispensaries sell ordinary food and drinks. No real mistakes; passes for a studio photo at feed size.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-22",
+ "image": "img/nj-dispensary-snacks-expiration.jpg",
+ "thumb": "img/nj-dispensary-snacks-expiration-sq.jpg",
+ "published_at": "2026-12-22T13:27:07+00:00",
+ "minutes": 2
+}

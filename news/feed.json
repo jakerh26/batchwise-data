@@ -1,6 +1,37 @@
 {
- "updated_at": "2026-12-22T04:04:44+00:00",
+ "updated_at": "2026-12-22T13:27:08+00:00",
  "stories": [
+  {
+   "id": "hemp-ban-states-split",
+   "cat": "laws",
+   "kind": "news",
+   "date": "2026-12-22",
+   "source": "Stateline",
+   "url": "https://stateline.org/2026/12/22/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban",
+   "tags": [
+    "hemp",
+    "federal",
+    "state-law",
+    "drinks",
+    "edible"
+   ],
+   "products": [
+    "edible"
+   ],
+   "importance": 7,
+   "related": [
+    "hemp-ban",
+    "hemp-industry"
+   ],
+   "image_alt": "Two matching cans of hemp THC seltzer, one behind a Kentucky card reading keeps its own rules, one behind a Florida card reading enforcing the ban",
+   "headline": "At least a dozen states aren’t going along with the hemp THC ban",
+   "dek": "Kentucky and Georgia are keeping their own hemp rules. Florida regulators say they will enforce the federal ban.",
+   "last_checked": "2026-12-22",
+   "image": "img/hemp-ban-states-split.jpg",
+   "thumb": "img/hemp-ban-states-split-sq.jpg",
+   "published_at": "2026-12-22T13:27:07+00:00",
+   "minutes": 2
+  },
   {
    "id": "schedules-explained",
    "cat": "laws",
@@ -55,6 +86,33 @@
     "hemp-ban"
    ],
    "importance": 8
+  },
+  {
+   "id": "nj-dispensary-snacks-expiration",
+   "cat": "laws",
+   "kind": "news",
+   "date": "2026-12-17",
+   "source": "NJBIZ",
+   "url": "https://njbiz.com/new-nj-laws-cannabis-state-police-overtime/",
+   "tags": [
+    "state-law",
+    "labels"
+   ],
+   "products": [
+    "flower",
+    "edible",
+    "preroll"
+   ],
+   "importance": 4,
+   "related": [],
+   "image_alt": "A jar of cannabis flower, a bag of pretzels and a bottle of juice beside a sign saying New Jersey dispensaries can sell snacks and drinks",
+   "headline": "New Jersey dispensaries can now sell snacks and drinks",
+   "dek": "The same new law moves the default expiration date for nonliquid products from six months to one year.",
+   "last_checked": "2026-12-22",
+   "image": "img/nj-dispensary-snacks-expiration.jpg",
+   "thumb": "img/nj-dispensary-snacks-expiration-sq.jpg",
+   "published_at": "2026-12-22T13:27:07+00:00",
+   "minutes": 2
   },
   {
    "id": "maine-grove-cannabis-advisory",
@@ -212,7 +270,8 @@
    "first_edition": true,
    "related": [
     "hemp-industry",
-    "dea-judge-schedule-i"
+    "dea-judge-schedule-i",
+    "hemp-ban-states-split"
    ],
    "importance": 10
   },
@@ -237,7 +296,8 @@
    "minutes": 2,
    "first_edition": true,
    "related": [
-    "hemp-ban"
+    "hemp-ban",
+    "hemp-ban-states-split"
    ],
    "importance": 4
   },

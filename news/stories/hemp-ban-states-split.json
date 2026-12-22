@@ -1,0 +1,114 @@
+{
+ "id": "hemp-ban-states-split",
+ "cat": "laws",
+ "kind": "news",
+ "date": "2026-12-22",
+ "source": "Stateline",
+ "url": "https://stateline.org/2026/12/22/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban",
+ "tags": [
+  "hemp",
+  "federal",
+  "state-law",
+  "drinks",
+  "edible"
+ ],
+ "products": [
+  "edible"
+ ],
+ "importance": 7,
+ "related": [
+  "hemp-ban",
+  "hemp-industry"
+ ],
+ "image_alt": "Two matching cans of hemp THC seltzer, one behind a Kentucky card reading keeps its own rules, one behind a Florida card reading enforcing the ban",
+ "checked_against": [
+  "https://stateline.org/2026/12/22/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban",
+  "https://www.opb.org/article/2026/12/18/a-dozen-states-say-they-wont-enforce-the-federal-hemp-thc-ban/",
+  "https://content.govdelivery.com/accounts/KYGOV/bulletins/43615ae",
+  "https://www.fox19.com/2026/12/15/indiana-officials-divided-over-enforcement-federal-hemp-ban/",
+  "https://www.wusf.org/courts-law/2026-12-19/florida-hemp-companies-file-lawsuit-against-state-for-enforcing-federal-ban",
+  "https://www.fox5atlanta.com/news/georgia-keeps-state-hemp-rules-active-after-friday-federal-ban"
+ ],
+ "headline": "At least a dozen states aren’t going along with the hemp THC ban",
+ "dek": "Kentucky and Georgia are keeping their own hemp rules. Florida regulators say they will enforce the federal ban.",
+ "short": [
+  "The federal ban on most intoxicating hemp products took effect December 11.",
+  "NPR counts at least a dozen states that aren’t falling in step with it.",
+  "It’s still illegal to transport products over the federal limit across state lines."
+ ],
+ "body": [
+  [
+   "p",
+   "The federal ban covers most intoxicating hemp products, including seltzers and gummies. States are responding in different ways."
+  ],
+  [
+   "h",
+   "States keeping their own rules"
+  ],
+  [
+   "p",
+   "Kentucky’s governor signed an order that lets hemp growers, producers and retailers keep operating legally inside the state. Georgia’s agriculture department says it will keep enforcing state hemp laws as written, unless lawmakers, a court or another legal authority says otherwise."
+  ],
+  [
+   "p",
+   "NPR also names Colorado, Connecticut, Minnesota, New York, North Carolina, Oregon, Tennessee, Texas and Wisconsin."
+  ],
+  [
+   "stat",
+   "0.4 mg",
+   "The most THC a hemp product can have per container under the federal limit."
+  ],
+  [
+   "h",
+   "States following the ban"
+  ],
+  [
+   "p",
+   "Florida regulators warned companies about possible stop-sale orders and fines. Hemp companies have sued Florida’s agriculture department over it. Louisiana and North Dakota officials have advised businesses to take banned products out of stores."
+  ],
+  [
+   "p",
+   "Indiana is split. Its alcohol and tobacco commission says it won’t enforce the ban, but the attorney general’s office says it will."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "Some stores have pulled these products while others in the same state still sell them. Look up your own state’s hemp rules before you buy."
+  ],
+  [
+   "p",
+   "Don’t carry them across a state line. Products over the federal limit are illegal to transport between states."
+  ]
+ ],
+ "callout": "Kentucky’s order doesn’t change federal law. It’s unclear if or how the federal government may enforce the ban.",
+ "fact_review": {
+  "text": "2f86d146a7e0ab93",
+  "pages_opened": [
+   "https://stateline.org/2026/12/22/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban",
+   "https://www.opb.org/article/2026/12/18/a-dozen-states-say-they-wont-enforce-the-federal-hemp-thc-ban/",
+   "https://content.govdelivery.com/accounts/KYGOV/bulletins/43615ae",
+   "https://www.fox19.com/2026/12/15/indiana-officials-divided-over-enforcement-federal-hemp-ban/",
+   "https://www.wusf.org/courts-law/2026-12-19/florida-hemp-companies-file-lawsuit-against-state-for-enforcing-federal-ban",
+   "https://www.fox5atlanta.com/news/georgia-keeps-state-hemp-rules-active-after-friday-federal-ban"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "9267a6a70419f262",
+  "seen": "Two identical cans of hemp THC seltzer on a wood table behind cards: Kentucky, keeps its own rules; Florida, enforcing the ban. Story: states splitting over a ban on hemp THC products. No real mistakes; passes for a studio photo at feed size.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-22",
+ "image": "img/hemp-ban-states-split.jpg",
+ "thumb": "img/hemp-ban-states-split-sq.jpg",
+ "published_at": "2026-12-22T13:27:07+00:00",
+ "minutes": 2
+}
