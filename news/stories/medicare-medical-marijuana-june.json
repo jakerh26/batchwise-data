@@ -1,0 +1,106 @@
+{
+ "id": "medicare-medical-marijuana-june",
+ "cat": "laws",
+ "kind": "news",
+ "date": "2026-12-22",
+ "source": "Marijuana Moment",
+ "url": "https://www.marijuanamoment.net/medicare-patients-could-get-up-to-500-a-year-in-medical-marijuana-and-hemp-products-from-doctors-under-expanded-program-feds-confirm/",
+ "tags": [
+  "federal",
+  "medical",
+  "hemp"
+ ],
+ "products": [],
+ "importance": 7,
+ "related": [
+  "schedules-explained",
+  "dea-judge-schedule-i"
+ ],
+ "image_alt": "A June 2027 calendar page with June 1 circled for Medicare medical marijuana, beside a dropper bottle labeled medical marijuana",
+ "checked_against": [
+  "https://www.marijuanamoment.net/medicare-patients-could-get-up-to-500-a-year-in-medical-marijuana-and-hemp-products-from-doctors-under-expanded-program-feds-confirm/",
+  "https://themarijuanaherald.com/2026/12/trump-administration-restores-medicare-medical-marijuana-announcement-confirms-june-1-launch/"
+ ],
+ "headline": "Some Medicare patients could get medical marijuana from a doctor in 2027",
+ "dek": "The option starts June 1, but only in certain care groups, and nothing you smoke or vape is included.",
+ "short": [
+  "Medicare’s agency put back a notice adding medical marijuana to a program that starts with hemp.",
+  "The medical marijuana part begins June 1, 2027, in states where the products are legal.",
+  "Medicare won’t pay for it. The care group covers the cost."
+ ],
+ "body": [
+  [
+   "p",
+   "The notice first appeared Friday, then the medical marijuana part was removed. On Tuesday it was back on the agency’s website."
+  ],
+  [
+   "h",
+   "How it would work"
+  ],
+  [
+   "p",
+   "The option is for approved accountable care organizations in a Medicare program called LEAD. Each one has to choose to take part and get written permission from the agency."
+  ],
+  [
+   "p",
+   "Those groups can offer qualifying hemp products from January 1. Medical marijuana joins on June 1."
+  ],
+  [
+   "stat",
+   "$500",
+   "The limit per patient in a program year, hemp and medical marijuana combined, on an agency webpage quoted by Marijuana Moment."
+  ],
+  [
+   "h",
+   "What’s left out"
+  ],
+  [
+   "p",
+   "Recreational marijuana doesn’t count. Neither do products you smoke or vape, even from a licensed medical source."
+  ],
+  [
+   "p",
+   "You also can’t buy something at a dispensary and get paid back. A doctor connected to the care group has to provide the product directly."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "Patients generally have to be at least 18 and can’t be pregnant or breastfeeding, and there are other criteria."
+  ],
+  [
+   "p",
+   "A doctor also has to decide that the product is appropriate for you and talk through the benefits and risks."
+  ],
+  [
+   "p",
+   "If you have Medicare, ask your doctor’s office whether it belongs to a LEAD care group."
+  ]
+ ],
+ "callout": "The agency expects groups to choose the option in February or March, and their plans to be approved by May. A judge dismissed a lawsuit over the existing hemp program in May, and that ruling is being appealed.",
+ "fact_review": {
+  "text": "950abca6208cf234",
+  "pages_opened": [
+   "https://www.marijuanamoment.net/medicare-patients-could-get-up-to-500-a-year-in-medical-marijuana-and-hemp-products-from-doctors-under-expanded-program-feds-confirm/",
+   "https://themarijuanaherald.com/2026/12/trump-administration-restores-medicare-medical-marijuana-announcement-confirms-june-1-launch/"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "392137df1ae72594",
+  "seen": "An amber dropper bottle labeled medical marijuana, oral drops, beside a June 2027 calendar with the 1st circled: Medicare medical marijuana option starts in some care groups. Reviewer named that story, found no real mistakes, and said it mostly passes as a studio photo at feed size.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-22",
+ "image": "img/medicare-medical-marijuana-june.jpg",
+ "thumb": "img/medicare-medical-marijuana-june-sq.jpg",
+ "published_at": "2026-12-22T19:15:03+00:00",
+ "minutes": 2
+}
