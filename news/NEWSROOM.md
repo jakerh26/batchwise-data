@@ -11,8 +11,8 @@ picture for it, checks everything, and publishes it here. The app reads `feed.js
 3. `python3 publish.py today`, `python3 publish.py seen`, and read `feed.json`.
 4. Take a **quick look**: up to 12 searches or pages. Recalls first, then law, studies, agencies, products.
    The first run of the day covers everything since last night and may use up to 25.
-5. **Nothing new worth telling? That is the normal result.** Note what you passed on (`publish.py seen URL "why"`), run
-   `bash ship.sh "Checked, nothing new"`, and stop. Don't install the picture maker, don't notify anyone, don't stretch.
+5. **Nothing new worth telling? That is the normal result.** Do section 1b if `publish.py thin` lists a story and has any left today. Then note what you passed on (`publish.py seen URL "why"`), run
+   `bash ship.sh "Checked, nothing new"`, and stop. Don't notify anyone, don't stretch.
 6. Something good? Up to 2 stories a run (recalls first), all the way through steps 2 to 6. Never rush one to beat the clock.
 
 ## 1. Find what's new
@@ -24,6 +24,16 @@ picture for it, checks everything, and publishes it here. The app reads `feed.js
 - At most 6 stories a day besides recalls (`publish.py` enforces it). If nothing is good enough, publish nothing. Never pad.
 - **Update old stories.** If news changes something in the feed (a ruling, an expanded recall, a retraction), write a new
   story and put the old ID in `replaces`. If a published story turns out to be wrong, `publish.py remove ID "why"`.
+
+## 1b. Background stories, on quiet runs
+Someone who reads a big story wants the rest of it. When a run finds nothing new, `python3 publish.py thin` lists recent stories with fewer
+than 3 truly related ones, newest first. Take the **top one** and write up to **2** stories a run (3 a day, inside the 6) that a reader of it
+would tap next: what the words in it mean, how the decision works and what happens next, what it changes for shoppers, or the key event
+that led to it. Use `"background": true`, and `related` with the story it belongs to first. Usually `kind: guide` with 2 or more official or
+expert pages in `checked_against`, dated today.
+- Each has to be useful on its own, answer one clear question, and say something the main story and the others don't.
+- Every rule below still counts: proof for every sentence, the independent check, its own picture. Can't do it well? Skip it.
+- Nothing on the list, or no good question left for the top story? Go to the next one, or stop. This is the only reason to write on a quiet run.
 
 ## 2. Check the facts
 - Open the pages. A search snippet is not enough. Open the original (the agency, the study, the court) when it loads.
@@ -65,7 +75,12 @@ giving each batch its own reason when the state gave one shared reason; naming a
 - Everyday words, short sentences, talking to one person. Start with the thing they'd tell a friend.
 - `headline` up to 80 characters: specific and curious, and true with nothing hidden. `dek` up to 140: the second-best line.
 - Recalls also need `state` (two letters, like `OK`): the app puts them first for people in that state.
-- `tags` decide which stories the app calls similar, so pick every tag that truly fits, usually 2 to 4.
+- `tags` decide who the story is for and which topics it is under, so pick every tag that truly fits, usually 2 to 4.
+- `related` is the Suggested list at the bottom of the story. Read the headlines in `feed.json` and pick by hand, closest first, up to 5.
+  The test: would someone who just finished *this* story want that one next, because it is about the **same subject** (the same law,
+  the same kind of recall, the same question)? Sharing a tag, a section, a product type or the word "federal" is not enough. A pesticide
+  recall is never suggested on a law story. None that fit? `[]`: showing nothing beats showing something off topic. The app adds the link both ways.
+  Fix a published story's list with `publish.py relate ID CLOSEST NEXT ...`.
 - `short`: exactly 3 lines that would be enough on their own.
 - `body`: 90 to 330 words. Paragraphs up to 55 words. At least two `h` subheadings, one of them "What it means for you" or
   "What to do". One `stat` when there is a real number.

@@ -23,7 +23,10 @@
    "thumb": "img/dea-judge-schedule-i-sq.jpg",
    "published_at": "2026-12-21T20:27:35+00:00",
    "minutes": 2,
-   "first_edition": true
+   "first_edition": true,
+   "related": [
+    "hemp-ban"
+   ]
   },
   {
    "id": "maine-grove-cannabis-advisory",
@@ -51,7 +54,12 @@
    "image": "img/maine-grove-cannabis-advisory.jpg",
    "thumb": "img/maine-grove-cannabis-advisory-sq.jpg",
    "published_at": "2026-12-22T02:11:52+00:00",
-   "minutes": 2
+   "minutes": 2,
+   "related": [
+    "ok-preroll-recalls-december",
+    "or-recall",
+    "guide-pesticide"
+   ]
   },
   {
    "id": "ok-preroll-recalls-december",
@@ -80,7 +88,12 @@
    "thumb": "img/ok-preroll-recalls-december-sq.jpg",
    "published_at": "2026-12-22T01:41:53+00:00",
    "minutes": 2,
-   "state": "OK"
+   "state": "OK",
+   "related": [
+    "maine-grove-cannabis-advisory",
+    "guide-pesticide",
+    "or-recall"
+   ]
   },
   {
    "id": "guide-pesticide",
@@ -105,7 +118,12 @@
    "thumb": "img/guide-pesticide-sq.jpg",
    "published_at": "2026-12-21T20:27:34+00:00",
    "minutes": 2,
-   "first_edition": true
+   "first_edition": true,
+   "related": [
+    "ok-preroll-recalls-december",
+    "or-recall",
+    "maine-grove-cannabis-advisory"
+   ]
   },
   {
    "id": "guide-potency",
@@ -130,7 +148,10 @@
    "thumb": "img/guide-potency-sq.jpg",
    "published_at": "2026-12-21T20:27:34+00:00",
    "minutes": 2,
-   "first_edition": true
+   "first_edition": true,
+   "related": [
+    "guide-pesticide"
+   ]
   },
   {
    "id": "hemp-ban",
@@ -156,7 +177,11 @@
    "thumb": "img/hemp-ban-sq.jpg",
    "published_at": "2026-12-21T20:27:34+00:00",
    "minutes": 2,
-   "first_edition": true
+   "first_edition": true,
+   "related": [
+    "hemp-industry",
+    "dea-judge-schedule-i"
+   ]
   },
   {
    "id": "hemp-industry",
@@ -177,7 +202,10 @@
    "thumb": "img/hemp-industry-sq.jpg",
    "published_at": "2026-12-21T20:27:34+00:00",
    "minutes": 2,
-   "first_edition": true
+   "first_edition": true,
+   "related": [
+    "hemp-ban"
+   ]
   },
   {
    "id": "school-vapes",
@@ -204,7 +232,8 @@
    "thumb": "img/school-vapes-sq.jpg",
    "published_at": "2026-12-21T20:27:34+00:00",
    "minutes": 2,
-   "first_edition": true
+   "first_edition": true,
+   "related": []
   },
   {
    "id": "stress-study",
@@ -233,7 +262,11 @@
    "thumb": "img/stress-study-sq.jpg",
    "published_at": "2026-12-21T20:27:34+00:00",
    "minutes": 2,
-   "first_edition": true
+   "first_edition": true,
+   "related": [
+    "memory-study",
+    "sex-study"
+   ]
   },
   {
    "id": "who-cannabis-smoke-cancer-rating",
@@ -259,7 +292,8 @@
    "thumb": "img/who-cannabis-smoke-cancer-rating-sq.jpg",
    "published_at": "2026-12-21T20:27:35+00:00",
    "minutes": 2,
-   "first_edition": true
+   "first_edition": true,
+   "related": []
   },
   {
    "id": "or-recall",
@@ -283,7 +317,12 @@
    "published_at": "2026-12-21T20:27:34+00:00",
    "minutes": 2,
    "first_edition": true,
-   "state": "OR"
+   "state": "OR",
+   "related": [
+    "ok-preroll-recalls-december",
+    "guide-pesticide",
+    "maine-grove-cannabis-advisory"
+   ]
   },
   {
    "id": "memory-study",
@@ -311,7 +350,12 @@
    "thumb": "img/memory-study-sq.jpg",
    "published_at": "2026-12-21T20:27:34+00:00",
    "minutes": 2,
-   "first_edition": true
+   "first_edition": true,
+   "related": [
+    "stress-study",
+    "driving-study",
+    "sex-study"
+   ]
   },
   {
    "id": "sex-study",
@@ -340,7 +384,11 @@
    "thumb": "img/sex-study-sq.jpg",
    "published_at": "2026-12-21T20:27:34+00:00",
    "minutes": 2,
-   "first_edition": true
+   "first_edition": true,
+   "related": [
+    "memory-study",
+    "stress-study"
+   ]
   },
   {
    "id": "driving-study",
@@ -368,7 +416,10 @@
    "thumb": "img/driving-study-sq.jpg",
    "published_at": "2026-12-21T20:27:34+00:00",
    "minutes": 2,
-   "first_edition": true
+   "first_edition": true,
+   "related": [
+    "memory-study"
+   ]
   }
  ],
  "disclosure": "This is general information, not medical or legal advice. Stories are checked against the sources listed, but mistakes can happen and details can change. Confirm anything important, like a recall, with the original source before you act on it. TrueBud isn’t responsible for decisions made from this page."

@@ -29,6 +29,8 @@ TAGS = {"pesticides", "preroll", "vape", "edible", "flower", "hemp", "stress", "
 PRODUCTS = {"preroll", "vape", "edible", "flower", "concentrate", "tincture", "topical"}
 EVIDENCE = {1: "lab or animal", 2: "observational", 3: "small human trial", 4: "randomized trial", 5: "review of many trials"}
 PER_DAY = 6         # ordinary stories a day at most, so quality stays high; recalls always go out
+RELATED = 5         # suggested stories kept per story; the app shows the first 3 it can
+BACKGROUND = 3      # background stories a day at most (section 1b), inside PER_DAY
 KEEP = 150          # stories in feed.json; older ones stay readable by link
 # never shipped: medical promises, selling, slang aimed at teens
 BANNED = re.compile(r"\b(cures?|miracle|proven to (treat|heal|cure)|doctors hate|you won't believe|shocking|buy now|best deal|guaranteed|safe to drive)\b", re.I)
@@ -182,6 +184,9 @@ def check(s, cover, existing, today):
         need(r.get("file") == fingerprint(cover), "cover_review.file doesn't match this picture: review it, then use `publish.py fingerprint ID`")
         need(len(r.get("seen", "")) >= 40, "cover_review.seen: what the reviewer, who hadn't read the story, said the picture shows")
         for q in REVIEW: need(r.get(q) is True, f"cover_review.{q} is not a yes: {REVIEW[q]}")
+    # Suggested, at the bottom of the story: picked by hand, so it is really about the same thing
+    rel = s.get("related"); need(isinstance(rel, list), "related: the ids of published stories about the same subject, closest first ([] if there are none)")
+    if isinstance(rel, list): need(len(rel) <= RELATED and s["id"] not in rel and set(rel) <= {x["id"] for x in existing}, f"related: at most {RELATED} ids, all of them in feed.json")
     need(20 <= len(s["image_alt"]) <= 160, "image_alt: say what the picture shows")
     return e
 
@@ -209,6 +214,19 @@ def op_solved(f, today, key): save("problems", [x for x in load("problems") if x
 def op_told(f, today, key): save("problems", [{**x, "told_jake": True} if x["key"] == key else x for x in load("problems")])
 
 
+def link(f, i, rel, first=False):
+    """Suggested goes both ways: a story that names another is suggested there too."""
+    for x in f["stories"]:
+        if x["id"] in rel and i not in x.get("related", []): x["related"] = ([i] + x.get("related", []) if first else x.get("related", []) + [i])[:RELATED]
+
+
+def op_relate(f, today, i, *ids):                       # set a published story's suggested list: relate ID CLOSEST NEXT ...
+    known = {x["id"] for x in f["stories"]}; bad = [x for x in (i, *ids) if x not in known]
+    if bad: print("not in the feed:", *bad); return
+    next(x for x in f["stories"] if x["id"] == i)["related"] = [x for x in ids if x != i][:RELATED]; link(f, i, ids)
+    f["updated_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"); save("feed", f)
+
+
 def op_audited(f, today, *ids):
     for i in ids:
         q = ROOT / "stories" / f"{i}.json"
@@ -216,10 +234,10 @@ def op_audited(f, today, *ids):
 
 
 def op_remove(f, today, i, why):
-    f["stories"] = [x for x in f["stories"] if x["id"] != i]; (ROOT / "stories" / f"{i}.json").unlink(missing_ok=True); f["updated_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"); save("feed", f); print("took down", i, "-", why)
+    f["stories"] = [{**x, "related": [y for y in x.get("related", []) if y != i]} for x in f["stories"] if x["id"] != i]; (ROOT / "stories" / f"{i}.json").unlink(missing_ok=True); f["updated_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"); save("feed", f); print("took down", i, "-", why)
 
 
-OPS = {"seen": op_seen, "problem": op_problem, "solved": op_solved, "told": op_told, "audited": op_audited, "remove": op_remove}
+OPS = {"seen": op_seen, "problem": op_problem, "solved": op_solved, "told": op_told, "audited": op_audited, "remove": op_remove, "relate": op_relate}
 
 
 def main(cmd, args):
@@ -228,6 +246,11 @@ def main(cmd, args):
         n = len(published_today(f)); print(n, "published today,", max(0, PER_DAY - n), "left (recalls don't count)"); return 0
     if cmd == "wording":
         for a in args: s = json.loads(Path(a).read_text()); print(s["id"], text_print(s)); [print("  ", x) for x in sentences(s)]
+        return 0
+    if cmd == "thin":                                  # recent stories with too little to suggest: the next background stories (section 1b)
+        done = sum(bool(x.get("background")) for x in published_today(f)); print(max(0, min(BACKGROUND - done, PER_DAY - len(published_today(f)))), "background stories left today")
+        for x in f["stories"]:
+            if len(x.get("related", [])) < 3 and (today - dt.date.fromisoformat(x["date"])).days <= 14 and not x.get("background"): print(x["id"], len(x.get("related", [])), "-", x["headline"])
         return 0
     if cmd == "due":                                   # stories to compare with their sources again: fresh recalls daily, everything else once a week
         for x in f["stories"]:
@@ -268,7 +291,9 @@ def main(cmd, args):
             s["minutes"] = max(2, round((sum(words(b[-1]) for b in s["body"]) + words(" ".join(s["short"])) + words(s["callout"])) / 180))
             (ROOT / "stories" / f"{s['id']}.json").write_text(json.dumps(s, ensure_ascii=False, indent=1))
             gone = {s["id"], *s.get("replaces", [])}
+            for x in f["stories"]: x["related"] = list(dict.fromkeys(s["id"] if y in gone else y for y in x.get("related", [])))
             f["stories"] = [x for x in f["stories"] if x["id"] not in gone] + [{k: v for k, v in s.items() if k not in ("body", "callout", "short", "checked_against", "cover_review", "fact_review")}]
+            link(f, s["id"], s["related"], first=bool(s.get("background")))
         f["stories"].sort(key=lambda x: (x["date"], x["published_at"]), reverse=True); f["stories"] = f["stories"][:KEEP]
     f["updated_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     (ROOT / "feed.json").write_text(json.dumps(f, ensure_ascii=False, indent=1)); print(len(f["stories"]), "stories in the feed"); return 0
