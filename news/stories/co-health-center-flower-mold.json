@@ -1,0 +1,91 @@
+{
+ "id": "co-health-center-flower-mold",
+ "url": "https://med.colorado.gov/health-and-safety-advisory#nutritional-elements",
+ "headline": "Mold in some batches, pesticide in others: Colorado flower sold at 39 stores",
+ "dek": "Four strains grown by The Health Center are on the state’s list.",
+ "short": [
+  "The strains are Juiceee J, Wedding Cake, Honeymoon Diesel and Petrol Cookies.",
+  "They were sold from August 15 to October 22, 2026.",
+  "The state has one report of a bad reaction."
+ ],
+ "body": [
+  [
+   "p",
+   "Colorado warned people on October 27 about flower grown by Nutritional Elements LLC, which sells as The Health Center."
+  ],
+  [
+   "h",
+   "What was in it"
+  ],
+  [
+   "p",
+   "Juiceee J had too much yeast and mold, plus Aspergillus, a type of mold. Wedding Cake had Aspergillus. Honeymoon Diesel had Aspergillus and a pesticide. Petrol Cookies had the pesticide."
+  ],
+  [
+   "p",
+   "The pesticide is pyriproxyfen. The state calls these results a threat to public health and safety."
+  ],
+  [
+   "stat",
+   "39 stores",
+   "Sold the affected flower."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Look for license number 403R-00025, then check the strain and batch number. If it matches, the state says stop using it and destroy it or return it. Get medical attention if you used it and feel unwell."
+  ]
+ ],
+ "callout": "Only the batches on the state’s list are part of this warning, not everything the company grows.",
+ "checked_against": [
+  "https://med.colorado.gov/health-and-safety-advisory",
+  "https://drive.google.com/file/d/1JIj6AdFBVv4HvY20cfxZFBTYF6TpcysZ/view"
+ ],
+ "first_edition": true,
+ "related": [],
+ "date": "2026-10-27",
+ "tags": [
+  "mold",
+  "pesticides",
+  "flower",
+  "testing"
+ ],
+ "products": [
+  "flower"
+ ],
+ "importance": 7,
+ "notices": [
+  "https://drive.google.com/file/d/1JIj6AdFBVv4HvY20cfxZFBTYF6TpcysZ/view"
+ ],
+ "image_alt": "A dark flower pouch with a red do not use sticker standing next to a lab report listing mold and pesticide",
+ "cat": "recalls",
+ "kind": "recall",
+ "state": "CO",
+ "source": "Colorado Marijuana Enforcement Division",
+ "fact_review": {
+  "text": "36181921fc93af26",
+  "pages_opened": [
+   "https://drive.google.com/file/d/1JIj6AdFBVv4HvY20cfxZFBTYF6TpcysZ/view"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "393ba3c30e343920",
+  "seen": "A flower pouch marked do not use and a lab report with mold and pesticide failing. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-10-27T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/co-health-center-flower-mold.jpg",
+ "thumb": "img/co-health-center-flower-mold-sq.jpg",
+ "minutes": 2
+}

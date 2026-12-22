@@ -1,0 +1,90 @@
+{
+ "id": "teens-adults-four-year-study",
+ "url": "https://pubmed.ncbi.nlm.nih.gov/43100028/",
+ "headline": "Teens or adults: who has a harder time with cannabis? A 4-year look",
+ "dek": "Teens had more signs of problem use. Stopping was linked to better mental health.",
+ "short": [
+  "The study followed 274 people who started at ages 16 to 17 or 26 to 29.",
+  "Teens were more likely than adults to have signs of problem use.",
+  "Stopping was linked to fewer symptoms of depression."
+ ],
+ "body": [
+  [
+   "p",
+   "Researchers in the U.K. wanted to know if cannabis hits teens harder than adults. They checked in on 274 people every three months for a year, and again about four years after the start."
+  ],
+  [
+   "h",
+   "Where teens did worse"
+  ],
+  [
+   "p",
+   "Teens had a higher risk of problem use, and it lasted the whole study."
+  ],
+  [
+   "h",
+   "Where age didn’t matter much"
+  ],
+  [
+   "p",
+   "Overall, using more often went with more unusual thoughts or experiences and worse spatial memory. Apart from problem use, the study found no significant sign that teens were hit harder."
+  ],
+  [
+   "stat",
+   "274",
+   "People in the study, some who used cannabis every week and some who didn’t."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "Stopping was linked to better mental health in this study. If you’re finding it hard to cut back, a doctor or counselor can help."
+  ]
+ ],
+ "callout": "“Linked to” isn’t “caused by.” This study followed people’s own choices, so other things in their lives could play a part.",
+ "checked_against": [
+  "https://pubmed.ncbi.nlm.nih.gov/43100028/"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "health",
+ "kind": "research",
+ "source": "Psychological Medicine",
+ "date": "2026-11-27",
+ "tags": [
+  "youth",
+  "brain"
+ ],
+ "products": [],
+ "importance": 5,
+ "ev": 2,
+ "who": "274 people, ages 16 to 17 and 26 to 29 at the start",
+ "journal": "Psychological Medicine",
+ "design": "Four-year follow-up study",
+ "image_alt": "A clipboard with a two-column questionnaire for teens and adults and a pencil resting on it",
+ "fact_review": {
+  "text": "829ca2f316bb5182",
+  "pages_opened": [
+   "https://pubmed.ncbi.nlm.nih.gov/43100028/"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "34527bd4ddf3a759",
+  "seen": "A cannabis study questionnaire on a clipboard asking age 16 to 17 or 26 to 29, and a pencil. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-11-27T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/teens-adults-four-year-study.jpg",
+ "thumb": "img/teens-adults-four-year-study-sq.jpg",
+ "minutes": 2
+}

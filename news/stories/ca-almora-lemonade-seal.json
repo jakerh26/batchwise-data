@@ -1,0 +1,85 @@
+{
+ "id": "ca-almora-lemonade-seal",
+ "url": "https://recalls.cannabis.ca.gov/recalls/6ac7e0b1a7cffa9387ad76c7",
+ "headline": "This THC lemonade was recalled because heat can make its seal fail",
+ "dek": "California says the problem is the bottle, not a failed lab test.",
+ "short": [
+  "It’s Almora Tropical Berry Ginger Lemonade, a cannabis drink sold in California.",
+  "Heat can change the pressure inside and make the seal fail.",
+  "The company recalled it on its own."
+ ],
+ "body": [
+  [
+   "p",
+   "The company behind this drink called it back on October 8. California’s Department of Cannabis Control posted the recall on October 13."
+  ],
+  [
+   "h",
+   "What went wrong"
+  ],
+  [
+   "p",
+   "The state lists the reason as a packaging failure. Heat may change the pressure in the container, and that can make the seal fail."
+  ],
+  [
+   "stat",
+   "1 product",
+   "Is part of this recall."
+  ],
+  [
+   "p",
+   "It was made by Epic Bros Enterprises for Fluids Manufacturing."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Check your bottle’s batch number against the state’s recall page. If it matches, throw it away or take it back to the store. If you drank it and have symptoms, the state says to contact your doctor right away."
+  ]
+ ],
+ "callout": "The state’s notice doesn’t mention anyone getting hurt or sick.",
+ "checked_against": [
+  "https://recalls.cannabis.ca.gov/recalls/6ac7e0b1a7cffa9387ad76c7"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "recalls",
+ "kind": "recall",
+ "state": "CA",
+ "source": "California Department of Cannabis Control",
+ "date": "2026-10-13",
+ "tags": [
+  "drinks",
+  "testing"
+ ],
+ "products": [
+  "edible"
+ ],
+ "importance": 6,
+ "image_alt": "A glass bottle of pink THC lemonade with its cap off and lying beside it on a stone counter",
+ "fact_review": {
+  "text": "9eddc5bad44b1147",
+  "pages_opened": [
+   "https://recalls.cannabis.ca.gov/recalls/6ac7e0b1a7cffa9387ad76c7"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "cad586947dc98390",
+  "seen": "A glass bottle of pink THC lemonade, open, with its white cap beside it on marble. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-10-13T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/ca-almora-lemonade-seal.jpg",
+ "thumb": "img/ca-almora-lemonade-seal-sq.jpg",
+ "minutes": 2
+}

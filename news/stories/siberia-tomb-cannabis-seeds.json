@@ -1,0 +1,82 @@
+{
+ "id": "siberia-tomb-cannabis-seeds",
+ "url": "https://mediarelations.unibe.ch/media_releases/2026/media_releases_2026/cannabis_was_used_as_an_intoxicant_as_early_as_2800_years_ago/index_eng.html",
+ "headline": "A 2,800-year-old tomb holds the oldest dated evidence of getting high",
+ "dek": "About 1,000 seeds and traces in human hair point to it.",
+ "short": [
+  "The tomb is in southern Siberia and held high-ranking Scythians, a horse-riding people.",
+  "Hair from the burial had signs of cannabis in it.",
+  "The seeds were dated to the early eighth century B.C."
+ ],
+ "body": [
+  [
+   "p",
+   "A team led by the University of Bern studied a grand tomb in Siberia and found about 1,000 cannabis seeds. Dating puts them there in the early eighth century B.C."
+  ],
+  [
+   "h",
+   "The clue was in the hair"
+  ],
+  [
+   "p",
+   "Seeds alone don’t prove anyone got high. People also used the plant for oil and fiber. So the team tested human hair from the burial chamber."
+  ],
+  [
+   "p",
+   "Several samples showed signs of CBN, which can form when THC breaks down in air. There were weaker signs of THC too."
+  ],
+  [
+   "stat",
+   "2,800 years",
+   "About how old the find is."
+  ],
+  [
+   "h",
+   "What nobody knows yet"
+  ],
+  [
+   "p",
+   "The scientists can’t tell how much people took, or whether they breathed it in or ate it. They also can’t say how strong the plants were. They’re now reading the seeds’ DNA to learn how people came to grow the plant."
+  ]
+ ],
+ "callout": "“Oldest” here means the oldest find dated directly. It isn’t proof of the first time anyone did it.",
+ "checked_against": [
+  "https://mediarelations.unibe.ch/media_releases/2026/media_releases_2026/cannabis_was_used_as_an_intoxicant_as_early_as_2800_years_ago/index_eng.html",
+  "https://www.sciencedaily.com/releases/2026/11/261106174528.htm"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "research",
+ "kind": "news",
+ "source": "University of Bern",
+ "date": "2026-11-05",
+ "tags": [
+  "flower"
+ ],
+ "products": [],
+ "importance": 2,
+ "image_alt": "An old clay bowl holding small brown cannabis seeds, with more seeds scattered on sandy ground",
+ "fact_review": {
+  "text": "ea93f3e02964a70d",
+  "pages_opened": [
+   "https://mediarelations.unibe.ch/media_releases/2026/media_releases_2026/cannabis_was_used_as_an_intoxicant_as_early_as_2800_years_ago/index_eng.html"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "384428fbeb8eea8b",
+  "seen": "An old clay bowl full of small brown seeds, with more scattered on sandy ground. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-11-05T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/siberia-tomb-cannabis-seeds.jpg",
+ "thumb": "img/siberia-tomb-cannabis-seeds-sq.jpg",
+ "minutes": 2
+}

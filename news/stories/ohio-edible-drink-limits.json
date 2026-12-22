@@ -1,0 +1,96 @@
+{
+ "id": "ohio-edible-drink-limits",
+ "url": "https://codes.ohio.gov/ohio-administrative-code/rule-1301:18-4-06",
+ "headline": "Ohio’s edible limit: 10 mg a serving, 100 mg a pack",
+ "dek": "The rule took effect October 5. Drinks, vapes and flower have limits too.",
+ "short": [
+  "Adult-use edibles can’t have more than 10 mg of THC in a serving.",
+  "An adult-use drink can’t have more than 10 mg in the whole container.",
+  "Medical edibles can go up to 55 mg a serving."
+ ],
+ "body": [
+  [
+   "p",
+   "Ohio’s rule on what can go in one cannabis package took effect on October 5."
+  ],
+  [
+   "h",
+   "The limits for adult-use products"
+  ],
+  [
+   "p",
+   "Edibles: 10 mg of THC a serving and 100 mg a package. Drinks: 10 mg a container, and up to 12 containers in a package."
+  ],
+  [
+   "p",
+   "Oral pouches and strips have the same limits as edibles."
+  ],
+  [
+   "h",
+   "Smoking and vaping"
+  ],
+  [
+   "p",
+   "A package of flower can hold up to one ounce. A package of vapes can hold up to three, each two grams or less. No product can be more than 90 percent THC."
+  ],
+  [
+   "stat",
+   "90 to 110%",
+   "How close a package has to be to the THC listed for it."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "Count the servings before you eat. Two 10 mg pieces is 20 mg."
+  ]
+ ],
+ "callout": "These are limits for one package. The rule doesn’t say how many packages you can buy.",
+ "checked_against": [
+  "https://codes.ohio.gov/ohio-administrative-code/rule-1301:18-4-06"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "laws",
+ "kind": "news",
+ "source": "Ohio Administrative Code",
+ "date": "2026-10-05",
+ "tags": [
+  "state-law",
+  "edible",
+  "drinks",
+  "dosing"
+ ],
+ "products": [
+  "edible",
+  "vape",
+  "flower"
+ ],
+ "importance": 5,
+ "image_alt": "Ten sugar-coated gummies lined up in two rows in front of a card reading Ohio limit, 10 mg a serving, 100 mg a pack",
+ "fact_review": {
+  "text": "fe61c80b10b744f3",
+  "pages_opened": [
+   "https://codes.ohio.gov/ohio-administrative-code/rule-1301:18-4-06"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "bf2398e4298ff4e7",
+  "seen": "Ten sugar-coated gummies in two rows and a card: Ohio limit, 10 mg a serving, 100 mg a pack. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-10-05T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/ohio-edible-drink-limits.jpg",
+ "thumb": "img/ohio-edible-drink-limits-sq.jpg",
+ "minutes": 2
+}

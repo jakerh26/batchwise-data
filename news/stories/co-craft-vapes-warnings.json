@@ -1,0 +1,99 @@
+{
+ "id": "co-craft-vapes-warnings",
+ "url": "https://med.colorado.gov/health-and-safety-advisory#staycon-craft",
+ "headline": "Colorado warned about one vape brand four times in three weeks",
+ "dek": "People have reported getting sick. The Craft vapes were sold at hundreds of stores.",
+ "short": [
+  "The state found methylene chloride, an unapproved flavoring and, in one batch, too much pesticide.",
+  "The longest list covers vapes sold from November 5, 2025 to October 7, 2026.",
+  "If you have an affected one, the state says stop using it right away."
+ ],
+ "body": [
+  [
+   "p",
+   "On September 25, Colorado warned people about vapes made by Staycon LLC, which sells as Craft. Some batches were made with an ingredient that contained methylene chloride, which the state calls a health threat. At that point the state had no reports of anyone getting sick."
+  ],
+  [
+   "h",
+   "Then it grew"
+  ],
+  [
+   "p",
+   "By October 1, the state was getting reports of health problems from people who used Craft products. On October 8 it added more batches because of a synthetic flavoring that isn’t approved for vapes."
+  ],
+  [
+   "stat",
+   "504 stores",
+   "Sold batches on the October 8 list."
+  ],
+  [
+   "p",
+   "On October 13 came a fourth notice, about one batch with too much of the pesticide chlorfenapyr. That batch had passed its first test."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Look for license number 404R-00170 or 404-00489 on the label, then match the batch number to the state’s lists. Destroy affected vapes or take them back to the store. If you feel unwell after using one, the state says to get medical attention."
+  ]
+ ],
+ "callout": "The state’s notices don’t say how many people reported problems or what their symptoms were.",
+ "checked_against": [
+  "https://med.colorado.gov/health-and-safety-advisory",
+  "https://drive.google.com/file/d/1Aw1VharZnUsiecFAjrUxjMMGrPhrLUQ_/view",
+  "https://drive.google.com/file/d/18juMY301rCChOGypColc3V-8aHE--r7H/view",
+  "https://drive.google.com/file/d/1xaQQuTQfAf2MJdeO6wHiV4HMwsAvju5y/view",
+  "https://drive.google.com/file/d/1FBZJyY9P2TuoenCS54VgZcRV9RfI4fKf/view"
+ ],
+ "first_edition": true,
+ "related": [],
+ "date": "2026-10-13",
+ "tags": [
+  "vape",
+  "pesticides",
+  "testing"
+ ],
+ "products": [
+  "vape"
+ ],
+ "importance": 8,
+ "notices": [
+  "https://drive.google.com/file/d/1Aw1VharZnUsiecFAjrUxjMMGrPhrLUQ_/view",
+  "https://drive.google.com/file/d/18juMY301rCChOGypColc3V-8aHE--r7H/view",
+  "https://drive.google.com/file/d/1xaQQuTQfAf2MJdeO6wHiV4HMwsAvju5y/view",
+  "https://drive.google.com/file/d/1FBZJyY9P2TuoenCS54VgZcRV9RfI4fKf/view"
+ ],
+ "image_alt": "Five amber vape cartridges standing in a row in front of a card that reads Health advisory, check your vape",
+ "cat": "recalls",
+ "kind": "recall",
+ "state": "CO",
+ "source": "Colorado Marijuana Enforcement Division",
+ "fact_review": {
+  "text": "90e0ad8d0b3b9404",
+  "pages_opened": [
+   "https://drive.google.com/file/d/18juMY301rCChOGypColc3V-8aHE--r7H/view",
+   "https://drive.google.com/file/d/1Aw1VharZnUsiecFAjrUxjMMGrPhrLUQ_/view",
+   "https://drive.google.com/file/d/1FBZJyY9P2TuoenCS54VgZcRV9RfI4fKf/view",
+   "https://drive.google.com/file/d/1xaQQuTQfAf2MJdeO6wHiV4HMwsAvju5y/view"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "11ed71023f5f70c8",
+  "seen": "Five amber vape cartridges in front of a card reading Health advisory, check your vape. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-10-13T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/co-craft-vapes-warnings.jpg",
+ "thumb": "img/co-craft-vapes-warnings-sq.jpg",
+ "minutes": 2
+}

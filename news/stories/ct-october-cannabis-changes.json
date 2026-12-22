@@ -1,0 +1,93 @@
+{
+ "id": "ct-october-cannabis-changes",
+ "url": "https://portal.ct.gov/cannabis/-/media/cannabis/notices/2026/10012026-2026-legislative-updates.pdf",
+ "headline": "Connecticut just opened its dispensaries to out-of-state patients",
+ "dek": "Adult shoppers get something too: creams, capsules and rosin are now allowed.",
+ "short": [
+  "The changes started October 1, 2026.",
+  "Qualifying medical patients from other states can now buy at Connecticut dispensaries.",
+  "Limits on how strong concentrates and flower can be are gone."
+ ],
+ "body": [
+  [
+   "p",
+   "Connecticut changed a long list of cannabis rules on October 1. Here are the ones you’d notice in a store."
+  ],
+  [
+   "h",
+   "For patients"
+  ],
+  [
+   "p",
+   "If you’re a medical patient from another state and you qualify, Connecticut’s dispensaries and hybrid stores can now serve you."
+  ],
+  [
+   "h",
+   "For adult shoppers"
+  ],
+  [
+   "p",
+   "Products that were kept for patients can now be sold to adults: concentrates, creams, tablets, capsules, rosin, under-the-tongue products and most topicals. Patients still get them first. New ones go only to dispensaries and hybrid stores for at least 14 days."
+  ],
+  [
+   "stat",
+   "10 mg",
+   "The most THC a drink can have at a cannabis store. At package stores it’s 5 mg."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "With the strength limits gone for concentrates and plant material, check the THC number on the label before you buy. Edibles can also be up to 10 percent above or below the amount on the label, to allow for lab uncertainty."
+  ]
+ ],
+ "callout": "The state says its list doesn’t cover every change.",
+ "checked_against": [
+  "https://portal.ct.gov/cannabis/-/media/cannabis/notices/2026/10012026-2026-legislative-updates.pdf"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "laws",
+ "kind": "news",
+ "source": "State of Connecticut",
+ "date": "2026-10-01",
+ "tags": [
+  "state-law",
+  "medical",
+  "concentrate",
+  "drinks",
+  "potency"
+ ],
+ "products": [
+  "concentrate",
+  "topical",
+  "tincture"
+ ],
+ "importance": 5,
+ "image_alt": "A cream pump, a dropper bottle and a bottle of capsules on a shop counter with a sign reading Connecticut, now for adults",
+ "fact_review": {
+  "text": "4f30cba6bcb1eac8",
+  "pages_opened": [
+   "https://portal.ct.gov/cannabis/-/media/cannabis/notices/2026/10012026-2026-legislative-updates.pdf"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "0b98e5092c7db12c",
+  "seen": "Cream, capsules and drops with THC next to a sign: Connecticut, now on sale for adult shoppers. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-10-01T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/ct-october-cannabis-changes.jpg",
+ "thumb": "img/ct-october-cannabis-changes-sq.jpg",
+ "minutes": 2
+}

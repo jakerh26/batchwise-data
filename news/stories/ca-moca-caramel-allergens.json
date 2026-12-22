@@ -1,0 +1,85 @@
+{
+ "id": "ca-moca-caramel-allergens",
+ "url": "https://recalls.cannabis.ca.gov/recalls/6acfa151ab8f2053292de253",
+ "headline": "This cannabis caramel sauce left allergens off its label",
+ "dek": "Got a food allergy? Check your kitchen for MOCA Caramel Sauce, recalled in California.",
+ "short": [
+  "The product is MOCA Caramel Sauce, a cannabis edible.",
+  "Its ingredient label was wrong, and it didn’t list allergens.",
+  "The company recalled it on its own."
+ ],
+ "body": [
+  [
+   "p",
+   "California’s Department of Cannabis Control posted this recall on October 15. It covers a single product: MOCA Caramel Sauce, made by Mheka LLC in California."
+  ],
+  [
+   "h",
+   "What went wrong"
+  ],
+  [
+   "p",
+   "The state gives two reasons: the ingredient label was inaccurate, and allergens weren’t listed. If you have a food allergy, don’t rely on this label."
+  ],
+  [
+   "stat",
+   "Oct 15",
+   "The day the recall was announced."
+  ],
+  [
+   "p",
+   "Mheka also does business as MOCA Humboldt and Modern Cannabis Humboldt."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Compare the batch number on your jar with the state’s recall page. If it matches, throw it away or take it back to the store. If you have symptoms after eating it, the state says to contact your doctor right away."
+  ]
+ ],
+ "callout": "The state’s notice doesn’t say which allergens were left off.",
+ "checked_against": [
+  "https://recalls.cannabis.ca.gov/recalls/6acfa151ab8f2053292de253"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "recalls",
+ "kind": "recall",
+ "state": "CA",
+ "source": "California Department of Cannabis Control",
+ "date": "2026-10-15",
+ "tags": [
+  "edible",
+  "labels"
+ ],
+ "products": [
+  "edible"
+ ],
+ "importance": 6,
+ "image_alt": "An open jar of cannabis caramel sauce with a spoon in front and a card that reads allergens not listed",
+ "fact_review": {
+  "text": "ead559b3266199a1",
+  "pages_opened": [
+   "https://recalls.cannabis.ca.gov/recalls/6acfa151ab8f2053292de253"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "9d3a3e37bdef622e",
+  "seen": "A jar of caramel sauce, a spoon, and a card saying this jar didn't list its allergens. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-10-15T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/ca-moca-caramel-allergens.jpg",
+ "thumb": "img/ca-moca-caramel-allergens-sq.jpg",
+ "minutes": 2
+}

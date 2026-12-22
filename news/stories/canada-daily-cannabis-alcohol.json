@@ -1,0 +1,92 @@
+{
+ "id": "canada-daily-cannabis-alcohol",
+ "url": "https://www.cmaj.ca/content/cmaj/198/41/E1547.full.pdf",
+ "headline": "In Canada, more people now use cannabis every day than drink every day",
+ "dek": "It’s close overall. Among people under 50, cannabis is ahead.",
+ "short": [
+  "About 5.7% of adults use cannabis daily or almost daily. For alcohol it’s 5.2%.",
+  "Daily cigarette smoking is still higher, at 8.5%.",
+  "Under age 35, daily cannabis use equals or beats daily cigarettes."
+ ],
+ "body": [
+  [
+   "p",
+   "A study in the Canadian Medical Association Journal looked at how often people use cannabis, alcohol and cigarettes. It used a national health survey of nearly 100,000 adults from 2023 and 2024."
+  ],
+  [
+   "h",
+   "What they found"
+  ],
+  [
+   "p",
+   "Daily cannabis use was slightly more common than daily drinking. That works out to about 1.8 million people using cannabis every day or nearly every day."
+  ],
+  [
+   "stat",
+   "1.8 million",
+   "Canadians use cannabis daily or almost daily."
+  ],
+  [
+   "p",
+   "Daily use has gone up a lot in recent years, especially among younger adults."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "This is about how often people use, not what it does to their health. If you use every day and want to cut back, a doctor can help you make a plan."
+  ]
+ ],
+ "callout": "The numbers come from what people said in a survey, and they’re for Canada, not the United States.",
+ "checked_against": [
+  "https://www.cmaj.ca/content/cmaj/198/41/E1547.full.pdf",
+  "https://mjbizdaily.com/news/daily-cannabis-use-exceeds-alcohol-consumption-in-canada-study-finds/619327/",
+  "https://www.utoronto.ca/news/daily-cannabis-use-surpasses-daily-alcohol-consumption-among-canadians-under-50-study"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "research",
+ "kind": "research",
+ "source": "Canadian Medical Association Journal",
+ "date": "2026-11-23",
+ "tags": [
+  "dosing"
+ ],
+ "products": [
+  "flower",
+  "preroll"
+ ],
+ "importance": 3,
+ "ev": 2,
+ "who": "Nearly 100,000 Canadian adults",
+ "journal": "Canadian Medical Association Journal",
+ "design": "National health survey, 2023 to 2024",
+ "image_alt": "A pint of beer with a card reading drink daily 5.2% next to a jar of cannabis with a card reading use cannabis daily 5.7%",
+ "fact_review": {
+  "text": "3b67ba5dff9dda92",
+  "pages_opened": [
+   "https://mjbizdaily.com/news/daily-cannabis-use-exceeds-alcohol-consumption-in-canada-study-finds/619327/",
+   "https://www.cmaj.ca/content/cmaj/198/41/E1547.full.pdf",
+   "https://www.utoronto.ca/news/daily-cannabis-use-surpasses-daily-alcohol-consumption-among-canadians-under-50-study"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "2819d18b20cd16ec",
+  "seen": "A pint of beer marked drink daily 5.2% and a jar of cannabis marked use cannabis daily 5.7%. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-11-23T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/canada-daily-cannabis-alcohol.jpg",
+ "thumb": "img/canada-daily-cannabis-alcohol-sq.jpg",
+ "minutes": 2
+}

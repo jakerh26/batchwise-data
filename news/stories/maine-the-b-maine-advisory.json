@@ -1,0 +1,93 @@
+{
+ "id": "maine-the-b-maine-advisory",
+ "url": "https://www.maine.gov/dafs/ocp/recalls/the-b-maine-10-2026",
+ "headline": "A complaint about a grow site led Maine to unsafe flower and pre-rolls",
+ "dek": "Six medical products from The B Maine had unsafe levels of bacteria, yeast or mold.",
+ "short": [
+  "Flower to look for: Florida Oranges and Skunk Hero.",
+  "Pre-rolls to look for: Bad Apple, Cherry AK, Head Candy and Tropsicles.",
+  "Tests found unsafe levels of bacteria, yeast and mold."
+ ],
+ "body": [
+  [
+   "p",
+   "In mid-September someone complained to Maine’s Office of Cannabis Policy about conditions at a grow site in Lebanon. The site belongs to The B Maine, which sells medical cannabis."
+  ],
+  [
+   "h",
+   "What the tests found"
+  ],
+  [
+   "p",
+   "The state tested Florida Oranges flower grown there and found unsafe levels of bacteria, yeast and mold. Then it tested more of the company’s products and found the same kinds of problems."
+  ],
+  [
+   "stat",
+   "44,000",
+   "Yeast and mold per gram in the Tropsicles pre-rolls. The adult-use limit is 10,000."
+  ],
+  [
+   "p",
+   "In two samples, the yeast and mold were too numerous for the lab to count."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Check what you have against the two lists above. If you used any of these and feel unwell, the state says to contact a healthcare provider right away, or call 911 in an emergency."
+  ],
+  [
+   "p",
+   "The state says breathing in unsafe levels of mold or germs can lead to sinus problems, allergies, headaches, dizziness, flu-like symptoms or tiredness."
+  ]
+ ],
+ "callout": "The state compared these medical products with its limits for adult-use cannabis.",
+ "checked_against": [
+  "https://www.maine.gov/dafs/ocp/recalls/the-b-maine-10-2026"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "recalls",
+ "kind": "recall",
+ "state": "ME",
+ "source": "Maine Office of Cannabis Policy",
+ "date": "2026-10-14",
+ "tags": [
+  "mold",
+  "flower",
+  "preroll",
+  "medical",
+  "testing"
+ ],
+ "products": [
+  "flower",
+  "preroll"
+ ],
+ "importance": 7,
+ "image_alt": "A lab dish with patches of mold growing in it next to a magnifying glass and a flower sample tag",
+ "fact_review": {
+  "text": "3484f2f787087d2f",
+  "pages_opened": [
+   "https://www.maine.gov/dafs/ocp/recalls/the-b-maine-10-2026"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "358b767e1c9a0984",
+  "seen": "A lab dish with mold growing in it, a magnifying glass and a tag: flower sample, mold unsafe. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-10-14T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/maine-the-b-maine-advisory.jpg",
+ "thumb": "img/maine-the-b-maine-advisory-sq.jpg",
+ "minutes": 2
+}

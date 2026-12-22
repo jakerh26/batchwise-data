@@ -1,0 +1,86 @@
+{
+ "id": "psychosis-age-149-studies",
+ "url": "https://www.sciencedaily.com/releases/2026/11/261123005346.htm",
+ "headline": "Waiting until your 20s to use cannabis may not remove the psychosis risk",
+ "dek": "In 149 studies, users’ first episode came about 2.5 years earlier on average.",
+ "short": [
+  "Psychosis is when someone loses touch with what’s real.",
+  "The gap between users and non-users was biggest at age 30 and up.",
+  "This kind of research can’t prove cannabis is the cause."
+ ],
+ "body": [
+  [
+   "p",
+   "Warnings about cannabis and psychosis often focus on teens. Researchers at UNSW Sydney looked at 149 studies with more than 71,000 people to see how age fits in."
+  ],
+  [
+   "h",
+   "What they found"
+  ],
+  [
+   "p",
+   "When psychosis started in the early 20s, cannabis users got it about 1.6 years sooner than people who didn’t use. In the late 20s the gap was about 4.4 years."
+  ],
+  [
+   "stat",
+   "6.3 years",
+   "The average gap when psychosis started at 30 or later."
+  ],
+  [
+   "p",
+   "In teens, the difference was not statistically significant. The researchers say that doesn’t mean teens face no risk."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "The researchers want health warnings to cover adults too. If you or someone you know starts hearing or seeing things, or believing things that aren’t real, talk to a doctor soon."
+  ]
+ ],
+ "callout": "Most of the studies were about people diagnosed with schizophrenia, so this doesn’t show the average user’s chance of getting psychosis.",
+ "checked_against": [
+  "https://www.sciencedaily.com/releases/2026/11/261123005346.htm"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "health",
+ "kind": "research",
+ "source": "Biological Psychiatry",
+ "date": "2026-11-24",
+ "tags": [
+  "brain",
+  "youth"
+ ],
+ "products": [],
+ "importance": 7,
+ "ev": 2,
+ "who": "More than 71,000 people in 149 studies",
+ "journal": "Biological Psychiatry",
+ "design": "Analysis of 149 observational studies",
+ "image_alt": "A printed research report with a simple bar chart of three age groups, lying on a dark desk with a pen",
+ "fact_review": {
+  "text": "44759e0b54996317",
+  "pages_opened": [
+   "https://www.sciencedaily.com/releases/2026/11/261123005346.htm"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "d96b6a80bef10a87",
+  "seen": "A printed chart of 149 studies with bars of 1.6, 4.4 and 6.3 years, and a red pen. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-11-24T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/psychosis-age-149-studies.jpg",
+ "thumb": "img/psychosis-age-149-studies-sq.jpg",
+ "minutes": 2
+}

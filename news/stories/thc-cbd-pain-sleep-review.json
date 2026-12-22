@@ -1,0 +1,94 @@
+{
+ "id": "thc-cbd-pain-sleep-review",
+ "url": "https://themarijuanaherald.com/2026/11/trials-thc-cbd/",
+ "headline": "28 trials on THC and CBD: the best evidence was for sleep, not pain",
+ "dek": "Everyone in these studies had pain lasting more than three months.",
+ "short": [
+  "THC with CBD improved sleep better than a placebo in people with long-term pain.",
+  "THC eased pain more than a placebo, but that evidence was rated low certainty.",
+  "CBD alone had no statistically significant effect on pain overall."
+ ],
+ "body": [
+  [
+   "p",
+   "Scientists in China pulled together 28 randomized trials with 3,058 adults. They compared THC, CBD, the two together, and another compound called PEA."
+  ],
+  [
+   "h",
+   "Sleep"
+  ],
+  [
+   "p",
+   "Across 13 trials, people who took THC and CBD together slept better than those who took a placebo. The scientists rated that evidence as moderate, the strongest in the review."
+  ],
+  [
+   "stat",
+   "3,058",
+   "Adults across all the trials."
+  ],
+  [
+   "h",
+   "Pain"
+  ],
+  [
+   "p",
+   "THC beat a placebo for pain, but the evidence was rated low. CBD by itself helped in one group, people with cancer pain."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "THC came with more dizziness and drowsiness. Adding CBD also came with more nausea. Talk to your doctor before using cannabis for pain, especially if you take other medicines."
+  ]
+ ],
+ "callout": "No trial followed people for longer than five and a half months, and the treatments and kinds of pain varied a lot.",
+ "checked_against": [
+  "https://themarijuanaherald.com/2026/11/trials-thc-cbd/"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "medical",
+ "kind": "research",
+ "source": "Frontiers in Pharmacology",
+ "date": "2026-11-03",
+ "tags": [
+  "pain",
+  "sleep",
+  "cbd",
+  "medical"
+ ],
+ "products": [
+  "tincture"
+ ],
+ "importance": 6,
+ "ev": 5,
+ "who": "3,058 adults with long-term pain",
+ "journal": "Frontiers in Pharmacology",
+ "design": "Review of 28 randomized trials",
+ "image_alt": "A tall stack of printed study reports with a top sheet reading 28 trials and a small THC and CBD dropper bottle beside it",
+ "fact_review": {
+  "text": "70673d1b51d3f47c",
+  "pages_opened": [
+   "https://themarijuanaherald.com/2026/11/trials-thc-cbd/"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "7e1bdc864405f272",
+  "seen": "A tall stack of study papers titled 28 trials, THC and CBD for pain and sleep, with a dropper bottle. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-11-03T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/thc-cbd-pain-sleep-review.jpg",
+ "thumb": "img/thc-cbd-pain-sleep-review-sq.jpg",
+ "minutes": 2
+}

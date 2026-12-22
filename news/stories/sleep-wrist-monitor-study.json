@@ -1,0 +1,85 @@
+{
+ "id": "sleep-wrist-monitor-study",
+ "url": "https://news.northwestern.edu/stories/2026/10/think-cannabis-helps-you-sleep-better-think-again?fj=1",
+ "headline": "They thought they slept fine. Their wrist monitors disagreed.",
+ "dek": "A study followed cannabis users and non-users for nearly 35 years.",
+ "short": [
+  "People who had used more cannabis over their lives slept less soundly.",
+  "Recent users had more broken-up sleep too.",
+  "But cannabis use wasn’t linked to how well people said they slept."
+ ],
+ "body": [
+  [
+   "p",
+   "Plenty of people use cannabis to help them sleep. Northwestern University scientists checked what happens over the long run. They tracked 1,266 adults from young adulthood into middle age."
+  ],
+  [
+   "h",
+   "What the monitors showed"
+  ],
+  [
+   "p",
+   "People wore a sleep monitor on their wrist for a week and answered questions about their sleep. Those with more lifetime cannabis use spent less of the night asleep and more time awake after dozing off."
+  ],
+  [
+   "stat",
+   "35 years",
+   "About how long the study kept track of people’s cannabis use."
+  ],
+  [
+   "p",
+   "Recent users were also more likely to sleep longer than eight hours. The link held up after the scientists accounted for smoking, drinking, exercise, depression and health problems."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "Feeling rested and sleeping soundly may not be the same thing. One of the authors recommends a regular bedtime, a cool, dark, quiet room and no screens right before bed. If sleep problems stick around, talk to a health care provider."
+  ]
+ ],
+ "callout": "The study can’t say cannabis caused the poor sleep, and it didn’t separate smoking from edibles or other ways of using it.",
+ "checked_against": [
+  "https://news.northwestern.edu/stories/2026/10/think-cannabis-helps-you-sleep-better-think-again?fj=1"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "research",
+ "kind": "research",
+ "source": "JAMA Network Open",
+ "date": "2026-10-09",
+ "tags": [
+  "sleep"
+ ],
+ "products": [],
+ "importance": 7,
+ "ev": 2,
+ "who": "1,266 adults followed since young adulthood",
+ "journal": "JAMA Network Open",
+ "design": "Long-term follow-up with a week of wrist monitoring",
+ "image_alt": "A wrist sleep tracker showing a broken-up sleep graph next to a pre-roll on dark blue bedding",
+ "fact_review": {
+  "text": "7f8bee3852b64883",
+  "pages_opened": [
+   "https://news.northwestern.edu/stories/2026/10/think-cannabis-helps-you-sleep-better-think-again?fj=1"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "5ea138be252e4544",
+  "seen": "A sleep-tracking watch showing a night broken up by time awake, next to a pre-roll. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-10-09T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/sleep-wrist-monitor-study.jpg",
+ "thumb": "img/sleep-wrist-monitor-study-sq.jpg",
+ "minutes": 2
+}

@@ -1,0 +1,82 @@
+{
+ "id": "ok-mixed-batch-recall-october",
+ "url": "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-october-20-2026.html",
+ "headline": "A clean batch was mixed with a failed one, and Oklahoma had to step in",
+ "dek": "The grower reported the problem itself, and the state thanked it in public.",
+ "short": [
+  "The flower comes from Blue Collar Criminals Collective, a licensed Oklahoma grower.",
+  "The strains are Biscotti and Smores Gelato, which failed for yeast and mold.",
+  "Unmixed flower from the batch that passed is not part of the recall."
+ ],
+ "body": [
+  [
+   "p",
+   "On October 20, Oklahoma’s medical marijuana agency recalled flower from Blue Collar Criminals Collective. The grower reported it, and so did a dispensary: batches had failed testing after they were already sent to stores."
+  ],
+  [
+   "h",
+   "What went wrong"
+  ],
+  [
+   "p",
+   "The failed batches had too much yeast and mold. Another batch, BIS091326-2, had passed. Then part of it was mixed with a failed batch, and the state says that made the mix unsafe."
+  ],
+  [
+   "stat",
+   "BIS091326-1",
+   "The failed Biscotti batch. The Smores Gelato batch is SMG091326."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Match your package to the state’s list, which has every package number. If it’s on there, throw it away or contact the dispensary where you bought it. If you used it and had a bad reaction, the state says to contact your doctor right away."
+  ]
+ ],
+ "callout": "Flower from batch BIS091326-2 that was never mixed is not affected, the state says.",
+ "checked_against": [
+  "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-october-20-2026.html"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "recalls",
+ "kind": "recall",
+ "state": "OK",
+ "source": "Oklahoma Medical Marijuana Authority",
+ "date": "2026-10-20",
+ "tags": [
+  "mold",
+  "flower",
+  "testing"
+ ],
+ "products": [
+  "flower"
+ ],
+ "importance": 6,
+ "image_alt": "Three small white bowls of cannabis flower with cards that read passed, failed and mixed",
+ "fact_review": {
+  "text": "c16ca6f3ba81f9af",
+  "pages_opened": [
+   "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-october-20-2026.html"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "900c41b4dfd9071b",
+  "seen": "Three white bowls of cannabis flower with cards reading passed, failed and mixed. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-10-20T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/ok-mixed-batch-recall-october.jpg",
+ "thumb": "img/ok-mixed-batch-recall-october-sq.jpg",
+ "minutes": 2
+}

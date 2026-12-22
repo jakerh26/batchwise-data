@@ -1,0 +1,91 @@
+{
+ "id": "stroke-heart-survey-study",
+ "url": "https://newsroom.heart.org/news/cannabis-use-linked-to-an-increased-risk-of-cardiovascular-disease-especially-strokes",
+ "headline": "Even a few days of cannabis a month was linked to more strokes",
+ "dek": "A survey of 442,906 adults found the strongest link was with stroke.",
+ "short": [
+  "People who used 1 to 5 days a month had 40% higher odds of having had a stroke.",
+  "People who used 16 to 30 days a month had 25% higher odds.",
+  "The link with heart attacks was not statistically significant."
+ ],
+ "body": [
+  [
+   "p",
+   "Researchers looked at phone surveys from almost half a million U.S. adults, taken between 2020 and 2024. People said how many days a month they used cannabis, and whether a health professional had ever told them they had heart disease or a stroke."
+  ],
+  [
+   "h",
+   "What they found"
+  ],
+  [
+   "p",
+   "Compared with people who didn’t use, both light and heavy users had higher odds of heart and blood vessel disease. It was the same whether they smoked it, ate it or used it another way."
+  ],
+  [
+   "stat",
+   "40%",
+   "Higher odds of a past stroke among people who used 1 to 5 days a month."
+  ],
+  [
+   "p",
+   "The scientists expected the odds to climb the more people used. They didn’t."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "If you use cannabis, tell your doctor, the same way you would with tobacco or alcohol."
+  ]
+ ],
+ "callout": "This is early research that hasn’t been peer reviewed. It’s a one-time survey, so it can’t prove cannabis causes heart disease or strokes.",
+ "checked_against": [
+  "https://newsroom.heart.org/news/cannabis-use-linked-to-an-increased-risk-of-cardiovascular-disease-especially-strokes"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "health",
+ "kind": "research",
+ "source": "American Heart Association",
+ "date": "2026-11-02",
+ "tags": [
+  "heart",
+  "brain"
+ ],
+ "products": [
+  "flower",
+  "edible",
+  "vape",
+  "preroll"
+ ],
+ "importance": 7,
+ "ev": 2,
+ "who": "442,906 U.S. adults, average age 49",
+ "journal": "American Heart Association Scientific Sessions 2026",
+ "design": "Phone surveys from 2020 to 2024, not yet peer reviewed",
+ "image_alt": "A doctor’s stethoscope lying next to a single pre-roll on a pale blue surface",
+ "fact_review": {
+  "text": "a223a6108b957e75",
+  "pages_opened": [
+   "https://newsroom.heart.org/news/cannabis-use-linked-to-an-increased-risk-of-cardiovascular-disease-especially-strokes"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "ba0328a6f8eb64b1",
+  "seen": "A doctor's stethoscope lying next to a pre-roll on a pale blue surface. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-11-02T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/stroke-heart-survey-study.jpg",
+ "thumb": "img/stroke-heart-survey-study-sq.jpg",
+ "minutes": 2
+}

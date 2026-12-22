@@ -1,0 +1,91 @@
+{
+ "id": "election-massachusetts-idaho-votes",
+ "url": "https://www.marijuanamoment.net/massachusetts-voters-decide-to-keep-marijuana-sales-legal-rejecting-ballot-measure-bring-back-criminalization/",
+ "headline": "Massachusetts voted to keep its dispensaries open, about three to one",
+ "dek": "Idaho voters turned down a cannabis measure on the same day.",
+ "short": [
+  "Question 8 would have ended legal recreational sales and home growing in Massachusetts.",
+  "Voters said no, so stores stay open.",
+  "In Idaho, voters kept their right to put legalization on the ballot themselves."
+ ],
+ "body": [
+  [
+   "p",
+   "The November election had cannabis questions in Massachusetts and Idaho. No state voted on making it legal."
+  ],
+  [
+   "h",
+   "Massachusetts: Question 8"
+  ],
+  [
+   "p",
+   "A yes would have repealed the laws that allow recreational cannabis stores and growing at home. Having cannabis would have stayed legal, and so would medical cannabis."
+  ],
+  [
+   "p",
+   "With about 80 percent of ballots counted, it was losing 76 percent to 24 percent."
+  ],
+  [
+   "stat",
+   "2016",
+   "The year Massachusetts voters first legalized it."
+  ],
+  [
+   "h",
+   "Idaho: HJR 4"
+  ],
+  [
+   "p",
+   "This one would have let only lawmakers legalize marijuana, and blocked voters from starting their own measures on it. About 66 percent voted no."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "In Massachusetts, stores, home growing and medical cannabis carry on. In Idaho, people can still try to put legalization on a future ballot."
+  ]
+ ],
+ "callout": "The Massachusetts percentages come from election night, before every ballot was counted.",
+ "checked_against": [
+  "https://www.marijuanamoment.net/massachusetts-voters-decide-to-keep-marijuana-sales-legal-rejecting-ballot-measure-bring-back-criminalization/",
+  "https://cannabisnow.com/2026-election-cannabis-results/"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "laws",
+ "kind": "news",
+ "source": "Marijuana Moment",
+ "date": "2026-11-03",
+ "tags": [
+  "state-law"
+ ],
+ "products": [],
+ "importance": 6,
+ "image_alt": "A wooden ballot box with a folded ballot in the slot, next to a card reading Question 8, voters said no",
+ "fact_review": {
+  "text": "31c778307f757ab8",
+  "pages_opened": [
+   "https://cannabisnow.com/2026-election-cannabis-results/",
+   "https://www.marijuanamoment.net/massachusetts-voters-decide-to-keep-marijuana-sales-legal-rejecting-ballot-measure-bring-back-criminalization/"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "5e92b0f6b59b085e",
+  "seen": "A wooden ballot box with a ballot in the slot and a card: Question 8, voters said no. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-11-03T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/election-massachusetts-idaho-votes.jpg",
+ "thumb": "img/election-massachusetts-idaho-votes-sq.jpg",
+ "minutes": 2
+}

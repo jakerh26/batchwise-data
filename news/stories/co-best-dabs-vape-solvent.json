@@ -1,0 +1,89 @@
+{
+ "id": "co-best-dabs-vape-solvent",
+ "url": "https://med.colorado.gov/health-and-safety-advisory#colorados-best-dabs",
+ "headline": "A solvent turned up in these Colorado vapes, sold at 33 stores",
+ "dek": "The state has one report of someone having a bad reaction.",
+ "short": [
+  "The vapes are made by Colorado Medical Processing, which sells as Colorado’s Best Dabs.",
+  "One batch is affected: number 4635R.",
+  "It was sold from August 2 to October 17, 2026."
+ ],
+ "body": [
+  [
+   "p",
+   "Colorado put out a health and safety advisory on October 23. A batch of vapes from Colorado’s Best Dabs had tested positive for methyl ethyl ketone."
+  ],
+  [
+   "h",
+   "Why it matters"
+  ],
+  [
+   "p",
+   "Methyl ethyl ketone is a solvent. Colorado calls it a threat to public health when cannabis holds more leftover solvent than its limits allow."
+  ],
+  [
+   "stat",
+   "4635R",
+   "The batch number to look for on the label."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Check the label for license number 404R-00345 and batch 4635R. If yours matches, the state says stop using it, then destroy it or return it to the store."
+  ],
+  [
+   "p",
+   "If you feel unwell after using it, get medical attention and report it to the state. The state’s advisory links to a full list of the 33 stores."
+  ]
+ ],
+ "callout": "The advisory doesn’t say how much solvent was found.",
+ "checked_against": [
+  "https://med.colorado.gov/health-and-safety-advisory",
+  "https://drive.google.com/file/d/1w4xH0VN4gkB8tNRB-RntWZyggFg1Dn-g/view"
+ ],
+ "first_edition": true,
+ "related": [],
+ "date": "2026-10-23",
+ "tags": [
+  "vape",
+  "testing"
+ ],
+ "products": [
+  "vape"
+ ],
+ "importance": 7,
+ "notices": [
+  "https://drive.google.com/file/d/1w4xH0VN4gkB8tNRB-RntWZyggFg1Dn-g/view"
+ ],
+ "image_alt": "A vape cartridge in front of a brown lab bottle labeled solvent and a small glass beaker",
+ "cat": "recalls",
+ "kind": "recall",
+ "state": "CO",
+ "source": "Colorado Marijuana Enforcement Division",
+ "fact_review": {
+  "text": "3d03b60afe165ab9",
+  "pages_opened": [
+   "https://drive.google.com/file/d/1w4xH0VN4gkB8tNRB-RntWZyggFg1Dn-g/view"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "ce5605b36c432db5",
+  "seen": "A brown lab bottle labeled solvent, a beaker of clear liquid and one vape cartridge. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-10-23T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/co-best-dabs-vape-solvent.jpg",
+ "thumb": "img/co-best-dabs-vape-solvent-sq.jpg",
+ "minutes": 2
+}

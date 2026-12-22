@@ -1,0 +1,92 @@
+{
+ "id": "nv-altered-after-testing",
+ "url": "https://ccb.nv.gov/wp-content/uploads/2026/10/AMENDED-Public-Health-Advisory-2026-01A.pdf",
+ "headline": "Nevada says this cannabis was changed after the lab took its sample",
+ "dek": "One lot failed when it was tested again. Others are listed as a precaution.",
+ "short": [
+  "The lot to avoid is Orange Juice Mac, 3.5 grams, batch F1H8OJM.",
+  "It failed for microbial contamination: Enterobacteriaceae and total coliforms.",
+  "Other flower and pre-rolls are listed because they couldn’t be tested again."
+ ],
+ "body": [
+  [
+   "p",
+   "Nevada’s Cannabis Compliance Board updated this warning on October 29. It covers whole flower and pre-rolls that had passed their first lab test."
+  ],
+  [
+   "h",
+   "What went wrong"
+  ],
+  [
+   "p",
+   "State agents found the cannabis was altered after the lab had already taken its sample. When it was tested again, one lot failed."
+  ],
+  [
+   "stat",
+   "F1H8OJM",
+   "The batch that failed. It’s Orange Juice Mac, 3.5 grams."
+  ],
+  [
+   "h",
+   "The longer list"
+  ],
+  [
+   "p",
+   "The other lots couldn’t be tested again and may have failed too, the state says. They include Bolo Runts, a Chemdog x Dosido pre-roll pack, Sour San Souci, White Tahoe Cookies and Fabuloso #2. The full list runs for pages in the state’s bulletin."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Compare the lot number on your package with the bulletin. The state tells people to avoid the Orange Juice Mac lot, and to avoid or take caution with the rest."
+  ]
+ ],
+ "callout": "Being on the longer list doesn’t mean a lot failed. It means the lot couldn’t be tested again.",
+ "checked_against": [
+  "https://ccb.nv.gov/wp-content/uploads/2026/10/AMENDED-Public-Health-Advisory-2026-01A.pdf"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "recalls",
+ "kind": "recall",
+ "state": "NV",
+ "source": "Nevada Cannabis Compliance Board",
+ "date": "2026-10-29",
+ "tags": [
+  "testing",
+  "flower",
+  "preroll",
+  "mold"
+ ],
+ "products": [
+  "flower",
+  "preroll"
+ ],
+ "importance": 7,
+ "image_alt": "Three clear tubes with pre-rolls inside next to a card that reads Nevada, check your lot number",
+ "fact_review": {
+  "text": "1f8be8e7225e7a91",
+  "pages_opened": [
+   "https://ccb.nv.gov/wp-content/uploads/2026/10/AMENDED-Public-Health-Advisory-2026-01A.pdf"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "7a4b9ad52f2c7b47",
+  "seen": "Three pre-rolls in clear tubes and a card: Nevada, passed, then changed, check your lot. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-10-29T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/nv-altered-after-testing.jpg",
+ "thumb": "img/nv-altered-after-testing-sq.jpg",
+ "minutes": 2
+}

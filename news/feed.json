@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T19:15:03+00:00",
+ "updated_at": "2026-12-22T20:33:00+00:00",
  "stories": [
   {
    "id": "medicare-medical-marijuana-june",
@@ -422,6 +422,34 @@
    "importance": 9
   },
   {
+   "id": "teens-adults-four-year-study",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43100028/",
+   "headline": "Teens or adults: who has a harder time with cannabis? A 4-year look",
+   "dek": "Teens had more signs of problem use. Stopping was linked to better mental health.",
+   "first_edition": true,
+   "related": [],
+   "cat": "health",
+   "kind": "research",
+   "source": "Psychological Medicine",
+   "date": "2026-11-27",
+   "tags": [
+    "youth",
+    "brain"
+   ],
+   "products": [],
+   "importance": 5,
+   "ev": 2,
+   "who": "274 people, ages 16 to 17 and 26 to 29 at the start",
+   "journal": "Psychological Medicine",
+   "design": "Four-year follow-up study",
+   "image_alt": "A clipboard with a two-column questionnaire for teens and adults and a pencil resting on it",
+   "published_at": "2026-11-27T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/teens-adults-four-year-study.jpg",
+   "thumb": "img/teens-adults-four-year-study-sq.jpg",
+   "minutes": 2
+  },
+  {
    "id": "or-recall",
    "cat": "recalls",
    "kind": "recall",
@@ -450,6 +478,64 @@
     "maine-grove-cannabis-advisory"
    ],
    "importance": 7
+  },
+  {
+   "id": "psychosis-age-149-studies",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261123005346.htm",
+   "headline": "Waiting until your 20s to use cannabis may not remove the psychosis risk",
+   "dek": "In 149 studies, users’ first episode came about 2.5 years earlier on average.",
+   "first_edition": true,
+   "related": [],
+   "cat": "health",
+   "kind": "research",
+   "source": "Biological Psychiatry",
+   "date": "2026-11-24",
+   "tags": [
+    "brain",
+    "youth"
+   ],
+   "products": [],
+   "importance": 7,
+   "ev": 2,
+   "who": "More than 71,000 people in 149 studies",
+   "journal": "Biological Psychiatry",
+   "design": "Analysis of 149 observational studies",
+   "image_alt": "A printed research report with a simple bar chart of three age groups, lying on a dark desk with a pen",
+   "published_at": "2026-11-24T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/psychosis-age-149-studies.jpg",
+   "thumb": "img/psychosis-age-149-studies-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "canada-daily-cannabis-alcohol",
+   "url": "https://www.cmaj.ca/content/cmaj/198/41/E1547.full.pdf",
+   "headline": "In Canada, more people now use cannabis every day than drink every day",
+   "dek": "It’s close overall. Among people under 50, cannabis is ahead.",
+   "first_edition": true,
+   "related": [],
+   "cat": "research",
+   "kind": "research",
+   "source": "Canadian Medical Association Journal",
+   "date": "2026-11-23",
+   "tags": [
+    "dosing"
+   ],
+   "products": [
+    "flower",
+    "preroll"
+   ],
+   "importance": 3,
+   "ev": 2,
+   "who": "Nearly 100,000 Canadian adults",
+   "journal": "Canadian Medical Association Journal",
+   "design": "National health survey, 2023 to 2024",
+   "image_alt": "A pint of beer with a card reading drink daily 5.2% next to a jar of cannabis with a card reading use cannabis daily 5.7%",
+   "published_at": "2026-11-23T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/canada-daily-cannabis-alcohol.jpg",
+   "thumb": "img/canada-daily-cannabis-alcohol-sq.jpg",
+   "minutes": 2
   },
   {
    "id": "memory-study",
@@ -486,6 +572,34 @@
    "importance": 5
   },
   {
+   "id": "ok-sol-terra-flower-november",
+   "url": "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-november-20-2026.html",
+   "headline": "It passed its lab test, then failed a random recheck in Oklahoma",
+   "dek": "38 packages of Sol Terra flower were recalled for yeast and mold.",
+   "first_edition": true,
+   "related": [],
+   "cat": "recalls",
+   "kind": "recall",
+   "state": "OK",
+   "source": "Oklahoma Medical Marijuana Authority",
+   "date": "2026-11-20",
+   "tags": [
+    "mold",
+    "flower",
+    "testing"
+   ],
+   "products": [
+    "flower"
+   ],
+   "importance": 7,
+   "image_alt": "A lab sheet stamped failed under a rubber stamp, with a small jar of cannabis flower beside it",
+   "published_at": "2026-11-20T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/ok-sol-terra-flower-november.jpg",
+   "thumb": "img/ok-sol-terra-flower-november-sq.jpg",
+   "minutes": 2
+  },
+  {
    "id": "sex-study",
    "cat": "research",
    "kind": "research",
@@ -518,6 +632,444 @@
     "stress-study"
    ],
    "importance": 5
+  },
+  {
+   "id": "siberia-tomb-cannabis-seeds",
+   "url": "https://mediarelations.unibe.ch/media_releases/2026/media_releases_2026/cannabis_was_used_as_an_intoxicant_as_early_as_2800_years_ago/index_eng.html",
+   "headline": "A 2,800-year-old tomb holds the oldest dated evidence of getting high",
+   "dek": "About 1,000 seeds and traces in human hair point to it.",
+   "first_edition": true,
+   "related": [],
+   "cat": "research",
+   "kind": "news",
+   "source": "University of Bern",
+   "date": "2026-11-05",
+   "tags": [
+    "flower"
+   ],
+   "products": [],
+   "importance": 2,
+   "image_alt": "An old clay bowl holding small brown cannabis seeds, with more seeds scattered on sandy ground",
+   "published_at": "2026-11-05T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/siberia-tomb-cannabis-seeds.jpg",
+   "thumb": "img/siberia-tomb-cannabis-seeds-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "election-massachusetts-idaho-votes",
+   "url": "https://www.marijuanamoment.net/massachusetts-voters-decide-to-keep-marijuana-sales-legal-rejecting-ballot-measure-bring-back-criminalization/",
+   "headline": "Massachusetts voted to keep its dispensaries open, about three to one",
+   "dek": "Idaho voters turned down a cannabis measure on the same day.",
+   "first_edition": true,
+   "related": [],
+   "cat": "laws",
+   "kind": "news",
+   "source": "Marijuana Moment",
+   "date": "2026-11-03",
+   "tags": [
+    "state-law"
+   ],
+   "products": [],
+   "importance": 6,
+   "image_alt": "A wooden ballot box with a folded ballot in the slot, next to a card reading Question 8, voters said no",
+   "published_at": "2026-11-03T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/election-massachusetts-idaho-votes.jpg",
+   "thumb": "img/election-massachusetts-idaho-votes-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "thc-cbd-pain-sleep-review",
+   "url": "https://themarijuanaherald.com/2026/11/trials-thc-cbd/",
+   "headline": "28 trials on THC and CBD: the best evidence was for sleep, not pain",
+   "dek": "Everyone in these studies had pain lasting more than three months.",
+   "first_edition": true,
+   "related": [],
+   "cat": "medical",
+   "kind": "research",
+   "source": "Frontiers in Pharmacology",
+   "date": "2026-11-03",
+   "tags": [
+    "pain",
+    "sleep",
+    "cbd",
+    "medical"
+   ],
+   "products": [
+    "tincture"
+   ],
+   "importance": 6,
+   "ev": 5,
+   "who": "3,058 adults with long-term pain",
+   "journal": "Frontiers in Pharmacology",
+   "design": "Review of 28 randomized trials",
+   "image_alt": "A tall stack of printed study reports with a top sheet reading 28 trials and a small THC and CBD dropper bottle beside it",
+   "published_at": "2026-11-03T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/thc-cbd-pain-sleep-review.jpg",
+   "thumb": "img/thc-cbd-pain-sleep-review-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "stroke-heart-survey-study",
+   "url": "https://newsroom.heart.org/news/cannabis-use-linked-to-an-increased-risk-of-cardiovascular-disease-especially-strokes",
+   "headline": "Even a few days of cannabis a month was linked to more strokes",
+   "dek": "A survey of 442,906 adults found the strongest link was with stroke.",
+   "first_edition": true,
+   "related": [],
+   "cat": "health",
+   "kind": "research",
+   "source": "American Heart Association",
+   "date": "2026-11-02",
+   "tags": [
+    "heart",
+    "brain"
+   ],
+   "products": [
+    "flower",
+    "edible",
+    "vape",
+    "preroll"
+   ],
+   "importance": 7,
+   "ev": 2,
+   "who": "442,906 U.S. adults, average age 49",
+   "journal": "American Heart Association Scientific Sessions 2026",
+   "design": "Phone surveys from 2020 to 2024, not yet peer reviewed",
+   "image_alt": "A doctor’s stethoscope lying next to a single pre-roll on a pale blue surface",
+   "published_at": "2026-11-02T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/stroke-heart-survey-study.jpg",
+   "thumb": "img/stroke-heart-survey-study-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "nv-altered-after-testing",
+   "url": "https://ccb.nv.gov/wp-content/uploads/2026/10/AMENDED-Public-Health-Advisory-2026-01A.pdf",
+   "headline": "Nevada says this cannabis was changed after the lab took its sample",
+   "dek": "One lot failed when it was tested again. Others are listed as a precaution.",
+   "first_edition": true,
+   "related": [],
+   "cat": "recalls",
+   "kind": "recall",
+   "state": "NV",
+   "source": "Nevada Cannabis Compliance Board",
+   "date": "2026-10-29",
+   "tags": [
+    "testing",
+    "flower",
+    "preroll",
+    "mold"
+   ],
+   "products": [
+    "flower",
+    "preroll"
+   ],
+   "importance": 7,
+   "image_alt": "Three clear tubes with pre-rolls inside next to a card that reads Nevada, check your lot number",
+   "published_at": "2026-10-29T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/nv-altered-after-testing.jpg",
+   "thumb": "img/nv-altered-after-testing-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "co-health-center-flower-mold",
+   "url": "https://med.colorado.gov/health-and-safety-advisory#nutritional-elements",
+   "headline": "Mold in some batches, pesticide in others: Colorado flower sold at 39 stores",
+   "dek": "Four strains grown by The Health Center are on the state’s list.",
+   "first_edition": true,
+   "related": [],
+   "date": "2026-10-27",
+   "tags": [
+    "mold",
+    "pesticides",
+    "flower",
+    "testing"
+   ],
+   "products": [
+    "flower"
+   ],
+   "importance": 7,
+   "notices": [
+    "https://drive.google.com/file/d/1JIj6AdFBVv4HvY20cfxZFBTYF6TpcysZ/view"
+   ],
+   "image_alt": "A dark flower pouch with a red do not use sticker standing next to a lab report listing mold and pesticide",
+   "cat": "recalls",
+   "kind": "recall",
+   "state": "CO",
+   "source": "Colorado Marijuana Enforcement Division",
+   "published_at": "2026-10-27T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/co-health-center-flower-mold.jpg",
+   "thumb": "img/co-health-center-flower-mold-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "co-best-dabs-vape-solvent",
+   "url": "https://med.colorado.gov/health-and-safety-advisory#colorados-best-dabs",
+   "headline": "A solvent turned up in these Colorado vapes, sold at 33 stores",
+   "dek": "The state has one report of someone having a bad reaction.",
+   "first_edition": true,
+   "related": [],
+   "date": "2026-10-23",
+   "tags": [
+    "vape",
+    "testing"
+   ],
+   "products": [
+    "vape"
+   ],
+   "importance": 7,
+   "notices": [
+    "https://drive.google.com/file/d/1w4xH0VN4gkB8tNRB-RntWZyggFg1Dn-g/view"
+   ],
+   "image_alt": "A vape cartridge in front of a brown lab bottle labeled solvent and a small glass beaker",
+   "cat": "recalls",
+   "kind": "recall",
+   "state": "CO",
+   "source": "Colorado Marijuana Enforcement Division",
+   "published_at": "2026-10-23T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/co-best-dabs-vape-solvent.jpg",
+   "thumb": "img/co-best-dabs-vape-solvent-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "ok-mixed-batch-recall-october",
+   "url": "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-october-20-2026.html",
+   "headline": "A clean batch was mixed with a failed one, and Oklahoma had to step in",
+   "dek": "The grower reported the problem itself, and the state thanked it in public.",
+   "first_edition": true,
+   "related": [],
+   "cat": "recalls",
+   "kind": "recall",
+   "state": "OK",
+   "source": "Oklahoma Medical Marijuana Authority",
+   "date": "2026-10-20",
+   "tags": [
+    "mold",
+    "flower",
+    "testing"
+   ],
+   "products": [
+    "flower"
+   ],
+   "importance": 6,
+   "image_alt": "Three small white bowls of cannabis flower with cards that read passed, failed and mixed",
+   "published_at": "2026-10-20T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/ok-mixed-batch-recall-october.jpg",
+   "thumb": "img/ok-mixed-batch-recall-october-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "ca-moca-caramel-allergens",
+   "url": "https://recalls.cannabis.ca.gov/recalls/6acfa151ab8f2053292de253",
+   "headline": "This cannabis caramel sauce left allergens off its label",
+   "dek": "Got a food allergy? Check your kitchen for MOCA Caramel Sauce, recalled in California.",
+   "first_edition": true,
+   "related": [],
+   "cat": "recalls",
+   "kind": "recall",
+   "state": "CA",
+   "source": "California Department of Cannabis Control",
+   "date": "2026-10-15",
+   "tags": [
+    "edible",
+    "labels"
+   ],
+   "products": [
+    "edible"
+   ],
+   "importance": 6,
+   "image_alt": "An open jar of cannabis caramel sauce with a spoon in front and a card that reads allergens not listed",
+   "published_at": "2026-10-15T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/ca-moca-caramel-allergens.jpg",
+   "thumb": "img/ca-moca-caramel-allergens-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "maine-the-b-maine-advisory",
+   "url": "https://www.maine.gov/dafs/ocp/recalls/the-b-maine-10-2026",
+   "headline": "A complaint about a grow site led Maine to unsafe flower and pre-rolls",
+   "dek": "Six medical products from The B Maine had unsafe levels of bacteria, yeast or mold.",
+   "first_edition": true,
+   "related": [],
+   "cat": "recalls",
+   "kind": "recall",
+   "state": "ME",
+   "source": "Maine Office of Cannabis Policy",
+   "date": "2026-10-14",
+   "tags": [
+    "mold",
+    "flower",
+    "preroll",
+    "medical",
+    "testing"
+   ],
+   "products": [
+    "flower",
+    "preroll"
+   ],
+   "importance": 7,
+   "image_alt": "A lab dish with patches of mold growing in it next to a magnifying glass and a flower sample tag",
+   "published_at": "2026-10-14T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/maine-the-b-maine-advisory.jpg",
+   "thumb": "img/maine-the-b-maine-advisory-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "ca-almora-lemonade-seal",
+   "url": "https://recalls.cannabis.ca.gov/recalls/6ac7e0b1a7cffa9387ad76c7",
+   "headline": "This THC lemonade was recalled because heat can make its seal fail",
+   "dek": "California says the problem is the bottle, not a failed lab test.",
+   "first_edition": true,
+   "related": [],
+   "cat": "recalls",
+   "kind": "recall",
+   "state": "CA",
+   "source": "California Department of Cannabis Control",
+   "date": "2026-10-13",
+   "tags": [
+    "drinks",
+    "testing"
+   ],
+   "products": [
+    "edible"
+   ],
+   "importance": 6,
+   "image_alt": "A glass bottle of pink THC lemonade with its cap off and lying beside it on a stone counter",
+   "published_at": "2026-10-13T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/ca-almora-lemonade-seal.jpg",
+   "thumb": "img/ca-almora-lemonade-seal-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "co-craft-vapes-warnings",
+   "url": "https://med.colorado.gov/health-and-safety-advisory#staycon-craft",
+   "headline": "Colorado warned about one vape brand four times in three weeks",
+   "dek": "People have reported getting sick. The Craft vapes were sold at hundreds of stores.",
+   "first_edition": true,
+   "related": [],
+   "date": "2026-10-13",
+   "tags": [
+    "vape",
+    "pesticides",
+    "testing"
+   ],
+   "products": [
+    "vape"
+   ],
+   "importance": 8,
+   "notices": [
+    "https://drive.google.com/file/d/1Aw1VharZnUsiecFAjrUxjMMGrPhrLUQ_/view",
+    "https://drive.google.com/file/d/18juMY301rCChOGypColc3V-8aHE--r7H/view",
+    "https://drive.google.com/file/d/1xaQQuTQfAf2MJdeO6wHiV4HMwsAvju5y/view",
+    "https://drive.google.com/file/d/1FBZJyY9P2TuoenCS54VgZcRV9RfI4fKf/view"
+   ],
+   "image_alt": "Five amber vape cartridges standing in a row in front of a card that reads Health advisory, check your vape",
+   "cat": "recalls",
+   "kind": "recall",
+   "state": "CO",
+   "source": "Colorado Marijuana Enforcement Division",
+   "published_at": "2026-10-13T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/co-craft-vapes-warnings.jpg",
+   "thumb": "img/co-craft-vapes-warnings-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "sleep-wrist-monitor-study",
+   "url": "https://news.northwestern.edu/stories/2026/10/think-cannabis-helps-you-sleep-better-think-again?fj=1",
+   "headline": "They thought they slept fine. Their wrist monitors disagreed.",
+   "dek": "A study followed cannabis users and non-users for nearly 35 years.",
+   "first_edition": true,
+   "related": [],
+   "cat": "research",
+   "kind": "research",
+   "source": "JAMA Network Open",
+   "date": "2026-10-09",
+   "tags": [
+    "sleep"
+   ],
+   "products": [],
+   "importance": 7,
+   "ev": 2,
+   "who": "1,266 adults followed since young adulthood",
+   "journal": "JAMA Network Open",
+   "design": "Long-term follow-up with a week of wrist monitoring",
+   "image_alt": "A wrist sleep tracker showing a broken-up sleep graph next to a pre-roll on dark blue bedding",
+   "published_at": "2026-10-09T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/sleep-wrist-monitor-study.jpg",
+   "thumb": "img/sleep-wrist-monitor-study-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "ohio-edible-drink-limits",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-1301:18-4-06",
+   "headline": "Ohio’s edible limit: 10 mg a serving, 100 mg a pack",
+   "dek": "The rule took effect October 5. Drinks, vapes and flower have limits too.",
+   "first_edition": true,
+   "related": [],
+   "cat": "laws",
+   "kind": "news",
+   "source": "Ohio Administrative Code",
+   "date": "2026-10-05",
+   "tags": [
+    "state-law",
+    "edible",
+    "drinks",
+    "dosing"
+   ],
+   "products": [
+    "edible",
+    "vape",
+    "flower"
+   ],
+   "importance": 5,
+   "image_alt": "Ten sugar-coated gummies lined up in two rows in front of a card reading Ohio limit, 10 mg a serving, 100 mg a pack",
+   "published_at": "2026-10-05T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/ohio-edible-drink-limits.jpg",
+   "thumb": "img/ohio-edible-drink-limits-sq.jpg",
+   "minutes": 2
+  },
+  {
+   "id": "ct-october-cannabis-changes",
+   "url": "https://portal.ct.gov/cannabis/-/media/cannabis/notices/2026/10012026-2026-legislative-updates.pdf",
+   "headline": "Connecticut just opened its dispensaries to out-of-state patients",
+   "dek": "Adult shoppers get something too: creams, capsules and rosin are now allowed.",
+   "first_edition": true,
+   "related": [],
+   "cat": "laws",
+   "kind": "news",
+   "source": "State of Connecticut",
+   "date": "2026-10-01",
+   "tags": [
+    "state-law",
+    "medical",
+    "concentrate",
+    "drinks",
+    "potency"
+   ],
+   "products": [
+    "concentrate",
+    "topical",
+    "tincture"
+   ],
+   "importance": 5,
+   "image_alt": "A cream pump, a dropper bottle and a bottle of capsules on a shop counter with a sign reading Connecticut, now for adults",
+   "published_at": "2026-10-01T16:00:00+00:00",
+   "last_checked": "2026-12-22",
+   "image": "img/ct-october-cannabis-changes.jpg",
+   "thumb": "img/ct-october-cannabis-changes-sq.jpg",
+   "minutes": 2
   },
   {
    "id": "driving-study",

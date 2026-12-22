@@ -1,0 +1,86 @@
+{
+ "id": "ok-sol-terra-flower-november",
+ "url": "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-november-20-2026.html",
+ "headline": "It passed its lab test, then failed a random recheck in Oklahoma",
+ "dek": "38 packages of Sol Terra flower were recalled for yeast and mold.",
+ "short": [
+  "The flower was grown by Sol Terra, a licensed Oklahoma grower.",
+  "The strain is Strawberry Bubbles, sold under names like A Buds and Popcorn.",
+  "Some Sol Terra Strawberry Cookies packages are on the list too."
+ ],
+ "body": [
+  [
+   "p",
+   "Oklahoma’s medical marijuana agency recalled this flower on November 20. It had already passed its required lab test."
+  ],
+  [
+   "h",
+   "How it was caught"
+  ],
+  [
+   "p",
+   "The agency picks products at random and tests them again. This time the flower had more yeast and mold than the state allows."
+  ],
+  [
+   "stat",
+   "38 packages",
+   "Of flower are part of the recall."
+  ],
+  [
+   "p",
+   "The Strawberry Cookies packages are included because they contain some of the Strawberry Bubbles flower that failed."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Look for test batch H100.F4.070626.SBB on the label, or production batch MH.MR.092326.SC on Strawberry Cookies. If yours is on the state’s list, throw it away or contact the dispensary. If you had a bad reaction, the state says to contact your doctor right away."
+  ]
+ ],
+ "callout": "The state’s list shows some of these packages were put together as far back as July 31.",
+ "checked_against": [
+  "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-november-20-2026.html"
+ ],
+ "first_edition": true,
+ "related": [],
+ "cat": "recalls",
+ "kind": "recall",
+ "state": "OK",
+ "source": "Oklahoma Medical Marijuana Authority",
+ "date": "2026-11-20",
+ "tags": [
+  "mold",
+  "flower",
+  "testing"
+ ],
+ "products": [
+  "flower"
+ ],
+ "importance": 7,
+ "image_alt": "A lab sheet stamped failed under a rubber stamp, with a small jar of cannabis flower beside it",
+ "fact_review": {
+  "text": "b9e2b0a49cf50028",
+  "pages_opened": [
+   "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-november-20-2026.html"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "the writer, second pass against the source pages"
+ },
+ "cover_review": {
+  "file": "78eed2635f5e6cc2",
+  "seen": "A random retest sheet stamped failed, a rubber stamp and a jar of cannabis flower. (Checked by the maker.)",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "published_at": "2026-11-20T16:00:00+00:00",
+ "last_checked": "2026-12-22",
+ "image": "img/ok-sol-terra-flower-november.jpg",
+ "thumb": "img/ok-sol-terra-flower-november-sq.jpg",
+ "minutes": 2
+}
