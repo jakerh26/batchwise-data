@@ -55,7 +55,10 @@ giving each batch its own reason when the state gave one shared reason; naming a
    cut, then checked again. Then record it, using the code `publish.py wording` prints:
    `"fact_review": {"text": "<code>", "pages_opened": ["<url>", ...], "all_supported": true, "problems": []}`
    `publish.py` refuses the story without this, and refuses it again if a single word changes afterwards.
-3. Can't prove the main point? Drop the story. A page that won't open can't be a source.
+3. Can't prove the main point? Drop the story. A page that won't open can't be a source. When WebFetch can't open an official page
+   (maine.gov does this), load the cloud browser tools (`mcp__remote-browser__`) with a tool search and read it there before giving up.
+   A recall held only because its page wouldn't open is an open problem (section 7), so the next run tries again.
+   News reports get details wrong: when one disagrees with the state's page, the state's page wins.
 4. A picture's words follow the same rule: only facts from the story.
 
 ## 3. Write it (`drafts/ID.json`; copy the shape of a file in `stories/`)
