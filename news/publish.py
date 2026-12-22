@@ -268,6 +268,7 @@ def main(cmd, args):
             if len(x.get("related", [])) < 3 and (today - dt.date.fromisoformat(x["date"])).days <= 14 and not x.get("background"): print(x["id"], len(x.get("related", [])), "-", x["headline"])
         return 0
     if cmd == "recalls":
+        if dt.datetime.now(ZoneInfo("America/New_York")).hour >= 10: print("recalls are done once a day, in the morning run: skip them"); return 0
         when, new = new_recalls(f, today)
         if not when: print("no recall list yet: see section 1a"); return 1
         print("recall page copied", dt.datetime.fromisoformat(when).astimezone(ZoneInfo("America/New_York")).strftime("%Y-%m-%d %I:%M %p"), "-", len(new), "not dealt with yet")

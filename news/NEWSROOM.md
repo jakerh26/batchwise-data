@@ -9,7 +9,7 @@ picture for it, checks everything, and publishes it here. The app reads `feed.js
 2. First run of the day only: `python3 publish.py due`. Reopen the source of each story listed (up to 6) and compare every fact and
    number. Still right: `publish.py audited ID`. Wrong or changed: correct it (section 6) before looking for anything new.
 3. `python3 publish.py today`, `python3 publish.py seen`, and read `feed.json`.
-4. **Recalls: `python3 publish.py recalls`, nothing else** (section 1a). Never search the web or open state pages looking for recalls.
+4. **Recalls: the 7:47 AM run only** (section 1a). Every later run skips recalls completely: don't open the list, don't search, don't look at state pages.
    Then take a **quick look** for the rest: up to 12 searches or pages. Law, studies, agencies, products.
    The first run of the day covers everything since last night and may use up to 25.
 5. **Nothing new worth telling? That is the normal result.** Note what you passed on (`publish.py seen URL "why"`), run
@@ -18,11 +18,11 @@ picture for it, checks everything, and publishes it here. The app reads `feed.js
 
 ## 1. Find what's new
 - Read `feed.json` first so you know what is already published.
-- Recalls come from the recall page's list (section 1a), not from searching.
+- Recalls come from the recall page's list, in the morning run only (section 1a), never from searching. A search result about one? Pass over it.
 - Search the web (WebSearch, then WebFetch the pages you use) since the last run (`updated_at` in `feed.json`), at least the last 24 hours:
   federal and state law changes; new studies (PubMed, JAMA, journals, university press offices);
   health agency warnings (FDA, CDC, WHO); product, testing and label news; industry news only if it changes something for shoppers.
-- Recalls first, always. Then what matters most to someone who buys cannabis legally.
+- In the morning run, recalls first. Then what matters most to someone who buys cannabis legally.
 - At most 6 stories a day besides recalls (`publish.py` enforces it). If nothing is good enough, publish nothing. Never pad.
 - **Update old stories.** If news changes something in the feed (a ruling, an expanded recall, a retraction), write a new
   story and put the old ID in `replaces`. If a published story turns out to be wrong, `publish.py remove ID "why"`.
@@ -30,9 +30,10 @@ picture for it, checks everything, and publishes it here. The app reads `feed.js
 ## 1a. Recalls: one check a day, done by the server
 The app's server already reads every state's recall page each morning at 5:30 for the recall page. The news uses that same list, so a recall is
 in both places and nobody checks twice.
-1. First run of the day only, get this morning's copy: `gh api -X POST repos/jakerh26/batchwise-data/actions/workflows/problems.yml/dispatches -f ref=main; sleep 90`.
-   If that fails, go on: the copy also runs by itself later in the day.
-2. Every run: `git fetch -q --depth=50 origin main; python3 publish.py recalls` lists what's on the recall page and has no story yet. Usually none.
+1. The 7:47 AM run only. Get this morning's copy: `gh api -X POST repos/jakerh26/batchwise-data/actions/workflows/problems.yml/dispatches -f ref=main; sleep 90`.
+   If that fails, use the copy that's there; tomorrow morning picks up the rest.
+2. Then `git fetch -q --depth=50 origin main; python3 publish.py recalls` lists what's on the recall page and has no story yet. Usually none.
+   After 10 AM the command refuses: that's on purpose, not a problem to fix.
 3. Every real new recall gets a story. Several from one state in the same days are **one** story; if that story is already out, write
    the updated one and put the old ID in `replaces`. Open the state's page for these only, to prove the facts. List every notice it covers in
    `"notices": ["<url>", ...]`, the old story's too. Not limited to 2 a run.
