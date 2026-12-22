@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:33:05+00:00",
+ "updated_at": "2026-12-22T22:10:59+00:00",
  "stories": [
   {
    "id": "medicare-medical-marijuana-june",
@@ -181,6 +181,32 @@
     "maine-the-b-maine-advisory"
    ],
    "importance": 7
+  },
+  {
+   "id": "va-retail-store-rules",
+   "cat": "laws",
+   "kind": "news",
+   "date": "2026-12-16",
+   "source": "Virginia Cannabis Control Authority",
+   "url": "https://cca.virginia.gov/retailmarijuanamarket",
+   "tags": [
+    "state-law"
+   ],
+   "products": [
+    "flower",
+    "edible",
+    "concentrate"
+   ],
+   "importance": 6,
+   "related": [],
+   "image_alt": "A brown paper shopping bag printed with Virginia cannabis store sales start July 1, 2027, beside a jar of cannabis flower",
+   "headline": "Virginia just set the rules for its adult-use cannabis stores",
+   "dek": "Sales start July 1, 2027, for adults 21 and older. Until then, non-medical sales are still illegal.",
+   "last_checked": "2026-12-22",
+   "image": "img/va-retail-store-rules.jpg",
+   "thumb": "img/va-retail-store-rules-sq.jpg",
+   "published_at": "2026-12-22T22:10:59+00:00",
+   "minutes": 2
   },
   {
    "id": "ok-preroll-recalls-december",
