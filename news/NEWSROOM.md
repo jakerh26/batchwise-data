@@ -11,7 +11,7 @@ picture for it, checks everything, and publishes it here. The app reads `feed.js
 3. `python3 publish.py today`, `python3 publish.py seen`, and read `feed.json`.
 4. Take a **quick look**: up to 12 searches or pages. Recalls first, then law, studies, agencies, products.
    The first run of the day covers everything since last night and may use up to 25.
-5. **Nothing new worth telling? That is the normal result.** Do section 1b if `publish.py thin` lists a story and has any left today. Then note what you passed on (`publish.py seen URL "why"`), run
+5. **Nothing new worth telling? That is the normal result.** Note what you passed on (`publish.py seen URL "why"`), run
    `bash ship.sh "Checked, nothing new"`, and stop. Don't notify anyone, don't stretch.
 6. Something good? Up to 2 stories a run (recalls first), all the way through steps 2 to 6. Never rush one to beat the clock.
 
@@ -25,7 +25,9 @@ picture for it, checks everything, and publishes it here. The app reads `feed.js
 - **Update old stories.** If news changes something in the feed (a ruling, an expanded recall, a retraction), write a new
   story and put the old ID in `replaces`. If a published story turns out to be wrong, `publish.py remove ID "why"`.
 
-## 1b. Background stories, on quiet runs
+## 1b. Background stories: OFF
+**Off until Jake turns it on. Skip this section unless this run's own instructions ask for background stories.**
+
 Someone who reads a big story wants the rest of it. When a run finds nothing new, `python3 publish.py thin` lists recent stories with fewer
 than 3 truly related ones, newest first. Take the **top one** and write up to **2** stories a run (3 a day, inside the 6) that a reader of it
 would tap next: what the words in it mean, how the decision works and what happens next, what it changes for shoppers, or the key event
