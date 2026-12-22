@@ -6,28 +6,33 @@
  "source": "FOX19",
  "url": "https://www.fox19.com/2026/12/11/hemp-industry-calls-ban-that-takes-effect-friday-devastating-hope-dims-last-minute-deal/",
  "headline": "Hemp sellers say the new ban even catches CBD lotions",
- "dek": "The industry lost its last-minute fight. Now it says products that don’t get you high are caught too.",
+ "dek": "A last-minute deal didn’t come. Advocates say products that don’t get you high are caught too.",
  "short": [
-  "The federal hemp limit took effect Dec 11 with no delay.",
-  "Advocates say it’s low enough to ban some topical pain lotions.",
-  "Full-spectrum CBD with trace THC can go over the limit too."
+  "The federal hemp limit took effect December 11 with no last-minute deal.",
+  "Advocates say it bans many products that don’t get you high.",
+  "They point to pain-relief lotions and full-spectrum CBD."
  ],
  "body": [
   [
    "p",
-   "Hemp businesses spent the year hoping Congress would push back the date. It didn’t."
+   "Hemp businesses hoped a provision to save the industry would be added to the bill that keeps the government open. It wasn’t, and the ban took effect."
   ],
   [
    "p",
-   "As the limit took effect, industry advocates called it devastating. Their main complaint: the threshold is so low it sweeps in products that don’t get anyone high, including some pain-relief lotions."
+   "One advocate called the ban devastating. Her side says the limit is so low that it also bans many hemp products that don’t get anyone high."
   ],
   [
    "h",
-   "Why CBD gets caught"
+   "What they say gets caught"
   ],
   [
    "p",
-   "Many full-spectrum CBD products contain tiny amounts of THC. Across a whole bottle or jar, those traces can add up past 0.4 mg."
+   "Advocates name two examples: full-spectrum CBD products and pain-relief lotions you rub on your skin. The industry had offered a limit on THC per serving instead."
+  ],
+  [
+   "stat",
+   "0.4 mg",
+   "The new limit on total THC per container for hemp products."
   ],
   [
    "h",
@@ -35,10 +40,10 @@
   ],
   [
    "p",
-   "Supporters say the ban closes a loophole that let untested THC products reach teens through gas stations and smoke shops."
+   "Supporters say the ban protects people, especially youth, from hemp products that can get them high. Those products were sold in places like gas stations, and were sometimes available to teens."
   ]
  ],
- "callout": "This story reflects the industry’s view. How the rules are enforced will decide what actually leaves shelves.",
+ "callout": "This story reflects what the industry says about the ban. It isn’t a ruling on any specific product.",
  "tags": [
   "hemp",
   "cbd"
@@ -61,5 +66,6 @@
   "looks_real": true,
   "square_ok": true,
   "obvious": true
- }
+ },
+ "last_checked": "2026-12-21"
 }

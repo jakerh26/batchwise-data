@@ -14,7 +14,7 @@
  "short": [
   "40 adults took 0, 2, 10 or 20 mg THC gummies, then drove a simulator.",
   "10 and 20 mg made people weave more in their lane.",
-  "Average peak blood THC was 3.4 ng/mL at the highest dose."
+  "Average blood THC peaked at 3.4 ng/mL after the highest dose."
  ],
  "body": [
   [
@@ -31,16 +31,16 @@
   ],
   [
    "p",
-   "At 10 mg and 20 mg, drivers drifted around their lane more. At 20 mg, they also reacted slower and had a harder time holding a steady speed. At 2 mg there was no clear effect."
+   "At 10 mg and 20 mg, drivers drifted around their lane more. At 20 mg, they also reacted slower and had a harder time holding a steady speed. Even at 2 mg, reactions were slightly slower."
   ],
   [
    "stat",
    "3.4 ng/mL",
-   "Peak blood THC after a 20 mg gummy. Some places use 2 or 5 ng/mL as the legal limit."
+   "Average peak blood THC after a 20 mg gummy. Legal limits are commonly 2 or 5 ng/mL."
   ],
   [
    "p",
-   "People also felt less willing to drive as the dose went up. But at a 5 ng/mL limit, the average reading would have passed."
+   "People also felt less willing to drive as the dose went up. But at a 5 ng/mL limit, the average peak would have been under the line."
   ],
   [
    "h",
@@ -51,7 +51,7 @@
    "A low blood test doesn’t mean you’re fine to drive, and neither does feeling okay. If you take an edible, plan a ride."
   ]
  ],
- "callout": "The simulator drive was a simple country road, not city traffic. It didn’t test braking or spotting hazards, and how long impairment lasts is still unclear.",
+ "callout": "The simulator drive was a simple country road with few distractions. It didn’t test spotting hazards, and how long impairment lasts past 5 hours is still unknown.",
  "tags": [
   "driving",
   "edible",
@@ -76,5 +76,6 @@
   "looks_real": true,
   "square_ok": true,
   "obvious": true
- }
+ },
+ "last_checked": "2026-12-21"
 }

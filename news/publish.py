@@ -2,10 +2,15 @@
 
     python3 publish.py check  drafts/ID.json ...     only check
     python3 publish.py add    drafts/ID.json ...     check, make the image sizes, add to feed.json
-    python3 publish.py seen                          pages already judged in the last 21 days (don't look at them again)
-    python3 publish.py seen URL "why not" ...        note pages you looked at and passed on
+    python3 publish.py wording drafts/ID.json        every sentence that needs proof, and the code for fact_review.text
+    python3 publish.py fingerprint ID                the code for cover_review.file
     python3 publish.py today                         how many stories went out today
-    python3 publish.py fingerprint ID            the code for cover_review.file
+    python3 publish.py seen [URL "why not" ...]      pages already judged; with arguments, add some
+    python3 publish.py due                           published stories to compare with their sources again
+    python3 publish.py audited ID ...                compared and still right
+    python3 publish.py problems                      open problems, how often fixing failed, and whether Jake knows
+    python3 publish.py problem KEY "what"            note a problem you couldn't fix this run
+    python3 publish.py solved KEY / told KEY         fixed / Jake has been told
     python3 publish.py remove ID "reason"            take a story down
 
 A draft is one JSON file; its cover is covers-out/ID.jpg (1200x750). See NEWSROOM.md for how to write one.
@@ -51,6 +56,55 @@ def alike(a, b): return max(0, sum(x * y for x, y in zip(a, b)))
 def fingerprint(path): return hashlib.sha256(Path(path).read_bytes()).hexdigest()[:16]
 
 
+# ---- facts: every sentence has to point at what the source says. Nothing is guessed, filled in or "probably".
+ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = dict(zip("twenty thirty forty fifty sixty seventy eighty ninety".split(), range(20, 100, 10)))
+GUESS = re.compile(r"\b(probably|likely|presumably|possibly|perhaps|maybe|reportedly|allegedly|rumou?red|it seems|seems to|appears to|we think|we believe|experts say|sources say|could mean|suggests?)\b", re.I)
+
+
+def numbers(t):
+    """Every number in a text, written as digits or words, so 'Thirty-six' and '36' count as the same."""
+    t = t.lower().replace(",", ""); out = {x.rstrip(".").rstrip("0").rstrip(".") if "." in x else x.lstrip("0") or "0" for x in re.findall(r"\d+(?:\.\d+)?", t)}
+    for a, b in re.findall(r"\b(" + "|".join(TENS) + r")(?:[- ](" + "|".join(ONES[1:10]) + r"))?\b", t): out.add(str(TENS[a] + (ONES.index(b) if b else 0)))
+    rest = re.sub(r"\b(" + "|".join(TENS) + r")[- ]\w+", " ", t)
+    return out | {str(i) for i, w in enumerate(ONES) if i > 1 and re.search(rf"\b{w}\b", rest)}
+
+
+def sentences(s):
+    """Everything in a story a reader could take as a fact, one sentence at a time."""
+    cut = lambda t: [x.strip() for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\u201c])", t) if x.strip()]
+    out = [s["headline"], *cut(s["dek"]), *s["short"], *cut(s["callout"])]
+    for b in s["body"]: out += cut(b[1]) if b[0] == "p" else [f"{b[1]}: {b[2]}"] if b[0] == "stat" else []
+    return out + [s[k] for k in ("who", "journal", "design") if s.get(k)]
+
+
+def text_print(s): return hashlib.sha256("\n".join(sentences(s) + [b[1] for b in s["body"] if b[0] == "h"]).encode()).hexdigest()[:16]
+
+
+def check_facts(s):
+    e = []; have = {f.get("text", ""): f for f in s.get("facts", [])}; pages = {s.get("url"), *s.get("checked_against", [])}; advice = 0
+    for t in sentences(s):
+        f = have.get(t)
+        if not f: e.append(f"no proof given for: {t[:70]}"); continue
+        said = f.get("source_says", "")
+        if f.get("kind") == "advice":                  # "Check your batch number": tells people what to do, claims nothing
+            advice += 1
+            if numbers(t): e.append(f"has a number, so it is a fact, not advice: {t[:70]}")
+            continue
+        if f.get("url") not in pages: e.append(f"proof must point at a page in url or checked_against: {t[:60]}")
+        if words(said) < 4: e.append(f"source_says is empty or too thin for: {t[:60]}")
+        miss = numbers(t) - numbers(said) - (numbers(f["math"]) if f.get("math") else set())
+        if miss: e.append(f"number {', '.join(sorted(miss))} isn't in what the source says: {t[:60]}")
+        g = GUESS.search(t)
+        if g and g.group(0).lower() not in said.lower(): e.append(f"sounds like a guess ('{g.group(0)}') that the source doesn't make: {t[:60]}")
+    if advice > 6: e.append(f"{advice} sentences marked as advice (6 at most)")
+    r = s.get("fact_review", {})
+    if r.get("text") != text_print(s): e.append("fact_review.text doesn't match this wording: have it fact-checked, then use `publish.py wording drafts/ID.json`")
+    if r.get("all_supported") is not True or r.get("problems"): e.append(f"the fact checker found problems: {r.get('problems') or 'all_supported is not true'}")
+    if len(r.get("pages_opened", [])) < 1 or not set(r.get("pages_opened", [])) <= pages: e.append("fact_review.pages_opened: the source pages the checker opened itself")
+    return e
+
+
 def words(t): return len(t.split())
 def feed():
     p = ROOT / "feed.json"
@@ -71,10 +125,12 @@ def check(s, cover, existing, today):
         age = (today - dt.date.fromisoformat(s["date"])).days
         need(age >= 0, "date is in the future"); need(age <= s.get("max_age_days", 45 if s["kind"] == "research" else 21), f"too old ({age} days)")
     except ValueError: e.append("date must be YYYY-MM-DD")
-    if s["kind"] != "guide":
+    if s["kind"] == "guide": need(len(s.get("checked_against", [])) >= 2, "a guide needs at least two official or expert pages in checked_against")
+    else:
         u = urlsplit(s.get("url", "")); need(u.scheme == "https" and "." in u.netloc, "url: the https page the story is based on")
         need(len(s.get("checked_against", [])) >= 1, "checked_against: at least one page you opened to confirm the facts")
         if s["kind"] == "news": need(len({urlsplit(x).netloc for x in s.get("checked_against", []) + [s.get("url", "")]}) >= 2 or u.netloc.endswith((".gov", "who.int")), "news needs two different sites, or one official one")
+        if s["kind"] == "recall": need(re.fullmatch(r"[A-Z]{2}", s.get("state", "")), "state: the two-letter state the recall is in (the app puts it first for people there)")
         if s["kind"] == "recall": need(".gov" in u.netloc or "state." in u.netloc or u.netloc.endswith("oklahoma.gov"), "a recall must come from the state's own page")
     need(20 <= len(s["headline"]) <= 80, f"headline is {len(s['headline'])} characters (20-80)"); need(len(s["dek"]) <= 140, f"dek is {len(s['dek'])} characters (max 140)")
     need(len(s["short"]) == 3 and all(words(x) <= 18 for x in s["short"]), "short: exactly 3 lines, 18 words each at most")
@@ -97,7 +153,9 @@ def check(s, cover, existing, today):
         if x["id"] == s["id"] or x["id"] in s.get("replaces", []): continue
         need(not s.get("url") or x.get("url") != s["url"], f"same page as {x['id']}")
         need(difflib.SequenceMatcher(None, x["headline"].lower(), s["headline"].lower()).ratio() < .72, f"headline too close to {x['id']}")
-    if not cover.exists(): e.append(f"no cover at {cover}")
+    e += check_facts(s)
+    if s.get("correction"): need(any(x["id"] == s["id"] for x in existing), "correction is only for a story that is already out"); need(words(s["correction"]) <= 30, "correction: one short sentence")
+    elif not cover.exists(): e.append(f"no cover at {cover}")
     else:
         im = Image.open(cover).convert("RGB"); need(im.size == (1200, 750), f"cover is {im.size}, not 1200x750")
         need(max(ImageStat.Stat(im).stddev) > 18, "cover looks blank"); need(sum(ImageStat.Stat(im).mean) / 3 > 35, "cover is too dark")
@@ -132,38 +190,85 @@ def eastern(): return dt.datetime.now(ZoneInfo("America/New_York")).date()
 def published_today(f): return [x for x in f["stories"] if x["kind"] != "recall" and not x.get("first_edition") and dt.datetime.fromisoformat(x["published_at"]).astimezone(ZoneInfo("America/New_York")).date() == eastern()]
 
 
+def load(name): q = ROOT / f"{name}.json"; return json.loads(q.read_text()) if q.exists() else []
+def save(name, d): (ROOT / f"{name}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1))
+
+
+def op_seen(f, today, *a):
+    d = [x for x in load("seen") if (today - dt.date.fromisoformat(x["on"])).days <= 21]
+    for u, why in zip(a[::2], a[1::2]): d = [x for x in d if x["url"] != u] + [{"url": u, "why": why[:120], "on": str(today)}]
+    save("seen", d)
+
+
+def op_problem(f, today, key, what):                   # the same key again counts as another failed try
+    d = load("problems"); old = next((x for x in d if x["key"] == key), {"key": key, "since": str(today), "tries": 0, "told_jake": False}); old.update(what=what[:300], tries=old["tries"] + 1)
+    save("problems", [x for x in d if x["key"] != key] + [old]); print(f"{key}: try {old['tries']}." + (" Ask Jake now (last resort)." if old["tries"] >= 2 and not old["told_jake"] else ""))
+
+
+def op_solved(f, today, key): save("problems", [x for x in load("problems") if x["key"] != key])
+def op_told(f, today, key): save("problems", [{**x, "told_jake": True} if x["key"] == key else x for x in load("problems")])
+
+
+def op_audited(f, today, *ids):
+    for i in ids:
+        q = ROOT / "stories" / f"{i}.json"
+        if q.exists(): q.write_text(json.dumps({**json.loads(q.read_text()), "last_checked": str(today)}, ensure_ascii=False, indent=1))
+
+
+def op_remove(f, today, i, why):
+    f["stories"] = [x for x in f["stories"] if x["id"] != i]; (ROOT / "stories" / f"{i}.json").unlink(missing_ok=True); f["updated_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"); save("feed", f); print("took down", i, "-", why)
+
+
+OPS = {"seen": op_seen, "problem": op_problem, "solved": op_solved, "told": op_told, "audited": op_audited, "remove": op_remove}
+
+
 def main(cmd, args):
     f = feed(); today = eastern()
     if cmd == "today":
         n = len(published_today(f)); print(n, "published today,", max(0, PER_DAY - n), "left (recalls don't count)"); return 0
-    if cmd == "seen":
-        q = ROOT / "seen.json"; d = json.loads(q.read_text()) if q.exists() else []; d = [x for x in d if (today - dt.date.fromisoformat(x["on"])).days <= 21]
-        if not args: [print(x["on"], x["url"], "-", x["why"]) for x in d]; return 0
-        for u, why in zip(args[::2], args[1::2]): d = [x for x in d if x["url"] != u] + [{"url": u, "why": why[:120], "on": str(today)}]
-        q.write_text(json.dumps(d, ensure_ascii=False, indent=1)); return 0
+    if cmd == "wording":
+        for a in args: s = json.loads(Path(a).read_text()); print(s["id"], text_print(s)); [print("  ", x) for x in sentences(s)]
+        return 0
+    if cmd == "due":                                   # stories to compare with their sources again: fresh recalls daily, everything else once a week
+        for x in f["stories"]:
+            s = json.loads((ROOT / "stories" / f"{x['id']}.json").read_text()); n = (today - dt.date.fromisoformat(s.get("last_checked", "2020-01-01"))).days
+            if (today - dt.date.fromisoformat(s["date"])).days <= 60 and n >= (1 if s["kind"] == "recall" and (today - dt.date.fromisoformat(s["date"])).days <= 14 else 7): print(s["id"], "-", s.get("url") or s.get("checked_against"))
+        return 0
+    if cmd in OPS and args or cmd == "replay":         # small changes are written down, so ship.sh can redo them on top of another run's version
+        q = ROOT / "drafts" / "ops.jsonl"
+        if cmd == "replay": ops = [json.loads(l) for l in q.read_text().splitlines()] if q.exists() else []
+        else: ops = [[cmd, *args]]; q.parent.mkdir(exist_ok=True); q.open("a").write(json.dumps(ops[0]) + "\n")
+        for c, *a in ops: OPS[c](f, today, *a)
+        return 0
+    if cmd in ("seen", "problems"): [print(json.dumps(x, ensure_ascii=False)) for x in load(cmd)]; return 0
     if cmd == "fingerprint":
         for a in args: print(a, fingerprint(ROOT / "covers-out" / f"{a}.jpg"))
         return 0
-    if cmd == "remove":
-        f["stories"] = [x for x in f["stories"] if x["id"] != args[0]]; (ROOT / "stories" / f"{args[0]}.json").unlink(missing_ok=True)
-    else:
+    if cmd not in ("check", "add"): sys.exit(__doc__)
+    if True:
         bad = 0; good = []
         for a in args:
             s = json.loads(Path(a).read_text()); cover = ROOT / "covers-out" / f"{s.get('id')}.jpg"
             e = check(s, cover, f["stories"] + [g for g, _ in good], today); print(("FAIL " if e else "ok   ") + str(s.get("id"))); [print("   -", x) for x in e]
             bad += bool(e); good += [] if e else [(s, cover)]
-        known = {x["id"] for x in f["stories"]}; fresh = [s for s, _ in good if s["kind"] != "recall" and s["id"] not in known]
+        (ROOT / "stories").mkdir(exist_ok=True); known = {x["id"] for x in f["stories"]}; fresh = [s for s, _ in good if s["kind"] != "recall" and s["id"] not in known]
         if len(published_today(f)) + len(fresh) > PER_DAY: print(f"FAIL over the limit of {PER_DAY} stories a day: keep the rest for tomorrow"); bad += 1
         if cmd == "check" or bad: return 1 if bad else 0
         now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
         for s, cover in good:
-            im = Image.open(cover).convert("RGB"); (ROOT / "img").mkdir(exist_ok=True); (ROOT / "stories").mkdir(exist_ok=True)
-            im.save(ROOT / "img" / f"{s['id']}.jpg", quality=84, optimize=True, progressive=True); Image.open(cover.with_name(cover.stem + "-sq.jpg")).convert("RGB").resize((360, 360), Image.LANCZOS).save(ROOT / "img" / f"{s['id']}-sq.jpg", quality=84)
-            s.pop("max_age_days", None); s["image"], s["thumb"] = f"img/{s['id']}.jpg", f"img/{s['id']}-sq.jpg"; s.setdefault("published_at", now)
+            if s.get("correction"):
+                old = json.loads((ROOT / "stories" / f"{s['id']}.json").read_text()); s["corrected_at"] = now
+                for k in ("published_at", "first_edition", "cover_review", "image_alt"):
+                    if k in old: s[k] = old[k]
+            else:
+              im = Image.open(cover).convert("RGB"); (ROOT / "img").mkdir(exist_ok=True); (ROOT / "stories").mkdir(exist_ok=True)
+              im.save(ROOT / "img" / f"{s['id']}.jpg", quality=84, optimize=True, progressive=True); Image.open(cover.with_name(cover.stem + "-sq.jpg")).convert("RGB").resize((360, 360), Image.LANCZOS).save(ROOT / "img" / f"{s['id']}-sq.jpg", quality=84)
+            for k in ("max_age_days", "facts"): s.pop(k, None)
+            s["last_checked"] = str(eastern()); s["image"], s["thumb"] = f"img/{s['id']}.jpg", f"img/{s['id']}-sq.jpg"; s.setdefault("published_at", now)
             s["minutes"] = max(2, round((sum(words(b[-1]) for b in s["body"]) + words(" ".join(s["short"])) + words(s["callout"])) / 180))
             (ROOT / "stories" / f"{s['id']}.json").write_text(json.dumps(s, ensure_ascii=False, indent=1))
             gone = {s["id"], *s.get("replaces", [])}
-            f["stories"] = [x for x in f["stories"] if x["id"] not in gone] + [{k: v for k, v in s.items() if k not in ("body", "callout", "short", "checked_against", "cover_review")}]
+            f["stories"] = [x for x in f["stories"] if x["id"] not in gone] + [{k: v for k, v in s.items() if k not in ("body", "callout", "short", "checked_against", "cover_review", "fact_review")}]
         f["stories"].sort(key=lambda x: (x["date"], x["published_at"]), reverse=True); f["stories"] = f["stories"][:KEEP]
     f["updated_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     (ROOT / "feed.json").write_text(json.dumps(f, ensure_ascii=False, indent=1)); print(len(f["stories"]), "stories in the feed"); return 0

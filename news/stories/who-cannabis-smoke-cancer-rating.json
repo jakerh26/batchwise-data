@@ -6,29 +6,24 @@
  "source": "World Health Organization (IARC)",
  "url": "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-cannabis-smoking/",
  "checked_against": [
-  "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-cannabis-smoking/",
-  "https://medicalxpress.com/news/2026-12-carcinogenicity-cannabis.html"
+  "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-cannabis-smoking/"
  ],
  "headline": "Smoking weed just got a cancer rating. Here’s what it really means.",
- "dek": "The WHO’s cancer agency calls it “probably carcinogenic.” That sounds scarier, and vaguer, than it is.",
+ "dek": "The WHO’s cancer agency calls it “probably carcinogenic.” Here’s what that does and doesn’t say.",
  "short": [
-  "The WHO’s cancer agency rated cannabis smoking “probably carcinogenic” on December 4.",
-  "The human evidence is limited, and it’s about testicular cancer.",
-  "The rating covers smoking only, not vapes or edibles."
+  "The WHO’s cancer agency rated cannabis smoking “probably carcinogenic to humans” on December 4.",
+  "Evidence in people was limited, and it was for one cancer: testicular germ cell tumors.",
+  "Oils, extracts and synthetic products weren’t evaluated."
  ],
  "body": [
   [
    "p",
-   "For the first time, the World Health Organization’s cancer agency has formally reviewed cannabis smoke. Its answer: it probably can cause cancer."
-  ],
-  [
-   "p",
-   "Twenty experts from 10 countries met in France in November to go through the research. They put cannabis smoking in Group 2A, the agency’s second-highest category."
+   "The World Health Organization’s cancer agency, called IARC, has reviewed the research on smoking cannabis. Its answer: it probably can cause cancer."
   ],
   [
    "stat",
    "Group 2A",
-   "Probably carcinogenic. Red meat is in the same group. Tobacco smoke is one step higher, in Group 1."
+   "The agency’s label for things that are “probably carcinogenic to humans.”"
   ],
   [
    "h",
@@ -36,15 +31,15 @@
   ],
   [
    "p",
-   "Studies in people gave limited evidence of a link to one cancer: testicular germ cell tumors. The stronger evidence was about how the smoke acts on cells in ways tied to cancer."
+   "In people, the agency found limited evidence of a link to one cancer: testicular germ cell tumors. It also found strong evidence for how the smoke could lead to cancer in the body."
   ],
   [
    "h",
-   "What the rating doesn’t tell you"
+   "If you mix it with tobacco"
   ],
   [
    "p",
-   "It says smoking cannabis can be a hazard. It doesn’t say how likely you are to get cancer, or how much smoking matters."
+   "The agency says cannabis smoked together with tobacco must be considered carcinogenic to humans. That’s a stronger label than the one for cannabis alone."
   ],
   [
    "h",
@@ -52,10 +47,10 @@
   ],
   [
    "p",
-   "The review looked at smoking only. Vapes and edibles weren’t rated, which isn’t the same as being cleared. If you mix cannabis with tobacco, that counts as Group 1."
+   "The review was about smoking. Oils, extracts and synthetic cannabis products weren’t evaluated, so the rating says nothing about them either way."
   ]
  ],
- "callout": "A hazard rating isn’t your personal risk. If you smoke often or notice a lump or other change, a doctor can help you think it through.",
+ "callout": "The rating is about whether smoking cannabis can cause cancer. It doesn’t give the odds for any one person. A doctor can help with questions about your own health.",
  "tags": [
   "cancer",
   "lungs",
@@ -79,5 +74,6 @@
   "looks_real": true,
   "square_ok": true,
   "obvious": true
- }
+ },
+ "last_checked": "2026-12-21"
 }

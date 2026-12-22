@@ -2,28 +2,28 @@
  "id": "sex-study",
  "cat": "research",
  "kind": "research",
- "date": "2026-11-06",
+ "date": "2026-11-05",
  "source": "Neuropsychopharmacology",
  "url": "https://www.uclahealth.org/news/release/study-challenges-belief-women-are-more-sensitive-effects",
- "headline": "Guys who rarely smoke may feel it way harder than women",
- "dek": "A UCLA study flips the old idea that women are more sensitive to cannabis.",
- "who": "44 adults, 21 to 55",
+ "headline": "Men who rarely use cannabis felt it more than women did",
+ "dek": "A UCLA study challenges the idea that women are more sensitive to cannabis.",
+ "who": "Healthy adults who use weekly or daily",
  "journal": "Neuropsychopharmacology",
- "design": "Blinded, placebo-controlled sessions at UCLA",
+ "design": "Three blinded, placebo-controlled sessions per person",
  "ev": 3,
  "short": [
-  "44 adults smoked placebo, low-THC and high-THC cannabis on separate days.",
-  "Occasional male users felt more high, sedated and anxious.",
-  "Daily users of both sexes reacted about the same."
+  "Adults smoked placebo, lower-THC and higher-THC cannabis in three sessions.",
+  "Occasional male users reported feeling more high, sedated and impaired.",
+  "Frequent users reacted about the same, men and women."
  ],
  "body": [
   [
    "p",
-   "You may have heard that women feel cannabis more than men. A new UCLA study found the opposite, at least for people who don’t use much."
+   "You may have heard that women are more sensitive to cannabis than men. A new UCLA study challenges that, at least for people who don’t use often."
   ],
   [
    "p",
-   "Researchers had 44 adults smoke cannabis in three sessions: placebo, lower THC and higher THC. Nobody knew which they got. Half were women, and half used about weekly while the rest used daily."
+   "Healthy adults, split evenly by sex and by how often they use, came in for three sessions. They smoked placebo, lower-THC and higher-THC cannabis without knowing which was which."
   ],
   [
    "h",
@@ -31,16 +31,16 @@
   ],
   [
    "p",
-   "Among occasional users, men felt more high, sleepy and impaired than women, and they had more anxiety. They were also the only group whose heart rate rose much."
+   "Men who use occasionally reported feeling more high, sedated and impaired than everyone else, along with more unpleasant effects like anxiety. They were also the only group whose heart rate rose significantly."
   ],
   [
    "stat",
    "Same THC",
-   "Occasional men and women had about the same THC in their blood. The men still felt it more."
+   "Men and women with similar habits had about the same THC in their blood, so that didn’t explain it."
   ],
   [
    "p",
-   "Among daily users, men and women reacted about the same, and both liked the effects more than occasional users did."
+   "Among frequent users, men and women responded in similar ways."
   ],
   [
    "h",
@@ -48,10 +48,10 @@
   ],
   [
    "p",
-   "How often you use may matter as much as your sex. If you only use now and then, a dose a daily user calls light could hit you hard."
+   "In this study, how often someone used mattered along with their sex. If you only use now and then, start low."
   ]
  ],
- "callout": "It’s a small study, and some findings rest on a handful of occasional male users. It only tested smoked cannabis.",
+ "callout": "It was a modest-sized study, and several findings were exploratory. It tested smoked cannabis with less THC than many products sold today.",
  "tags": [
   "dosing",
   "flower",
@@ -77,5 +77,6 @@
   "looks_real": true,
   "square_ok": true,
   "obvious": true
- }
+ },
+ "last_checked": "2026-12-21"
 }

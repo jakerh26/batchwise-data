@@ -6,24 +6,24 @@
  "source": "Neuropsychopharmacology",
  "url": "https://www.psypost.org/expectations-may-play-a-bigger-role-in-cannabis-stress-relief-than-thc-itself-study-suggests/",
  "headline": "Feel calmer after a hit? The THC might not be why.",
- "dek": "In a new study, people who vaped placebo weed felt just as relaxed as people who got real THC.",
+ "dek": "In a new study, people who vaped a placebo reported about the same drop in stress as people who got THC.",
  "who": "120 regular users",
  "journal": "Neuropsychopharmacology",
- "design": "Randomized, placebo-controlled lab study at Washington State University",
+ "design": "Randomized, double-blind, placebo-controlled trial",
  "ev": 4,
  "short": [
-  "120 regular users vaped placebo, about 20 mg or about 40 mg of THC.",
-  "Stress dropped in every group, about the same amount.",
-  "The bigger dose raised heart rate more."
+  "120 regular users vaped a placebo, 20 mg or 40 mg of THC.",
+  "Stress ratings dropped in every group, by about the same amount.",
+  "The high dose raised heart rate more than placebo did."
  ],
  "body": [
   [
    "p",
-   "Lots of people use cannabis to unwind. A new study suggests part of that calm comes from the ritual, not the THC."
+   "Lots of people use cannabis to unwind. In a new study, people who got no real THC felt less stressed too."
   ],
   [
    "p",
-   "Researchers brought 120 regular cannabis users into the lab. Each person vaped flower for about 10 minutes. Some got flower with about 20 or 40 mg of THC. Others got placebo flower with almost none. Nobody knew which they had."
+   "Researchers studied 120 adults who regularly use cannabis. Each person vaped for about 10 minutes and got a placebo, 20 mg of THC or 40 mg of THC. Neither they nor the researchers knew which."
   ],
   [
    "h",
@@ -31,16 +31,16 @@
   ],
   [
    "p",
-   "Everyone said they felt less stressed afterward, including the placebo group. The THC groups didn’t feel any more relaxed than placebo."
+   "Stress ratings dropped in all three groups, at 5 minutes and at 60 minutes. The differences between THC and placebo were small and not significant."
   ],
   [
    "stat",
    "3 groups",
-   "Placebo, medium dose and high dose. All three felt about the same drop in stress."
+   "Placebo, 20 mg and 40 mg. Stress dropped in all of them."
   ],
   [
    "p",
-   "The high dose did change the body. Cortisol dipped for a few minutes, and heart rate rose more than with placebo."
+   "Cortisol, a stress hormone, dipped for a short time and came back to normal. Heart rate climbed more with the high dose than with placebo."
   ],
   [
    "h",
@@ -48,10 +48,10 @@
   ],
   [
    "p",
-   "Expecting relief, and the routine itself, may do a lot of the work. And more THC didn’t mean more calm."
+   "The authors say expectations, the routine of vaping or just settling into the lab are likely reasons people felt calmer."
   ]
  ],
- "callout": "Nobody was under stress during the test, and everyone used cannabis regularly. It doesn’t show how THC works in a stressful moment or for occasional users.",
+ "callout": "The study didn’t put anyone under stress on purpose, and everyone was an experienced user. It can’t say how THC works in a stressful moment or for new users.",
  "tags": [
   "stress",
   "vape",
@@ -77,5 +77,6 @@
   "looks_real": true,
   "square_ok": true,
   "obvious": true
- }
+ },
+ "last_checked": "2026-12-21"
 }

@@ -90,9 +90,9 @@ def memory(out):
     def l(p, W, H): p.rectangle((0, 0, W, H * .2), fill="#2E4A62"); center(p, W / 2, H * .1, "LOW DOSE", font("s", H * .105), "#FFFFFF"); center(p, W / 2, H * .48, "THC", font("b", H * .36), INK); center(p, W / 2, H * .8, "5 mg", font("s", H * .19), INK)
     text = [("Background", "Many people use THC to take the edge off a bad memory. This study tested that idea on a small scale."),
             ("Methods", "Thirty-six occasional users did a stressful mock job interview on camera. A week later they took a capsule with no THC, 5 mg or 10 mg, then watched clips of their own interview."),
-            ("Findings", "Both doses made people feel high. Neither one lowered their distress, bad mood or body stress signs while they watched. A week later there was still no difference. People who took 10 mg liked the effects less than people who took placebo."),
-            ("Limits", "The groups were small, and the stress was a staged interview, not a real trauma. Nobody in the study had PTSD or an anxiety disorder."),
-            ("Meaning", "For people who use small doses of THC to calm upsetting memories, this study found no sign that it helps.")]
+            ("Findings", "Both doses made people feel high. Neither one significantly lowered their distress, bad mood or body stress signs while they watched. A week later there was still no significant difference. People who took 10 mg liked the effects less than people who took placebo."),
+            ("Limits", "Each group had only 12 people, and the stress was a staged interview, not a real trauma."),
+            ("Meaning", "For people who use small doses of THC to calm upsetting memories, this study found no clear sign that it helps.")]
     supplement_bottle(printed("low", 8.0, 4.76, l), (-10.2, 3.2, 0))
     study_paper("RESEARCH STUDY", ("Low-dose THC", "and stress"), "36 adults took a placebo, 5 mg or 10 mg", [("Felt high", True), ("Less stressed", False)], text, (4.0, -4.6, 0), (0, 0, -5))
     camera((0, -50, 58), (.1, .9, .6), 81, 11, (1, 0, .5)); render(out, allow_crop=("study",), square_skip=())

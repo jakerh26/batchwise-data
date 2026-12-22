@@ -8,23 +8,23 @@
  "headline": "Those gas station THC gummies just lost their legal loophole",
  "dek": "Since Dec 11, anything over 0.4 mg of THC per package no longer counts as hemp. Here’s what changed.",
  "short": [
-  "Hemp products can’t have more than 0.4 mg of total THC per package.",
-  "THCA now counts toward that total.",
-  "Dispensary products aren’t affected. Your state regulates those."
+  "Hemp products can’t have more than 0.4 mg of total THC per container.",
+  "THCA now counts toward total THC.",
+  "Dispensary products aren’t affected. Those are regulated by your state."
  ],
  "body": [
   [
    "p",
-   "For years, THC drinks, gummies and vapes sold at gas stations and smoke shops lived in a loophole. On December 11, that loophole closed."
+   "THC drinks, gummies and vapes made from hemp have been sold at gas stations, liquor stores and smoke shops. On December 11, a new federal limit took effect."
   ],
   [
    "p",
-   "Under the new federal definition, a hemp product can contain no more than 0.4 milligrams of total THC per container. THCA counts too, which ends the THCA flower workaround."
+   "Under the new federal definition, a finished hemp product can contain no more than 0.4 milligrams of total THC per container. THCA counts toward total THC too."
   ],
   [
    "stat",
    "0.4 mg",
-   "The most total THC a hemp package can have now. That’s less than a tenth of one 5 mg gummy."
+   "The most total THC a hemp product can have per container. One 5 mg gummy has more than 12 times that."
   ],
   [
    "h",
@@ -32,7 +32,7 @@
   ],
   [
    "p",
-   "Lab-made cannabinoids, like delta-8 made by converting CBD, lost their legal status on November 12. December 11 added the per-package limit."
+   "Cannabinoids made by converting CBD, like most delta-8, fell outside the legal definition of hemp on November 12. The per-container limit followed on December 11."
   ],
   [
    "h",
@@ -40,14 +40,14 @@
   ],
   [
    "p",
-   "If you buy from a licensed dispensary, nothing changes. Those products fall under your state’s cannabis rules and testing."
+   "If you buy from a licensed dispensary, this ban doesn’t cover those products. It applies only to products sold as federally legal hemp."
   ],
   [
    "p",
-   "If you bought THC from a corner store, expect it to disappear. A lot of it never went through state cannabis testing in the first place."
+   "Hemp THC products weren’t regulated the way dispensary products are, and their labels didn’t always match what was inside."
   ]
  ],
- "callout": "Enforcement will depend on federal guidance and on each state. Some states add their own hemp rules on top.",
+ "callout": "Some states passed their own hemp rules with their own dates, so what’s legal can differ where you live.",
  "tags": [
   "hemp",
   "federal",
@@ -61,7 +61,8 @@
  "image_alt": "A bag of hemp THC gummies with sugar-coated gummies in front and a sign saying no longer sold as of Dec 11",
  "checked_against": [
   "https://www.medicalnewstoday.com/articles/how-the-new-us-hemp-ban-will-affect-access-to-thc-gummies-and-drinks",
-  "https://www.fox19.com/2026/12/11/hemp-industry-calls-ban-that-takes-effect-friday-devastating-hope-dims-last-minute-deal/"
+  "https://vicentellp.com/insights/federal-hemp-definition-change-synthetic-and-artificial-are-now-prohibited/",
+  "https://www.everycrsreport.com/reports/LSB11496.html"
  ],
  "image": "img/hemp-ban.jpg",
  "thumb": "img/hemp-ban-sq.jpg",
@@ -75,5 +76,6 @@
   "looks_real": true,
   "square_ok": true,
   "obvious": true
- }
+ },
+ "last_checked": "2026-12-21"
 }

@@ -13,20 +13,20 @@
   "https://natlawreview.com/article/not-so-fast-dea-judge-recommends-against-broader-marijuana-rescheduling-now-watch"
  ],
  "headline": "A DEA judge just said no to moving recreational weed off Schedule I",
- "dek": "It isn’t the final word. Here’s who decides next, and why medical marijuana isn’t affected.",
+ "dek": "It isn’t the final word. Here’s who decides next, and why medical marijuana is a separate case.",
  "short": [
   "The judge says recreational marijuana should stay in Schedule I.",
-  "It’s a recommendation. The head of the DEA makes the final call.",
+  "It’s a recommendation. The head of the DEA makes the final decision.",
   "State-licensed medical marijuana stays in Schedule III."
  ],
  "body": [
   [
    "p",
-   "A lot of people expected 2026 to end with marijuana moved to a lower drug category. On December 18, that plan hit a wall."
+   "The government proposed moving recreational marijuana to a lower drug category. On December 18, that plan hit a wall."
   ],
   [
    "p",
-   "DEA Chief Administrative Law Judge Derek Julius recommended that recreational marijuana stay in Schedule I. He said the government didn’t prove its case for moving it to Schedule III."
+   "DEA Chief Administrative Law Judge Derek Julius recommended that recreational marijuana stay in Schedule I. He said the government didn’t meet its burden of proof for moving it to Schedule III."
   ],
   [
    "h",
@@ -34,12 +34,12 @@
   ],
   [
    "p",
-   "State-licensed medical marijuana and FDA-approved products moved to Schedule III in April. This recommendation doesn’t touch them."
+   "State-licensed medical marijuana and FDA-approved marijuana products were moved to Schedule III in April. The judge’s recommendation only covers marijuana that isn’t already in Schedule III."
   ],
   [
    "stat",
    "2 schedules",
-   "Where the same plant sits right now: medical in Schedule III, everything else in Schedule I."
+   "Medical marijuana from licensed states is in Schedule III. Recreational is still in Schedule I."
   ],
   [
    "h",
@@ -47,7 +47,7 @@
   ],
   [
    "p",
-   "Both sides can file objections. After at least 25 days, the case goes to DEA Administrator Terrance Cole. He can accept the recommendation, reject it or change it."
+   "The two sides have 20 days to file objections. After a wait of at least 25 days, the case goes to DEA Administrator Terrance Cole. He can adopt the recommendation, reject it or change it."
   ],
   [
    "h",
@@ -55,10 +55,10 @@
   ],
   [
    "p",
-   "Nothing changes at your dispensary today. State laws still decide what you can buy, and recreational marijuana is still illegal under federal law, just like before."
+   "This is a recommendation, so it doesn’t change the law by itself. Recreational marijuana stays where it already was under federal law: Schedule I."
   ]
  ],
- "callout": "This is where things stood on December 21, 2026. The final decision could go either way, and it could end up in court.",
+ "callout": "This is where things stood on December 21, 2026. The final decision could go either way, and it can be challenged in a federal appeals court.",
  "tags": [
   "federal",
   "medical"
@@ -77,5 +77,6 @@
   "looks_real": true,
   "square_ok": true,
   "obvious": true
- }
+ },
+ "last_checked": "2026-12-21"
 }

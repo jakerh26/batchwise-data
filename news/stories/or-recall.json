@@ -2,11 +2,11 @@
  "id": "or-recall",
  "cat": "recalls",
  "kind": "recall",
- "date": "2026-11-23",
+ "date": "2026-11-24",
  "source": "Oregon OLCC",
  "url": "https://www.oregon.gov/olcc/Pages/Cannabis-Recall-Pesticide-112026.aspx",
  "headline": "It passed its first test. Then Oregon found a pesticide in it.",
- "dek": "Extract products sold from June to November are being pulled, and the state wants to know how testing missed it.",
+ "dek": "Products sold from June to November are being pulled, and the state wants to know why testing missed it.",
  "short": [
   "Oregon recalled products made with several batches of cannabis extract.",
   "A retest found bifenthrin, a pesticide, after the batches first passed.",
@@ -19,12 +19,12 @@
   ],
   [
    "p",
-   "On November 23, the Oregon Liquor and Cannabis Commission recalled products made with several batches of cannabis extract. The batches passed their first tests. When they were retested, they contained the pesticide bifenthrin."
+   "The Oregon Liquor and Cannabis Commission posted a recall on November 24 for products made with several batches of cannabis extract. The batches passed their first tests. When they were retested, they contained the pesticide bifenthrin."
   ],
   [
    "stat",
-   "5 months",
-   "How long the products were on sale, from June 16 to November 23."
+   "June 16",
+   "The day these products first went on sale. Sales ran through November 23."
   ],
   [
    "h",
@@ -32,7 +32,7 @@
   ],
   [
    "p",
-   "The commission opened an investigation into why the first tests didn’t flag the pesticide. In the meantime, the products shouldn’t be sold or used."
+   "The commission is investigating why the first tests didn’t catch that the pesticide was over the limit. The state says the products should not be sold or consumed."
   ],
   [
    "h",
@@ -40,10 +40,14 @@
   ],
   [
    "p",
-   "Oregon labels list the product name, the maker, the lab that tested it, the test date and a unique ID. Compare those with the state’s recall bulletin."
+   "The recall covers products like vape cartridges, gummies, taffy, nuts, brownies and chocolate bars. Labels list the product name, the maker, the lab and the test date. Compare those with the state’s recall page."
+  ],
+  [
+   "p",
+   "If you have one, the state encourages you to destroy it. For health concerns, call the Oregon Poison Center at 800-222-1222 or a medical provider."
   ]
  ],
- "callout": "A passing test isn’t a guarantee. Retests and audits are how problems like this get caught.",
+ "callout": "The state says product names and ID numbers in its database may not match the label, so check the store and the maker too.",
  "tags": [
   "pesticides",
   "vape"
@@ -67,5 +71,7 @@
   "looks_real": true,
   "square_ok": true,
   "obvious": true
- }
+ },
+ "last_checked": "2026-12-21",
+ "state": "OR"
 }

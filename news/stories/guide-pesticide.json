@@ -8,9 +8,9 @@
  "headline": "“Failed for pesticides”: what that recall line actually means",
  "dek": "Why a product can pass, get sold, and get recalled anyway.",
  "short": [
-  "Each state sets limits for specific pesticides.",
+  "Legal states set their own testing rules, and the limits vary.",
   "A retest can catch what a first test missed.",
-  "The batch number on your label is how you match a recall."
+  "Match your label with the recall notice to see if yours is included."
  ],
  "body": [
   [
@@ -23,7 +23,7 @@
   ],
   [
    "p",
-   "States decide which pesticides are tested and how much is allowed. A product fails when a lab finds more than that. The list and the limits differ from state to state."
+   "There is no federal testing standard for cannabis. Every legal state requires testing, but what labs must look for and how much is allowed vary. Most states allow small traces of pesticides below a set limit."
   ],
   [
    "h",
@@ -31,7 +31,7 @@
   ],
   [
    "p",
-   "Products are tested before they go on sale, but regulators also retest and audit. That’s how Oregon caught bifenthrin in extract that had already passed."
+   "A product can pass its first test and fail a later one. In November, Oregon recalled products made with extract that had passed. A retest found the pesticide bifenthrin."
   ],
   [
    "h",
@@ -39,14 +39,14 @@
   ],
   [
    "p",
-   "Keep the package until you finish the product. If a recall comes out, match the batch or lot number. If yours matches, stop using it and follow the state’s notice."
+   "Keep the package until you finish the product. If a recall comes out, compare your label with the notice. If yours matches, stop using it and follow the state’s instructions."
   ],
   [
    "p",
    "If a product on your I have this list gets recalled, TrueBud alerts you."
   ]
  ],
- "callout": "A recall is about breaking a testing rule. How risky a level is depends on the pesticide and how the product is used.",
+ "callout": "“Failed” means a test found more than that state allows. It doesn’t tell you by itself how risky one product is.",
  "tags": [
   "pesticides",
   "labels"
@@ -57,7 +57,11 @@
   "flower"
  ],
  "image_alt": "A magnifying glass over the words failed for pesticides on a product recall notice",
- "checked_against": [],
+ "checked_against": [
+  "https://www.npr.org/2025/02/04/g-s1-46374/weed-cannabis-safety-marijuana-legal-recreational-states",
+  "https://www.oregon.gov/olcc/Pages/Cannabis-Recall-Pesticide-112026.aspx",
+  "https://www.troutman.com/insights/testing-turmoil-the-legal-and-business-implications-of-inconsistent-cannabis-testing-standards"
+ ],
  "image": "img/guide-pesticide.jpg",
  "thumb": "img/guide-pesticide-sq.jpg",
  "published_at": "2026-12-21T20:27:34+00:00",
@@ -70,5 +74,6 @@
   "looks_real": true,
   "square_ok": true,
   "obvious": true
- }
+ },
+ "last_checked": "2026-12-21"
 }

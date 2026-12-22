@@ -6,16 +6,33 @@
  "source": "TrueBud",
  "url": "",
  "headline": "Is your label lying about THC? Sometimes, yes.",
- "dek": "Why the number on the package and the lab result don’t always match.",
+ "dek": "In a Colorado study, 44% of flower products didn’t match their THC label.",
  "short": [
-  "Studies have found some cannabis labels overstate THC.",
-  "Potency varies from plant to plant and batch to batch.",
-  "TrueBud shows the lab number when we have it."
+  "Researchers tested 277 products from 52 Colorado dispensaries.",
+  "About 44% of flower was mislabeled for THC, and most of that claimed too much.",
+  "About 96% of concentrates matched their labels."
  ],
  "body": [
   [
    "p",
-   "Higher THC sells, so the number on the front of the package matters to a lot of buyers. It isn’t always right."
+   "THC content plays a big part in what flower costs, so the number on the package matters. It isn’t always right."
+  ],
+  [
+   "h",
+   "What the study found"
+  ],
+  [
+   "p",
+   "Researchers bought 277 products from 52 Colorado dispensaries and had them tested. A label counted as accurate if the real THC was within 15% of the number on it."
+  ],
+  [
+   "stat",
+   "44%",
+   "Of flower products were mislabeled. Out of 77, 54 had less THC than the label said."
+  ],
+  [
+   "p",
+   "Concentrates did much better. About 96% matched their labels."
   ],
   [
    "h",
@@ -23,7 +40,7 @@
   ],
   [
    "p",
-   "Independent studies have repeatedly found labels that claim more THC than the product actually has. Potency also varies naturally between plants, so one batch can test differently from the next."
+   "The researchers say plant material is uneven, which makes it harder to test. Earlier research in other states also found some labs inflating THC results."
   ],
   [
    "h",
@@ -31,14 +48,10 @@
   ],
   [
    "p",
-   "When a product’s lab report, called a certificate of analysis, is available, TrueBud shows that number and marks it “(lab).”"
-  ],
-  [
-   "p",
-   "Clean Scores don’t reward high THC. They grade safety results like pesticides and contaminants."
+   "When a product’s lab report is available, TrueBud shows that number and marks it “(lab).” Clean Scores don’t reward high THC."
   ]
  ],
- "callout": "If you dose by the label, an inflated number means you may get less than you expect. Start low either way.",
+ "callout": "This study only covered Colorado. If you dose by the label, start low, because the real amount can be lower or higher.",
  "tags": [
   "potency",
   "labels",
@@ -49,7 +62,10 @@
   "preroll"
  ],
  "image_alt": "A jar labeled 30 percent THC beside a lab result that says 24 percent",
- "checked_against": [],
+ "checked_against": [
+  "https://www.colorado.edu/today/2025/07/03/can-weed-labels-be-trusted-study-shows-it-depends-what-youre-buying",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10096267/"
+ ],
  "image": "img/guide-potency.jpg",
  "thumb": "img/guide-potency-sq.jpg",
  "published_at": "2026-12-21T20:27:34+00:00",
@@ -62,5 +78,6 @@
   "looks_real": true,
   "square_ok": true,
   "obvious": true
- }
+ },
+ "last_checked": "2026-12-21"
 }

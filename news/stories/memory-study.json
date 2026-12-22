@@ -31,12 +31,12 @@
   ],
   [
    "p",
-   "Both doses made people feel high. Neither one lowered their distress, bad mood or body stress signs while watching. A week later, there was still no difference."
+   "Both doses made people feel high. Neither one lowered their distress, bad mood or body stress signs by a meaningful amount. A week later, there was still no significant difference."
   ],
   [
    "stat",
-   "0 difference",
-   "In distress between THC and placebo while people relived the stressful clips."
+   "36 people",
+   "Split into placebo, 5 mg and 10 mg. The THC groups didn’t feel significantly less distress."
   ],
   [
    "p",
@@ -48,10 +48,10 @@
   ],
   [
    "p",
-   "If you use small doses of THC to calm upsetting memories, this study found no sign that it helps, and the researchers note higher doses can raise anxiety."
+   "If you use small doses of THC to calm upsetting memories, this study found no clear sign that it helps. The researchers also note that larger amounts carry a greater risk of anxiety."
   ]
  ],
- "callout": "The groups were small, and the stress was a staged interview, not a real trauma. Nobody in the study had PTSD or an anxiety disorder.",
+ "callout": "Only 12 people were in each group, and the stress was a staged interview, not a real trauma. People with severe psychiatric disorders weren’t included.",
  "tags": [
   "stress",
   "edible",
@@ -76,5 +76,6 @@
   "looks_real": true,
   "square_ok": true,
   "obvious": true
- }
+ },
+ "last_checked": "2026-12-21"
 }
