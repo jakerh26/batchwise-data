@@ -19,11 +19,23 @@ picture for it, checks everything, and publishes it here. The app reads `feed.js
 ## 1. Find what's new
 - Read `feed.json` first so you know what is already published.
 - Recalls come from the recall page's list, in the morning run only (section 1a), never from searching. A search result about one? Pass over it.
-- Search the web (WebSearch, then WebFetch the pages you use) since the last run (`updated_at` in `feed.json`), at least the last 24 hours:
-  federal and state law changes; new studies (PubMed, JAMA, journals, university press offices);
-  health agency warnings (FDA, CDC, WHO); product, testing and label news; industry news only if it changes something for shoppers.
+- Search the web (WebSearch, then WebFetch the pages you use) since the last run (`updated_at` in `feed.json`), at least the last 24 hours.
+  **Every run looks in all four places**, inside the limit in section 0:
+  1. **National news**: AP, Reuters, NPR, PBS, the big TV networks, and national papers. Federal law, the DEA, FDA, CDC, courts and Congress.
+  2. **Statewide news**: statewide papers, public radio, States Newsroom sites, and the states' own cannabis agencies and legislatures (new rules,
+     taxes, votes, testing, store changes; not recalls). Search by topic ("dispensary rule change", "cannabis bill signed") without naming a state,
+     then 3 or 4 states with legal sales by name, different ones each run, so every one of them gets a turn about every two days.
+  3. **Local news**: city papers and local TV stations. Tell a local story only if shoppers elsewhere would learn something from it, or it
+     changes something for people who live there (a town's sales vote, stores opening or closing, a local testing problem). Say the place in the headline or dek.
+  4. **Research**: PubMed (newest first: cannabis, THC, CBD, cannabinoid, with sleep, pain, driving, heart, pregnancy, teens and so on), JAMA, BMJ,
+     NEJM, The Lancet, Nature, Frontiers, university press offices, and NIH. Preprints (medRxiv) and conference abstracts only if the story says they
+     aren't peer reviewed.
+- **Reputable means**: a named newsroom or agency with real reporters, named sources and corrections. Trade sites (Marijuana Moment, MJBizDaily,
+  Green Market Report) are good for finding a story and can be one of the two sources; the original (the bill, the agency, the study) should be the other
+  when it exists. Never a source: stores and brands, blogs selling something, AI-written sites, social media, press release sites on their own.
+- When a site won't open, find the same facts at another reputable one. Never go around a paywall or a block.
 - In the morning run, recalls first. Then what matters most to someone who buys cannabis legally.
-- At most 6 stories a day besides recalls (`publish.py` enforces it). If nothing is good enough, publish nothing. Never pad.
+- At most 6 stories a day besides recalls (`publish.py` enforces it; `"first_edition": true` is only for older stories Jake asks to add). If nothing is good enough, publish nothing. Never pad.
 - **Update old stories.** If news changes something in the feed (a ruling, an expanded recall, a retraction), write a new
   story and put the old ID in `replaces`. If a published story turns out to be wrong, `publish.py remove ID "why"`.
 

@@ -302,7 +302,7 @@ def main(cmd, args):
             s = json.loads(Path(a).read_text()); cover = ROOT / "covers-out" / f"{s.get('id')}.jpg"
             e = check(s, cover, f["stories"] + [g for g, _ in good], today); print(("FAIL " if e else "ok   ") + str(s.get("id"))); [print("   -", x) for x in e]
             bad += bool(e); good += [] if e else [(s, cover)]
-        (ROOT / "stories").mkdir(exist_ok=True); known = {x["id"] for x in f["stories"]}; fresh = [s for s, _ in good if s["kind"] != "recall" and s["id"] not in known]
+        (ROOT / "stories").mkdir(exist_ok=True); known = {x["id"] for x in f["stories"]}; fresh = [s for s, _ in good if s["kind"] != "recall" and s["id"] not in known and not s.get("first_edition")]   # first_edition: older stories added at once, not today's news
         if len(published_today(f)) + len(fresh) > PER_DAY: print(f"FAIL over the limit of {PER_DAY} stories a day: keep the rest for tomorrow"); bad += 1
         if cmd == "check" or bad: return 1 if bad else 0
         now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
