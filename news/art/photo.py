@@ -476,6 +476,24 @@ def pen(loc=(0, 0, .5), rot=(0, 0, 0), c="#16233F"):
     return prop("pen", [lathe(soft([(0, 0), (.42, 0), (.5, .3), (.52, 7), (.5, 7.1)], .08), p, rot=(-90, 0, 0)), lathe(soft([(.5, 7.1), (.54, 7.15), (.54, 7.45), (.5, 7.5)], .02), s, rot=(-90, 0, 0)), lathe(soft([(.5, 7.5), (.5, 11.5), (.3, 13), (.12, 13.6), (.05, 13.9), (0, 13.9)], .1), p, rot=(-90, 0, 0)), box((0, 2.0, .62), (.28, 4.4, .1), s, .04), box((0, .45, .52), (.28, .5, .28), s, .05)], loc, rot)
 
 
+def petri_dish(loc=(0, 0, 0), r=4.5, seed=1, colonies=34):
+    """A lab dish with mold and bacteria growing on it: shallow clear dish, amber gel, fuzzy and smooth colonies."""
+    random.seed(seed); g = clear("#FBFDFC"); gel = M("#D9B878", .18, Transmission_Weight=.35, Subsurface_Weight=.4, Subsurface_Radius=(1, .7, .4), Subsurface_Scale=.3).m
+    o = [lathe(soft([(0, .02), (r, .02), (r, 1.4), (r - .12, 1.4), (r - .12, .14), (0, .14)], .04), g), lathe(soft([(0, .15), (r - .16, .15), (r - .16, .5), (0, .47)], .05), gel)]; spots = []
+    fuzz = []
+    for a, b, c in (("#5E6B4C", "#93A07C", "#E9EBDD"), ("#3E4A44", "#7C8A80", "#DDE3DC")): m = M(rough=.98); m.color(m.ramp(m.noise(6, 8), [(.35, a), (.55, b), (.75, c)])); m.bump(m.noise(26, 6), 1, .1); fuzz.append(m.m)
+    wet = [plain("#EFE6CC", .3), plain("#E3C98F", .28)]
+    for i in range(colonies * 12):
+        if len(spots) >= colonies: break
+        big = len(spots) < 7; q = random.uniform(.5, 1.15) if big else random.uniform(.1, .26); t, d = random.uniform(0, 6.28), (r - .4 - q) * math.sqrt(random.random()); x, y = d * math.cos(t), d * math.sin(t)
+        if any(math.hypot(x - X, y - Y) < q + Q + .06 for X, Y, Q in spots): continue
+        spots.append((x, y, q)); c = ball((x, y, .47), q, random.choice(fuzz if big else wet), (1, 1, .22 if big else .35), 4)
+        if big:
+            for v in c.data.vertices: v.co *= random.uniform(.93, 1.05)
+        o.append(c)
+    return prop("petri dish", o, loc)
+
+
 def tent_card(img, w, h, loc=(0, 0, 0), rot=(0, 0, 0), lean=14):
     """A folded card standing on the counter."""
     a = sheet(w, h, img, 0, .05, wave=0, nx=2, ny=2); a.matrix_world = Matrix.Translation((0, -h * math.sin(R(lean)), 0)) @ Matrix.Rotation(R(90 - lean), 4, "X") @ Matrix.Translation((0, h / 2, 0))
