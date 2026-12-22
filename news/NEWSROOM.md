@@ -26,6 +26,8 @@ picture for it, checks everything, and publishes it here. The app reads `feed.js
 ## 2. Check the facts
 - Open the pages. A search snippet is not enough. Open the original (the agency, the study, the court) when it loads.
 - News needs two different sites, or one official one. A recall must come from the state's own page: copy batch numbers exactly.
+  Before publishing, reopen the state's page and compare every number again. Give a reason per batch only if the state does;
+  if it lists several batches with one shared reason, say that.
 - Studies: say how many people, what kind of study, and what it can't show. Animal, lab and survey studies never get a
   cause-and-effect headline. Never drop a limitation the authors gave.
 - Skip: rumors, press releases selling something, stock tips, crime stories about private people, unnamed-source stories,
