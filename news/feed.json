@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:33:00+00:00",
+ "updated_at": "2026-12-22T20:33:05+00:00",
  "stories": [
   {
    "id": "medicare-medical-marijuana-june",
@@ -76,7 +76,8 @@
    "products": [],
    "related": [
     "dea-judge-schedule-i",
-    "medicare-medical-marijuana-june"
+    "medicare-medical-marijuana-june",
+    "election-massachusetts-idaho-votes"
    ],
    "image_alt": "A printed page putting recreational marijuana in Schedule I and medical marijuana in Schedule III, beside two pre-rolls",
    "last_checked": "2026-12-21",
@@ -133,7 +134,10 @@
     "preroll"
    ],
    "importance": 4,
-   "related": [],
+   "related": [
+    "ct-october-cannabis-changes",
+    "ohio-edible-drink-limits"
+   ],
    "image_alt": "A jar of cannabis flower, a bag of pretzels and a bottle of juice beside a sign saying New Jersey dispensaries can sell snacks and drinks",
    "headline": "New Jersey dispensaries can now sell snacks and drinks",
    "dek": "The same new law moves the default expiration date for nonliquid products from six months to one year.",
@@ -173,7 +177,8 @@
    "related": [
     "ok-preroll-recalls-december",
     "or-recall",
-    "guide-pesticide"
+    "guide-pesticide",
+    "maine-the-b-maine-advisory"
    ],
    "importance": 7
   },
@@ -208,7 +213,8 @@
    "related": [
     "maine-grove-cannabis-advisory",
     "guide-pesticide",
-    "or-recall"
+    "or-recall",
+    "ok-mixed-batch-recall-october"
    ],
    "importance": 8
   },
@@ -239,7 +245,9 @@
    "related": [
     "ok-preroll-recalls-december",
     "or-recall",
-    "maine-grove-cannabis-advisory"
+    "maine-grove-cannabis-advisory",
+    "co-craft-vapes-warnings",
+    "co-health-center-flower-mold"
    ],
    "importance": 3
   },
@@ -268,7 +276,8 @@
    "minutes": 2,
    "first_edition": true,
    "related": [
-    "guide-pesticide"
+    "guide-pesticide",
+    "nv-altered-after-testing"
    ],
    "importance": 3
   },
@@ -356,7 +365,9 @@
    "published_at": "2026-12-21T20:27:34+00:00",
    "minutes": 2,
    "first_edition": true,
-   "related": [],
+   "related": [
+    "teens-adults-four-year-study"
+   ],
    "importance": 6
   },
   {
@@ -418,7 +429,9 @@
    "published_at": "2026-12-21T20:27:35+00:00",
    "minutes": 2,
    "first_edition": true,
-   "related": [],
+   "related": [
+    "stroke-heart-survey-study"
+   ],
    "importance": 9
   },
   {
@@ -427,7 +440,11 @@
    "headline": "Teens or adults: who has a harder time with cannabis? A 4-year look",
    "dek": "Teens had more signs of problem use. Stopping was linked to better mental health.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "psychosis-age-149-studies",
+    "school-vapes",
+    "canada-daily-cannabis-alcohol"
+   ],
    "cat": "health",
    "kind": "research",
    "source": "Psychological Medicine",
@@ -475,7 +492,9 @@
    "related": [
     "ok-preroll-recalls-december",
     "guide-pesticide",
-    "maine-grove-cannabis-advisory"
+    "maine-grove-cannabis-advisory",
+    "co-craft-vapes-warnings",
+    "co-best-dabs-vape-solvent"
    ],
    "importance": 7
   },
@@ -485,7 +504,10 @@
    "headline": "Waiting until your 20s to use cannabis may not remove the psychosis risk",
    "dek": "In 149 studies, users’ first episode came about 2.5 years earlier on average.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "teens-adults-four-year-study",
+    "stroke-heart-survey-study"
+   ],
    "cat": "health",
    "kind": "research",
    "source": "Biological Psychiatry",
@@ -513,7 +535,10 @@
    "headline": "In Canada, more people now use cannabis every day than drink every day",
    "dek": "It’s close overall. Among people under 50, cannabis is ahead.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "teens-adults-four-year-study",
+    "stroke-heart-survey-study"
+   ],
    "cat": "research",
    "kind": "research",
    "source": "Canadian Medical Association Journal",
@@ -567,7 +592,8 @@
    "related": [
     "stress-study",
     "driving-study",
-    "sex-study"
+    "sex-study",
+    "sleep-wrist-monitor-study"
    ],
    "importance": 5
   },
@@ -577,7 +603,12 @@
    "headline": "It passed its lab test, then failed a random recheck in Oklahoma",
    "dek": "38 packages of Sol Terra flower were recalled for yeast and mold.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "co-health-center-flower-mold",
+    "maine-the-b-maine-advisory",
+    "nv-altered-after-testing",
+    "ok-mixed-batch-recall-october"
+   ],
    "cat": "recalls",
    "kind": "recall",
    "state": "OK",
@@ -662,7 +693,10 @@
    "headline": "Massachusetts voted to keep its dispensaries open, about three to one",
    "dek": "Idaho voters turned down a cannabis measure on the same day.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "schedules-explained",
+    "ct-october-cannabis-changes"
+   ],
    "cat": "laws",
    "kind": "news",
    "source": "Marijuana Moment",
@@ -685,7 +719,9 @@
    "headline": "28 trials on THC and CBD: the best evidence was for sleep, not pain",
    "dek": "Everyone in these studies had pain lasting more than three months.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "sleep-wrist-monitor-study"
+   ],
    "cat": "medical",
    "kind": "research",
    "source": "Frontiers in Pharmacology",
@@ -717,7 +753,11 @@
    "headline": "Even a few days of cannabis a month was linked to more strokes",
    "dek": "A survey of 442,906 adults found the strongest link was with stroke.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "who-cannabis-smoke-cancer-rating",
+    "psychosis-age-149-studies",
+    "canada-daily-cannabis-alcohol"
+   ],
    "cat": "health",
    "kind": "research",
    "source": "American Heart Association",
@@ -750,7 +790,11 @@
    "headline": "Nevada says this cannabis was changed after the lab took its sample",
    "dek": "One lot failed when it was tested again. Others are listed as a precaution.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "ok-sol-terra-flower-november",
+    "ok-mixed-batch-recall-october",
+    "guide-potency"
+   ],
    "cat": "recalls",
    "kind": "recall",
    "state": "NV",
@@ -780,7 +824,11 @@
    "headline": "Mold in some batches, pesticide in others: Colorado flower sold at 39 stores",
    "dek": "Four strains grown by The Health Center are on the state’s list.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "guide-pesticide",
+    "ok-sol-terra-flower-november",
+    "co-craft-vapes-warnings"
+   ],
    "date": "2026-10-27",
    "tags": [
     "mold",
@@ -812,7 +860,10 @@
    "headline": "A solvent turned up in these Colorado vapes, sold at 33 stores",
    "dek": "The state has one report of someone having a bad reaction.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "co-craft-vapes-warnings",
+    "or-recall"
+   ],
    "date": "2026-10-23",
    "tags": [
     "vape",
@@ -842,7 +893,10 @@
    "headline": "A clean batch was mixed with a failed one, and Oklahoma had to step in",
    "dek": "The grower reported the problem itself, and the state thanked it in public.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "ok-sol-terra-flower-november",
+    "ok-preroll-recalls-december"
+   ],
    "cat": "recalls",
    "kind": "recall",
    "state": "OK",
@@ -870,7 +924,10 @@
    "headline": "This cannabis caramel sauce left allergens off its label",
    "dek": "Got a food allergy? Check your kitchen for MOCA Caramel Sauce, recalled in California.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "ca-almora-lemonade-seal",
+    "ohio-edible-drink-limits"
+   ],
    "cat": "recalls",
    "kind": "recall",
    "state": "CA",
@@ -897,7 +954,10 @@
    "headline": "A complaint about a grow site led Maine to unsafe flower and pre-rolls",
    "dek": "Six medical products from The B Maine had unsafe levels of bacteria, yeast or mold.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "maine-grove-cannabis-advisory",
+    "ok-sol-terra-flower-november"
+   ],
    "cat": "recalls",
    "kind": "recall",
    "state": "ME",
@@ -928,7 +988,10 @@
    "headline": "This THC lemonade was recalled because heat can make its seal fail",
    "dek": "California says the problem is the bottle, not a failed lab test.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "ca-moca-caramel-allergens",
+    "ohio-edible-drink-limits"
+   ],
    "cat": "recalls",
    "kind": "recall",
    "state": "CA",
@@ -955,7 +1018,12 @@
    "headline": "Colorado warned about one vape brand four times in three weeks",
    "dek": "People have reported getting sick. The Craft vapes were sold at hundreds of stores.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "co-best-dabs-vape-solvent",
+    "or-recall",
+    "guide-pesticide",
+    "co-health-center-flower-mold"
+   ],
    "date": "2026-10-13",
    "tags": [
     "vape",
@@ -989,7 +1057,10 @@
    "headline": "They thought they slept fine. Their wrist monitors disagreed.",
    "dek": "A study followed cannabis users and non-users for nearly 35 years.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "thc-cbd-pain-sleep-review",
+    "memory-study"
+   ],
    "cat": "research",
    "kind": "research",
    "source": "JAMA Network Open",
@@ -1016,7 +1087,10 @@
    "headline": "Ohio’s edible limit: 10 mg a serving, 100 mg a pack",
    "dek": "The rule took effect October 5. Drinks, vapes and flower have limits too.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "ct-october-cannabis-changes",
+    "nj-dispensary-snacks-expiration"
+   ],
    "cat": "laws",
    "kind": "news",
    "source": "Ohio Administrative Code",
@@ -1046,7 +1120,11 @@
    "headline": "Connecticut just opened its dispensaries to out-of-state patients",
    "dek": "Adult shoppers get something too: creams, capsules and rosin are now allowed.",
    "first_edition": true,
-   "related": [],
+   "related": [
+    "ohio-edible-drink-limits",
+    "nj-dispensary-snacks-expiration",
+    "election-massachusetts-idaho-votes"
+   ],
    "cat": "laws",
    "kind": "news",
    "source": "State of Connecticut",
