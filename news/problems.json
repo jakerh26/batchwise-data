@@ -2,8 +2,8 @@
  {
   "key": "maine-brigid-farm",
   "since": "2026-12-23",
-  "tries": 1,
+  "tries": 2,
   "told_jake": true,
-  "what": "Maine advisory of Dec 22, 2026 (Brigid Farm, unsafe yeast and mold) has no story yet: https://www.maine.gov/dafs/ocp/recalls/brigid-farm-12-2026 . Dec 23 morning: page fetch was stopped because a permission request went unanswered, no cloud browser in the session, state news page has nothing, state "
+  "what": "No story yet: Maine advisory Dec 22 (Brigid Farm), https://www.maine.gov/dafs/ocp/recalls/brigid-farm-12-2026 . Try 2: fetch again needs Jake's permission, unanswered; no cloud browser. bangordailynews.com 2026/12/23 has strain and stores, no batch numbers; state page still needed."
  }
 ]
