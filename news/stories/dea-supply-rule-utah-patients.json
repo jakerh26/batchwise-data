@@ -1,0 +1,103 @@
+{
+ "id": "dea-supply-rule-utah-patients",
+ "cat": "laws",
+ "kind": "news",
+ "date": "2026-12-17",
+ "source": "Marijuana Moment",
+ "url": "https://www.marijuanamoment.net/full-federal-appeals-court-rejects-medical-marijuana-companies-emergency-bid-to-halt-dea-supply-chain-restrictions/",
+ "tags": [
+  "federal",
+  "medical"
+ ],
+ "products": [],
+ "importance": 6,
+ "related": [
+  "schedules-explained",
+  "dea-judge-schedule-i"
+ ],
+ "image_alt": "A small white pharmacy shelf with two amber medical cannabis bottles and wide empty gaps, beside a sign about a DEA supply rule",
+ "checked_against": [
+  "https://www.marijuanamoment.net/full-federal-appeals-court-rejects-medical-marijuana-companies-emergency-bid-to-halt-dea-supply-chain-restrictions/",
+  "https://www.sltrib.com/news/politics/2026/12/11/new-federal-marijuana-rules/",
+  "https://www.marijuanamoment.net/gop-led-states-take-marijuana-businesses-side-in-legal-challenge-to-restrictive-dea-rules-under-rescheduling/"
+ ],
+ "headline": "A federal supply rule could take favorites off Utah’s medical marijuana shelves",
+ "dek": "A federal appeals court just refused to block the rule, which limits who pharmacies can buy from.",
+ "short": [
+  "Pharmacies that applied to the DEA in time can only buy from companies that also applied in time.",
+  "In Utah, that leaves 12 pharmacies with five growers and processors they can legally buy from.",
+  "The lawsuit isn’t over, but the rule is in effect for now."
+ ],
+ "body": [
+  [
+   "p",
+   "Medical marijuana pharmacies got a 60-day window to apply for registration with the Drug Enforcement Administration (DEA). In October, the DEA told cannabis companies to trade only with others that had registered or applied in time, starting November 29."
+  ],
+  [
+   "h",
+   "What the court did"
+  ],
+  [
+   "p",
+   "A three-judge panel paused the rule just before Thanksgiving, then lifted the pause on December 8. On December 17, the full court turned down the companies’ request to stop it again."
+  ],
+  [
+   "h",
+   "What’s happening in Utah"
+  ],
+  [
+   "p",
+   "Utah has 12 growers and processors, and seven of them didn’t apply in time. Some companies grow their own cannabis but can no longer legally sell it in their own pharmacies."
+  ],
+  [
+   "stat",
+   "117,000",
+   "Cannabis patients in Utah who may feel the impact, according to the Salt Lake Tribune."
+  ],
+  [
+   "p",
+   "One company, Standard Wellness, said its Utah cannabis inventory would run out in early January unless the court stepped in."
+  ],
+  [
+   "p",
+   "Utah, North Dakota and West Virginia sided with the companies. The states’ court filing says prices rise and availability falls as supply becomes uncertain."
+  ],
+  [
+   "p",
+   "The DEA says the companies want to buy and sell controlled substances without the authorization federal law requires."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "If you’re a patient in Utah, you may not find your favorite product at your pharmacy. Check the menu or call before you make the trip. Ask the pharmacist which products they expect to keep in stock."
+  ]
+ ],
+ "callout": "The court hasn’t ruled on whether the DEA’s rule is legal. The DEA declined to tell the Salt Lake Tribune how, or if, it plans to enforce it.",
+ "fact_review": {
+  "text": "9cd14a286fab21f2",
+  "pages_opened": [
+   "https://www.marijuanamoment.net/full-federal-appeals-court-rejects-medical-marijuana-companies-emergency-bid-to-halt-dea-supply-chain-restrictions/",
+   "https://www.sltrib.com/news/politics/2026/12/11/new-federal-marijuana-rules/",
+   "https://www.marijuanamoment.net/gop-led-states-take-marijuana-businesses-side-in-legal-challenge-to-restrictive-dea-rules-under-rescheduling/"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "ede87d680a3a53b6",
+  "seen": "A nearly empty white two-shelf cabinet with two amber bottles labeled medical cannabis, beside a card: DEA supply rule, some medical cannabis may run short. Reviewer named a DEA rule causing medical cannabis shortages, found no obvious errors, and said it probably passes as a studio photo at a glance; very clean on a longer look.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-23",
+ "image": "img/dea-supply-rule-utah-patients.jpg",
+ "thumb": "img/dea-supply-rule-utah-patients-sq.jpg",
+ "published_at": "2026-12-23T19:01:38+00:00",
+ "minutes": 2
+}

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T17:44:33+00:00",
+ "updated_at": "2026-12-23T19:01:38+00:00",
  "stories": [
   {
    "id": "maine-brigid-farm-advisory",
@@ -110,7 +110,8 @@
    "related": [
     "dea-judge-schedule-i",
     "medicare-medical-marijuana-june",
-    "election-massachusetts-idaho-votes"
+    "election-massachusetts-idaho-votes",
+    "dea-supply-rule-utah-patients"
    ],
    "image_alt": "A printed page putting recreational marijuana in Schedule I and medical marijuana in Schedule III, beside two pre-rolls",
    "last_checked": "2026-12-21",
@@ -146,9 +147,36 @@
    "related": [
     "schedules-explained",
     "hemp-ban",
-    "medicare-medical-marijuana-june"
+    "medicare-medical-marijuana-june",
+    "dea-supply-rule-utah-patients"
    ],
    "importance": 8
+  },
+  {
+   "id": "dea-supply-rule-utah-patients",
+   "cat": "laws",
+   "kind": "news",
+   "date": "2026-12-17",
+   "source": "Marijuana Moment",
+   "url": "https://www.marijuanamoment.net/full-federal-appeals-court-rejects-medical-marijuana-companies-emergency-bid-to-halt-dea-supply-chain-restrictions/",
+   "tags": [
+    "federal",
+    "medical"
+   ],
+   "products": [],
+   "importance": 6,
+   "related": [
+    "schedules-explained",
+    "dea-judge-schedule-i"
+   ],
+   "image_alt": "A small white pharmacy shelf with two amber medical cannabis bottles and wide empty gaps, beside a sign about a DEA supply rule",
+   "headline": "A federal supply rule could take favorites off Utah’s medical marijuana shelves",
+   "dek": "A federal appeals court just refused to block the rule, which limits who pharmacies can buy from.",
+   "last_checked": "2026-12-23",
+   "image": "img/dea-supply-rule-utah-patients.jpg",
+   "thumb": "img/dea-supply-rule-utah-patients-sq.jpg",
+   "published_at": "2026-12-23T19:01:38+00:00",
+   "minutes": 2
   },
   {
    "id": "nj-dispensary-snacks-expiration",
