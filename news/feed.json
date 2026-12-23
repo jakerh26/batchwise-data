@@ -1,6 +1,39 @@
 {
- "updated_at": "2026-12-22T22:10:59+00:00",
+ "updated_at": "2026-12-23T17:44:33+00:00",
  "stories": [
+  {
+   "id": "maine-brigid-farm-advisory",
+   "cat": "recalls",
+   "kind": "recall",
+   "date": "2026-12-22",
+   "source": "Maine Office of Cannabis Policy",
+   "url": "https://www.maine.gov/dafs/ocp/recalls/brigid-farm-12-2026",
+   "state": "ME",
+   "tags": [
+    "mold",
+    "flower",
+    "medical",
+    "testing"
+   ],
+   "products": [
+    "flower"
+   ],
+   "headline": "This Maine flower tested over 4 times the adult-use limit for yeast and mold",
+   "dek": "Maine is warning medical patients about Strawberry Candy flower from Brigid Farm.",
+   "image_alt": "A jar of cannabis flower beside a card with two bars: adult-use yeast and mold limit 10,000, this flower 47,000",
+   "importance": 7,
+   "related": [
+    "maine-grove-cannabis-advisory",
+    "maine-the-b-maine-advisory",
+    "co-health-center-flower-mold",
+    "ok-sol-terra-flower-november"
+   ],
+   "last_checked": "2026-12-23",
+   "image": "img/maine-brigid-farm-advisory.jpg",
+   "thumb": "img/maine-brigid-farm-advisory-sq.jpg",
+   "published_at": "2026-12-23T17:44:33+00:00",
+   "minutes": 2
+  },
   {
    "id": "medicare-medical-marijuana-june",
    "cat": "laws",
@@ -178,7 +211,8 @@
     "ok-preroll-recalls-december",
     "or-recall",
     "guide-pesticide",
-    "maine-the-b-maine-advisory"
+    "maine-the-b-maine-advisory",
+    "maine-brigid-farm-advisory"
    ],
    "importance": 7
   },
@@ -633,7 +667,8 @@
     "co-health-center-flower-mold",
     "maine-the-b-maine-advisory",
     "nv-altered-after-testing",
-    "ok-mixed-batch-recall-october"
+    "ok-mixed-batch-recall-october",
+    "maine-brigid-farm-advisory"
    ],
    "cat": "recalls",
    "kind": "recall",
@@ -853,7 +888,8 @@
    "related": [
     "guide-pesticide",
     "ok-sol-terra-flower-november",
-    "co-craft-vapes-warnings"
+    "co-craft-vapes-warnings",
+    "maine-brigid-farm-advisory"
    ],
    "date": "2026-10-27",
    "tags": [
@@ -982,7 +1018,8 @@
    "first_edition": true,
    "related": [
     "maine-grove-cannabis-advisory",
-    "ok-sol-terra-flower-november"
+    "ok-sol-terra-flower-november",
+    "maine-brigid-farm-advisory"
    ],
    "cat": "recalls",
    "kind": "recall",

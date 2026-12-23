@@ -1,0 +1,100 @@
+{
+ "id": "maine-brigid-farm-advisory",
+ "cat": "recalls",
+ "kind": "recall",
+ "date": "2026-12-22",
+ "source": "Maine Office of Cannabis Policy",
+ "url": "https://www.maine.gov/dafs/ocp/recalls/brigid-farm-12-2026",
+ "state": "ME",
+ "tags": [
+  "mold",
+  "flower",
+  "medical",
+  "testing"
+ ],
+ "products": [
+  "flower"
+ ],
+ "headline": "This Maine flower tested over 4 times the adult-use limit for yeast and mold",
+ "dek": "Maine is warning medical patients about Strawberry Candy flower from Brigid Farm.",
+ "short": [
+  "The flower is a strain called Strawberry Candy, produced by Brigid Farm.",
+  "It was sold at House of Hash in South Portland and The Farm Stand in Saco.",
+  "Two samples both had unsafe levels of yeast and mold."
+ ],
+ "body": [
+  [
+   "p",
+   "On December 22, Maine’s Office of Cannabis Policy put out an advisory for medical cannabis patients. It started with a patient who complained in December about a bad reaction to flower from Brigid Farm."
+  ],
+  [
+   "h",
+   "What the tests found"
+  ],
+  [
+   "p",
+   "The state tested flower from the store and what was left of the patient’s own. One sample had 46,000 units of yeast and mold per gram, and the other had 47,000."
+  ],
+  [
+   "stat",
+   "10,000",
+   "Yeast and mold units per gram: the pass or fail line for adult-use cannabis in Maine."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Check any flower you have for the Strawberry Candy name and Brigid Farm. If you used it and have symptoms, the state says to contact a healthcare provider right away, or call 911 in an emergency."
+  ],
+  [
+   "p",
+   "The state says inhaling unsafe levels of yeast and mold can lead to sinus issues, allergies, headaches, dizziness or fatigue."
+  ],
+  [
+   "h",
+   "Why it isn’t called a recall"
+  ],
+  [
+   "p",
+   "The office can’t issue a recall for medical marijuana, the Bangor Daily News reports. The office says the company is willing to destroy the contaminated products, the paper reports."
+  ]
+ ],
+ "callout": "The state compared this medical flower with its testing standards for adult-use cannabis.",
+ "checked_against": [
+  "https://www.maine.gov/dafs/ocp/recalls/brigid-farm-12-2026",
+  "https://www.bangordailynews.com/2026/12/23/business/maine-medical-marijuana-strawberry-candy-brigid-farms-advisory/"
+ ],
+ "image_alt": "A jar of cannabis flower beside a card with two bars: adult-use yeast and mold limit 10,000, this flower 47,000",
+ "importance": 7,
+ "related": [
+  "maine-grove-cannabis-advisory",
+  "maine-the-b-maine-advisory",
+  "co-health-center-flower-mold",
+  "ok-sol-terra-flower-november"
+ ],
+ "fact_review": {
+  "text": "bc9f07a697648f89",
+  "pages_opened": [
+   "https://www.bangordailynews.com/2026/12/23/business/maine-medical-marijuana-strawberry-candy-brigid-farms-advisory/"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "note": "maine.gov refused the reader, so the checker read the state page's text as copied from the page by Jake on 2026-12-23."
+ },
+ "cover_review": {
+  "file": "b97262ea7b08e272",
+  "seen": "A folded card reading yeast and mold per gram, adult-use limit 10,000, this flower 47,000, beside a labeled jar of cannabis flower. Story: contaminated flower advisory. No mistakes found; passes at a glance as a studio photo.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-23",
+ "image": "img/maine-brigid-farm-advisory.jpg",
+ "thumb": "img/maine-brigid-farm-advisory-sq.jpg",
+ "published_at": "2026-12-23T17:44:33+00:00",
+ "minutes": 2
+}
