@@ -1,6 +1,37 @@
 {
- "updated_at": "2026-12-23T19:01:38+00:00",
+ "updated_at": "2026-12-23T22:06:43+00:00",
  "stories": [
+  {
+   "id": "farm-bill-hemp-ban-stays",
+   "cat": "laws",
+   "kind": "news",
+   "date": "2026-12-23",
+   "source": "Cannabis Business Times",
+   "url": "https://www.cannabisbusinesstimes.com/hemp/news/16582344/senate-passes-2026-farm-bill-without-rescue-plan-for-hemp-thc-products",
+   "tags": [
+    "hemp",
+    "federal",
+    "edible",
+    "drinks"
+   ],
+   "products": [
+    "edible"
+   ],
+   "importance": 6,
+   "related": [
+    "hemp-ban",
+    "hemp-ban-states-split",
+    "hemp-industry"
+   ],
+   "image_alt": "A thick printed 2026 Farm Bill with the line hemp THC ban stays on top, next to a bottle of hemp THC gummies and three sugar-coated gummies",
+   "headline": "The new farm bill is now law, and the federal hemp THC ban stays",
+   "dek": "President Trump signed it. The federal limit of 0.4 mg of THC per container for hemp products stays.",
+   "last_checked": "2026-12-23",
+   "image": "img/farm-bill-hemp-ban-stays.jpg",
+   "thumb": "img/farm-bill-hemp-ban-stays-sq.jpg",
+   "published_at": "2026-12-23T22:06:43+00:00",
+   "minutes": 2
+  },
   {
    "id": "maine-brigid-farm-advisory",
    "cat": "recalls",
@@ -81,7 +112,8 @@
    "importance": 7,
    "related": [
     "hemp-ban",
-    "hemp-industry"
+    "hemp-industry",
+    "farm-bill-hemp-ban-stays"
    ],
    "image_alt": "Two matching cans of hemp THC seltzer, one behind a Kentucky card reading keeps its own rules, one behind a Florida card reading enforcing the ban",
    "headline": "At least a dozen states aren’t going along with the hemp THC ban",
@@ -397,7 +429,8 @@
    "related": [
     "hemp-industry",
     "dea-judge-schedule-i",
-    "hemp-ban-states-split"
+    "hemp-ban-states-split",
+    "farm-bill-hemp-ban-stays"
    ],
    "importance": 10
   },
@@ -423,7 +456,8 @@
    "first_edition": true,
    "related": [
     "hemp-ban",
-    "hemp-ban-states-split"
+    "hemp-ban-states-split",
+    "farm-bill-hemp-ban-stays"
    ],
    "importance": 4
   },

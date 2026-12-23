@@ -1,0 +1,100 @@
+{
+ "id": "farm-bill-hemp-ban-stays",
+ "cat": "laws",
+ "kind": "news",
+ "date": "2026-12-23",
+ "source": "Cannabis Business Times",
+ "url": "https://www.cannabisbusinesstimes.com/hemp/news/16582344/senate-passes-2026-farm-bill-without-rescue-plan-for-hemp-thc-products",
+ "tags": [
+  "hemp",
+  "federal",
+  "edible",
+  "drinks"
+ ],
+ "products": [
+  "edible"
+ ],
+ "importance": 6,
+ "related": [
+  "hemp-ban",
+  "hemp-ban-states-split",
+  "hemp-industry"
+ ],
+ "image_alt": "A thick printed 2026 Farm Bill with the line hemp THC ban stays on top, next to a bottle of hemp THC gummies and three sugar-coated gummies",
+ "checked_against": [
+  "https://www.cannabisbusinesstimes.com/hemp/news/16582344/senate-passes-2026-farm-bill-without-rescue-plan-for-hemp-thc-products",
+  "https://themarijuanaherald.com/2026/12/president-trump-expected-to-sign-farm-bill-today-easing-federal-hemp-testing-and-licensing-requirements/",
+  "https://www.rfdtv.com/breaking-news-president-trump-has-signed-the-farm-bill-into-law"
+ ],
+ "headline": "The new farm bill is now law, and the federal hemp THC ban stays",
+ "dek": "President Trump signed it. The federal limit of 0.4 mg of THC per container for hemp products stays.",
+ "short": [
+  "President Trump has signed the 2026 farm bill into law.",
+  "It leaves the federal hemp THC limits that took effect December 11 in place.",
+  "The Senate passed it without taking up any amendments."
+ ],
+ "body": [
+  [
+   "p",
+   "The House passed the farm bill 376 to 43, and the Senate passed it 88 to 9. It doesn’t overturn the ban on intoxicating hemp products."
+  ],
+  [
+   "stat",
+   "0.4 mg",
+   "The most total THC a hemp product can have per container under the federal limit."
+  ],
+  [
+   "h",
+   "What didn’t make it in"
+  ],
+  [
+   "p",
+   "Senator Rand Paul filed an amendment to let states and tribal territories opt out of the federal ban. The Senate didn’t take up amendments when it passed the bill."
+  ],
+  [
+   "p",
+   "Senator Amy Klobuchar has a separate bill that would allow hemp edibles with up to 5 mg of THC per serving and 50 mg per container. As of December 18, it had not been considered."
+  ],
+  [
+   "h",
+   "What the bill does for hemp"
+  ],
+  [
+   "p",
+   "The bill eases federal rules for industrial hemp growers. Those who grow only industrial hemp could get lighter sampling and THC testing."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "Hemp products over the federal limit are still banned under federal law. Check your own state’s hemp rules before you buy."
+  ]
+ ],
+ "callout": "On December 11, before the farm bill became law, Klobuchar said she would keep pushing for her bill or another one to change the ban.",
+ "fact_review": {
+  "text": "3a04fa76ef438baf",
+  "pages_opened": [
+   "https://www.cannabisbusinesstimes.com/hemp/news/16582344/senate-passes-2026-farm-bill-without-rescue-plan-for-hemp-thc-products",
+   "https://themarijuanaherald.com/2026/12/president-trump-expected-to-sign-farm-bill-today-easing-federal-hemp-testing-and-licensing-requirements/",
+   "https://www.rfdtv.com/breaking-news-president-trump-has-signed-the-farm-bill-into-law"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "0bc9e3497a54ed61",
+  "seen": "A thick stack of paper reading 2026 Farm Bill, Hemp THC ban stays, beside a bottle of hemp THC gummies and three sugar-coated gummies. Story: the farm bill leaves the hemp THC ban in place. No blocking errors; passes as a studio photo at feed size, though a careful viewer could suspect a render enlarged.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-23",
+ "image": "img/farm-bill-hemp-ban-stays.jpg",
+ "thumb": "img/farm-bill-hemp-ban-stays-sq.jpg",
+ "published_at": "2026-12-23T22:06:43+00:00",
+ "minutes": 2
+}
