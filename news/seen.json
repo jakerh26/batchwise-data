@@ -413,5 +413,35 @@
   "url": "https://sciencedaily.com/releases/2026/12/261209235648.htm",
   "why": "Sleep story from Dec 11, headline only; sleep-wrist-monitor-study may be the same study, not checked",
   "on": "2026-12-24"
+ },
+ {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234465",
+  "why": "LEAD: 'Cannabis use and risk of falls'. PubMed was rate limited, so date and numbers not checked. Try again",
+  "on": "2026-12-24"
+ },
+ {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43198998",
+  "why": "Search result only, not opened: UK prescribing warning, about UK patients",
+  "on": "2026-12-24"
+ },
+ {
+  "url": "https://missouriindependent.com/2026/12/24/why-missouri-is-keeping-its-marijuana-license-caps-in-place",
+  "why": "Search result only, not opened: license caps staying in place, so no change in the headline",
+  "on": "2026-12-24"
+ },
+ {
+  "url": "https://mjbizdaily.com/news/michigans-4m-cannabis-testing-lab-clears-legislative-hurdle/619719",
+  "why": "Search result only, not opened: Michigan S.B. 704 not found as signed as of Dec 24; story once signed",
+  "on": "2026-12-24"
+ },
+ {
+  "url": "https://vtdigger.org/2026/12/14/brattleboros-first-recreational-dispensary-to-close-dec-31/",
+  "why": "Search result only, not opened: one Vermont store closing Dec 31, from Dec 14",
+  "on": "2026-12-24"
+ },
+ {
+  "url": "https://gazette.com/2026/12/24/editorial-pots-perils-reaffirmed-rescheduling-derailed/",
+  "why": "Opinion piece about the DEA judge story already out",
+  "on": "2026-12-24"
  }
 ]
