@@ -1,6 +1,31 @@
 {
- "updated_at": "2026-12-23T22:06:43+00:00",
+ "updated_at": "2026-12-25T01:07:17+00:00",
  "stories": [
+  {
+   "id": "hawaii-blanket-pardon",
+   "cat": "laws",
+   "kind": "news",
+   "date": "2026-12-24",
+   "source": "Office of the Governor of Hawaii",
+   "url": "https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-gov-green-issues-historic-blanket-pardon-for-more-than-10000-individuals/",
+   "tags": [
+    "state-law"
+   ],
+   "products": [
+    "flower",
+    "preroll"
+   ],
+   "importance": 4,
+   "related": [],
+   "image_alt": "A stack of record folders, the top one labeled Hawaii marijuana possession and stamped Pardoned, beside a pre-roll",
+   "headline": "Hawaii pardons over 10,000 people for low-level drug crimes, marijuana included",
+   "dek": "The pardon reaches convictions as far back as 1973, but it doesn’t erase them.",
+   "last_checked": "2026-12-24",
+   "image": "img/hawaii-blanket-pardon.jpg",
+   "thumb": "img/hawaii-blanket-pardon-sq.jpg",
+   "published_at": "2026-12-25T01:07:17+00:00",
+   "minutes": 2
+  },
   {
    "id": "farm-bill-hemp-ban-stays",
    "cat": "laws",

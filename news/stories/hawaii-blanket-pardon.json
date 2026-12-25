@@ -1,0 +1,102 @@
+{
+ "id": "hawaii-blanket-pardon",
+ "cat": "laws",
+ "kind": "news",
+ "date": "2026-12-24",
+ "source": "Office of the Governor of Hawaii",
+ "url": "https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-gov-green-issues-historic-blanket-pardon-for-more-than-10000-individuals/",
+ "tags": [
+  "state-law"
+ ],
+ "products": [
+  "flower",
+  "preroll"
+ ],
+ "importance": 4,
+ "related": [],
+ "image_alt": "A stack of record folders, the top one labeled Hawaii marijuana possession and stamped Pardoned, beside a pre-roll",
+ "checked_against": [
+  "https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-gov-green-issues-historic-blanket-pardon-for-more-than-10000-individuals/",
+  "https://www.marijuanamoment.net/hawaii-governor-issues-mass-pardon-for-marijuana-possession-and-other-low-level-drug-convictions-giving-relief-to-more-than-10000-people",
+  "https://mauinow.com/2026/12/24/gov-green-issues-historic-blanket-pardon-for-more-than-10000-individuals/"
+ ],
+ "headline": "Hawaii pardons over 10,000 people for low-level drug crimes, marijuana included",
+ "dek": "The pardon reaches convictions as far back as 1973, but it doesn’t erase them.",
+ "short": [
+  "Governor Josh Green announced the blanket pardon on December 24.",
+  "It covers one low-level drug offense, from 1973 to today.",
+  "People also convicted of serious felonies are left out."
+ ],
+ "body": [
+  [
+   "p",
+   "The offense is called promoting a detrimental drug in the third degree. It means knowingly having any amount of marijuana, or of a Schedule V substance."
+  ],
+  [
+   "stat",
+   "10,000+",
+   "People covered by the blanket pardon, according to the governor’s office."
+  ],
+  [
+   "p",
+   "The governor’s office didn’t say how many of those convictions were for marijuana."
+  ],
+  [
+   "h",
+   "What the pardon does"
+  ],
+  [
+   "p",
+   "The state’s Criminal Justice Data Center has been told to add a note about the pardon to each eligible person’s criminal history record. The pardon won’t wipe the conviction off that record."
+  ],
+  [
+   "p",
+   "The governor’s office says a pardon may help lower barriers to things like housing and jobs."
+  ],
+  [
+   "h",
+   "Who is left out"
+  ],
+  [
+   "p",
+   "The pardon doesn’t cover people who were also convicted of serious felonies, including murder, sexual assault and domestic violence."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "If you have one of these convictions in Hawaii, the Data Center will post on its website how to check for the note."
+  ],
+  [
+   "p",
+   "In 2020, Hawaii ended jail time for having up to 3 grams and made it a $130 fine. Having more than that is still a petty misdemeanor, except for registered medical cannabis patients."
+  ]
+ ],
+ "callout": "The announcement doesn’t say when the notes will show up on people’s records.",
+ "fact_review": {
+  "text": "33e4e18bc0a24081",
+  "pages_opened": [
+   "https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-gov-green-issues-historic-blanket-pardon-for-more-than-10000-individuals/",
+   "https://www.marijuanamoment.net/hawaii-governor-issues-mass-pardon-for-marijuana-possession-and-other-low-level-drug-convictions-giving-relief-to-more-than-10000-people",
+   "https://mauinow.com/2026/12/24/gov-green-issues-historic-blanket-pardon-for-more-than-10000-individuals/"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "930bd8c5bacaee87",
+  "seen": "A stack of manila folders labeled Hawaii conviction records, marijuana possession, stamped PARDONED, with one pre-roll beside it. Story: Hawaii pardoning people convicted of marijuana possession. No real mistakes; passes for a studio photo at feed size.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-24",
+ "image": "img/hawaii-blanket-pardon.jpg",
+ "thumb": "img/hawaii-blanket-pardon-sq.jpg",
+ "published_at": "2026-12-25T01:07:17+00:00",
+ "minutes": 2
+}
