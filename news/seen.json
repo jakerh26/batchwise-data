@@ -165,11 +165,6 @@
   "on": "2026-12-22"
  },
  {
-  "url": "https://www.sciencealert.com/everyone-assumes-cannabis-ages-the-brain-but-a-study-of-almost-24000-people-just-found-something-unexpected",
-  "why": "Brain study from Nov 30, three weeks old and one-time snapshot; a possible background story",
-  "on": "2026-12-22"
- },
- {
   "url": "https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/forms/cannabis/sb-3222-fact-sheet.pdf",
   "why": "Illinois limits changed in June 2026, not new",
   "on": "2026-12-22"
@@ -527,6 +522,36 @@
  {
   "url": "https://lawsignals.com/new-laws/2027/cannabis",
   "why": "Search result only, not opened: list of 2027 law changes; lead for around Jan 1, needs state pages",
+  "on": "2026-12-25"
+ },
+ {
+  "url": "https://cannintel.com/laws/illinois-hemp-law-restricts-thc-beverage-sales-venues",
+  "why": "Says Jan 1, 2027 but state release says Nov 12, 2026; not new, don't trust this date",
+  "on": "2026-12-25"
+ },
+ {
+  "url": "https://capitolfax.com/2026/11/20/judge-declines-to-block-illinois-ban-on-hemp-thc-sales-outside-dispensaries/",
+  "why": "Opened: Illinois hemp ban ruling, Nov 19; old. LEAD: result of Dec 15 court date",
+  "on": "2026-12-25"
+ },
+ {
+  "url": "https://dph.georgia.gov/document/document/notice-adoption-regulations-revisions-chapter-511-5-11-low-thc-oil-patient/download",
+  "why": "Opened: this is the 2024 rule, NOT the Dec 21, 2026 e-card one. E-card lead still unconfirmed",
+  "on": "2026-12-25"
+ },
+ {
+  "url": "https://www.sciencealert.com/everyone-assumes-cannabis-ages-the-brain-but-a-study-of-almost-24000-people-just-found-something-unexpected",
+  "why": "Opened: brain scans of 23,970 UK people, Dec 1; over 3 weeks old, one-time snapshot. Not new",
+  "on": "2026-12-25"
+ },
+ {
+  "url": "https://respectmyregion.com/nevada-sb41-cannabis-tax-permit/",
+  "why": "Search result only, not opened: Nevada tax permit from Jan 1, headline is about businesses",
+  "on": "2026-12-25"
+ },
+ {
+  "url": "https://political.org/2026/12/25/dea-judge-recommends-keeping-recreational-marijuana-in-schedule-i-a-setback-for-trumps-rescheduling-push",
+  "why": "Search result only, not opened: DEA judge story already out",
   "on": "2026-12-25"
  }
 ]
