@@ -608,5 +608,25 @@
   "url": "https://www.wcpo.com/news/local-news/hamilton-city-council-advances-plans-for-citys-first-legal-cannabis-dispensary",
   "why": "Search result only, not opened, date not checked: one Ohio city's first dispensary",
   "on": "2026-12-25"
+ },
+ {
+  "url": "https://stopthedrugwar.org/chronicle/drug-war-chronicle-daily-digest-december-25-2026",
+  "why": "Roundup, opened: Michigan lab story taken from it; Michigan S.B. 704 still only planned to be signed; rest already out o",
+  "on": "2026-12-25"
+ },
+ {
+  "url": "https://ccb.nv.gov/dashboard/",
+  "why": "Nevada cannabis data dashboard, launched about Dec 24: would not open this run (fetch permission). LEAD if it shows lab ",
+  "on": "2026-12-25"
+ },
+ {
+  "url": "https://www.wboc.com/news/maryland-supreme-court-to-review-ocean-city-vehicle-searches-tied-to-cannabis-odor/article_d701fbec-d8f2-48eb-991e-aee291a748b3.html",
+  "why": "Read only in a roundup: court agreed Nov 20 to hear car-search odor case. Story when it rules",
+  "on": "2026-12-25"
+ },
+ {
+  "url": "https://www.shawlocal.com/the-herald-news/2026/12/15/joliet-council-votes-tuesday-on-later-hours-curbside-service-at-cannabis-dispensaries/",
+  "why": "Search result only, not opened: Joliet, Illinois later hours and curbside vote, Dec 15; result not checked",
+  "on": "2026-12-25"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T01:07:17+00:00",
+ "updated_at": "2026-12-26T04:19:14+00:00",
  "stories": [
   {
    "id": "hawaii-blanket-pardon",
@@ -24,6 +24,36 @@
    "image": "img/hawaii-blanket-pardon.jpg",
    "thumb": "img/hawaii-blanket-pardon-sq.jpg",
    "published_at": "2026-12-25T01:07:17+00:00",
+   "minutes": 2
+  },
+  {
+   "id": "mi-testing-lab-surrenders-licenses",
+   "cat": "industry",
+   "kind": "news",
+   "date": "2026-12-23",
+   "source": "Michigan Cannabis Regulatory Agency",
+   "url": "https://www.michigan.gov/lara/news-releases/2026/12/23/press-release-cra-announces-perm-surr-of-infinite-chem-analysis-lab-mari-test-lic",
+   "headline": "A Michigan cannabis testing lab is giving up its licenses for good",
+   "dek": "The state says staff found wrong calculations and required retests that weren’t done.",
+   "related": [
+    "guide-potency",
+    "guide-pesticide",
+    "nv-altered-after-testing"
+   ],
+   "tags": [
+    "testing",
+    "labels"
+   ],
+   "products": [
+    "flower",
+    "preroll"
+   ],
+   "importance": 5,
+   "image_alt": "A rack of glass test tubes holding ground cannabis beside a sign that says a Michigan testing lab’s license ends January 15",
+   "last_checked": "2026-12-25",
+   "image": "img/mi-testing-lab-surrenders-licenses.jpg",
+   "thumb": "img/mi-testing-lab-surrenders-licenses-sq.jpg",
+   "published_at": "2026-12-26T04:19:14+00:00",
    "minutes": 2
   },
   {
@@ -422,7 +452,8 @@
    "first_edition": true,
    "related": [
     "guide-pesticide",
-    "nv-altered-after-testing"
+    "nv-altered-after-testing",
+    "mi-testing-lab-surrenders-licenses"
    ],
    "importance": 3
   },
@@ -941,7 +972,8 @@
    "related": [
     "ok-sol-terra-flower-november",
     "ok-mixed-batch-recall-october",
-    "guide-potency"
+    "guide-potency",
+    "mi-testing-lab-surrenders-licenses"
    ],
    "cat": "recalls",
    "kind": "recall",

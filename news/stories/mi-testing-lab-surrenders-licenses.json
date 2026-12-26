@@ -1,0 +1,98 @@
+{
+ "id": "mi-testing-lab-surrenders-licenses",
+ "cat": "industry",
+ "kind": "news",
+ "date": "2026-12-23",
+ "source": "Michigan Cannabis Regulatory Agency",
+ "url": "https://www.michigan.gov/lara/news-releases/2026/12/23/press-release-cra-announces-perm-surr-of-infinite-chem-analysis-lab-mari-test-lic",
+ "headline": "A Michigan cannabis testing lab is giving up its licenses for good",
+ "dek": "The state says staff found wrong calculations and required retests that weren’t done.",
+ "short": [
+  "Infinite Chemical Analysis Labs in Jackson loses its testing licenses on January 15.",
+  "It pleaded no contest, which means it did not admit wrongdoing.",
+  "The state’s announcement doesn’t name any product or batch to avoid."
+ ],
+ "body": [
+  [
+   "p",
+   "Michigan regulators announced on December 23 that Infinite Chemical Analysis Labs must permanently give up its adult-use and medical marijuana testing licenses."
+  ],
+  [
+   "h",
+   "What the state says it found"
+  ],
+  [
+   "p",
+   "State staff visited the lab on November 25, 2025. The state says that visit and a later review turned up wrong calculations, skipped retests and poor data review."
+  ],
+  [
+   "p",
+   "In one case, the lab reported the highest of three results for a flower called Cap Junky, Metro Times reports. The lab’s own rules called for the middle one."
+  ],
+  [
+   "stat",
+   "Jan. 15",
+   "The day the lab’s testing licenses end. They can’t be renewed or reinstated."
+  ],
+  [
+   "h",
+   "What the lab says"
+  ],
+  [
+   "p",
+   "The lab pleaded no contest, and the case ended without a hearing. The company said it had turned in a plan to address the testing concerns, Metro Times reports."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "This decision is about the lab’s licenses. The announcement doesn’t mention a recall. Want to know who tested your product? Ask the store for the lab report."
+  ]
+ ],
+ "callout": "The announcement doesn’t say whether products this lab tested have a problem.",
+ "checked_against": [
+  "https://www.michigan.gov/lara/news-releases/2026/12/23/press-release-cra-announces-perm-surr-of-infinite-chem-analysis-lab-mari-test-lic",
+  "https://www.metrotimes.com/weed-2/michigan-cannabis-testing-lab-infinite-chemical-analysis-licenses/"
+ ],
+ "related": [
+  "guide-potency",
+  "guide-pesticide",
+  "nv-altered-after-testing"
+ ],
+ "tags": [
+  "testing",
+  "labels"
+ ],
+ "products": [
+  "flower",
+  "preroll"
+ ],
+ "importance": 5,
+ "image_alt": "A rack of glass test tubes holding ground cannabis beside a sign that says a Michigan testing lab’s license ends January 15",
+ "fact_review": {
+  "text": "a851a481262cc66e",
+  "pages_opened": [
+   "https://www.michigan.gov/lara/news-releases/2026/12/23/press-release-cra-announces-perm-surr-of-infinite-chem-analysis-lab-mari-test-lic",
+   "https://www.metrotimes.com/weed-2/michigan-cannabis-testing-lab-infinite-chemical-analysis-licenses/"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "separate fact-check subagent; two sentences reworded and rechecked"
+ },
+ "cover_review": {
+  "file": "a175233c7c9c8518",
+  "seen": "A white rack with four capped glass tubes of ground cannabis beside a card: Cannabis testing lab, Michigan license ends January 15. Story: a Michigan testing lab is losing or giving up its license. No real mistakes found.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-25",
+ "image": "img/mi-testing-lab-surrenders-licenses.jpg",
+ "thumb": "img/mi-testing-lab-surrenders-licenses-sq.jpg",
+ "published_at": "2026-12-26T04:19:14+00:00",
+ "minutes": 2
+}
