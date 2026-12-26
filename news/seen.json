@@ -628,5 +628,45 @@
   "url": "https://www.shawlocal.com/the-herald-news/2026/12/15/joliet-council-votes-tuesday-on-later-hours-curbside-service-at-cannabis-dispensaries/",
   "why": "Search result only, not opened: Joliet, Illinois later hours and curbside vote, Dec 15; result not checked",
   "on": "2026-12-25"
+ },
+ {
+  "url": "https://dph.georgia.gov/document/document/noa-revisions-chapter-511-5-11-medical-cannabis-patient-registry/download",
+  "why": "Georgia e-card adoption notice (adopted Dec 21, in force Jan 31 per Herald). Blocked again (fetch permission). LEAD: onl",
+  "on": "2026-12-26"
+ },
+ {
+  "url": "https://dph.georgia.gov/health-topics/medical-cannabis/patients-and-caregivers",
+  "why": "Opened: page updated Dec 7, says nothing about the new e-card rules; card fee wording disagrees with itself (75 and 30 d",
+  "on": "2026-12-26"
+ },
+ {
+  "url": "https://thezebra.org/2026/12/26/alexandria-marijuana-retail-shorter-school-daycare-buffers/",
+  "why": "Opened: Alexandria, Virginia store map is only a staff proposal. LEAD: planning hearing Jan 5, council Jan 23",
+  "on": "2026-12-26"
+ },
+ {
+  "url": "https://www.shawlocal.com/the-herald-news/2026/12/17/joliet-cannabis-shops-get-ok-for-later-hours-curbside-delivery/",
+  "why": "Search result only, not opened: Joliet, Illinois approved later hours and curbside, Dec 17; one city, over a week old",
+  "on": "2026-12-26"
+ },
+ {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43164537",
+  "why": "Search result only, not opened, date not checked: cannabinoid medicines and sleep in pain trials. Lead",
+  "on": "2026-12-26"
+ },
+ {
+  "url": "https://preprints.org/manuscript/202612.2546",
+  "why": "Search result only, not opened: South African medical cannabis and opioid preprint, not peer reviewed. Lead",
+  "on": "2026-12-26"
+ },
+ {
+  "url": "https://themarijuanaherald.com/2026/12/michigan-governor-announces-plans-to-sign-bill-creating-state-run-marijuana-testing-laboratory/",
+  "why": "Headline only, not opened: Michigan S.B. 704 still only planned to be signed as of Dec 26; story once signed",
+  "on": "2026-12-26"
+ },
+ {
+  "url": "https://www.wjer.com/news/new-philadelphia-to-allow-marijuana-dispensaries/",
+  "why": "Search result only, not opened, date not checked: one Ohio town allowing dispensaries",
+  "on": "2026-12-26"
  }
 ]
