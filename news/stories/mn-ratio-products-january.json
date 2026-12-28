@@ -1,0 +1,102 @@
+{
+ "id": "mn-ratio-products-january",
+ "cat": "laws",
+ "kind": "news",
+ "date": "2026-12-28",
+ "source": "Minnesota House of Representatives",
+ "url": "https://www.house.mn.gov/NewLaws/story/2026/5755",
+ "checked_against": [
+  "https://www.revisor.mn.gov/laws/2026/0/123/",
+  "https://www.fox9.com/news/new-minnesota-laws-begin-jan-1-2027-hoa-restrictions-cannabis-products-minimum-wage-increases",
+  "https://mn.gov/ocm/assets/Cannabis_Policy_Changes_2026_tcm1202-750614.pdf",
+  "https://vicentellp.com/insights/new-year-new-changes-january-updates-for-minnesotas-cannabis-program/"
+ ],
+ "headline": "Minnesota is opening THC-plus-CBD products to non-patients on January 1",
+ "dek": "Until now, they were only for registered medical patients. Each serving of an edible or drink can have up to 10 mg of THC.",
+ "short": [
+  "Ratio products mix cannabis extract with hemp cannabinoids the state calls nonintoxicating.",
+  "An edible serving can have up to 10 mg THC and 100 mg CBD, CBG, CBN or CBC.",
+  "The change starts January 1, 2027, and isn’t limited to medical patients."
+ ],
+ "callout": "Every ratio product has to be in a category the state has approved. Call your store before you go to ask if it has any.",
+ "body": [
+  [
+   "p",
+   "Some Minnesota cannabis products combine THC with another cannabinoid, such as CBD. They’re called ratio products, and they’ve been limited to registered medical patients. After January 1, 2027, all shoppers over 21 can buy them too."
+  ],
+  [
+   "h",
+   "How much is in one"
+  ],
+  [
+   "stat",
+   "10 mg + 100",
+   "The most THC allowed in one edible or drink serving, plus the most CBD, CBG, CBN or CBC, in milligrams."
+  ],
+  [
+   "p",
+   "A pack of ratio edibles can have up to 200 mg of THC in total. A drink can have up to two servings in one container."
+  ],
+  [
+   "h",
+   "What the label says"
+  ],
+  [
+   "p",
+   "Ratio products have to carry this line: “This product contains nonintoxicating cannabinoids derived from hemp.”"
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "Read the THC number and the CBD number separately, and don’t go by the biggest number on the front. Check how many servings are in the package before you open it."
+  ],
+  [
+   "p",
+   "If you’re a registered patient, the state is keeping your exemption from the cannabis tax."
+  ]
+ ],
+ "tags": [
+  "state-law",
+  "edible",
+  "drinks",
+  "cbd",
+  "dosing"
+ ],
+ "products": [
+  "edible"
+ ],
+ "importance": 5,
+ "related": [
+  "ohio-edible-drink-limits"
+ ],
+ "image_alt": "A white dish of sugar-coated gummies beside a Minnesota card that reads 10 mg THC plus 100 mg CBD per serving",
+ "fact_review": {
+  "text": "684a45690709c366",
+  "pages_opened": [
+   "https://www.house.mn.gov/NewLaws/story/2026/5755",
+   "https://www.revisor.mn.gov/laws/2026/0/123/",
+   "https://www.fox9.com/news/new-minnesota-laws-begin-jan-1-2027-hoa-restrictions-cannabis-products-minimum-wage-increases",
+   "https://mn.gov/ocm/assets/Cannabis_Policy_Changes_2026_tcm1202-750614.pdf",
+   "https://vicentellp.com/insights/new-year-new-changes-january-updates-for-minnesotas-cannabis-program/"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "a1f983fa714f2344",
+  "seen": "A white dish of sugar-coated cube gummies beside a card: Minnesota, 10 mg THC + 100 mg CBD, maximum per serving. Fits a story on Minnesota per-serving limits for THC/CBD edibles. Nothing impossible or cut off; passes for a studio photo at a glance, a render on a close look.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-28",
+ "image": "img/mn-ratio-products-january.jpg",
+ "thumb": "img/mn-ratio-products-january-sq.jpg",
+ "published_at": "2026-12-28T16:32:04+00:00",
+ "minutes": 2
+}

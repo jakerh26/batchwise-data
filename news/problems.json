@@ -1,1 +1,9 @@
-[]
+[
+ {
+  "key": "maine-grove-page-wont-open",
+  "since": "2026-12-28",
+  "tries": 1,
+  "told_jake": false,
+  "what": "Daily recheck of maine-grove-cannabis-advisory: its maine.gov page won't open in WebFetch, isn't on the state's recall list copy, and no cloud browser this run. Story was proved from that page on Dec 21; nothing found against it. Try the browser."
+ }
+]

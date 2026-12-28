@@ -1,0 +1,96 @@
+{
+ "id": "ca-lab-report-on-request",
+ "cat": "laws",
+ "kind": "news",
+ "date": "2026-12-28",
+ "source": "California Legislature",
+ "url": "https://legiscan.com/CA/text/AB1965/2025",
+ "checked_against": [
+  "https://harris-sliwoski.com/cannalawblog/california-cannabis-laws-2027-compliance/",
+  "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1965"
+ ],
+ "headline": "California stores will have to give you a product’s lab report if you ask",
+ "dek": "It starts January 1, 2027, and covers any cannabis product a licensed store has for sale.",
+ "short": [
+  "From January 1, 2027, customers in California can ask a store for a product’s lab report.",
+  "The store has to provide it, for anything it has for sale.",
+  "The state can also get products from stores for its own lab testing."
+ ],
+ "callout": "The law doesn’t set a deadline for the store to answer. It also doesn’t say whether the report has to be on paper or on a screen.",
+ "body": [
+  [
+   "p",
+   "Starting January 1, 2027, a licensed California store has to provide a product’s lab report when a customer asks for it. The law calls the report a certificate of analysis."
+  ],
+  [
+   "p",
+   "The bill is AB 1965, and the governor approved it on September 27, 2026. The bill itself doesn’t name a start date. By default, a California law passed in a regular session takes effect the next January 1, unless it sets a later date or takes effect right away."
+  ],
+  [
+   "stat",
+   "73 to 0",
+   "The Assembly’s vote for the bill in May. The Senate passed it 39 to 0 in August."
+  ],
+  [
+   "h",
+   "What’s in the report"
+  ],
+  [
+   "p",
+   "The report covers whether the chemicals in the product, including THC and CBD, match what the label says. It also covers whether contaminants are over the state’s limits. The law’s list of contaminants includes solvents, foreign material and microbes."
+  ],
+  [
+   "h",
+   "The state gets a closer look too"
+  ],
+  [
+   "p",
+   "Stores also have to let California’s cannabis department get products that are for sale, so it can test them in a lab."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Ask for the certificate of analysis for the exact product you’re buying. Compare the THC on the report with the THC on the label. If the report and the label don’t agree, ask the store about it before you pay."
+  ]
+ ],
+ "tags": [
+  "state-law",
+  "testing",
+  "labels",
+  "potency"
+ ],
+ "products": [],
+ "importance": 6,
+ "related": [
+  "guide-potency",
+  "guide-pesticide"
+ ],
+ "image_alt": "A store counter sign saying ask for the lab report, with a printed cannabis lab report and two pre-rolls",
+ "fact_review": {
+  "text": "58b4071b37fa5e96",
+  "pages_opened": [
+   "https://legiscan.com/CA/text/AB1965/2025",
+   "https://harris-sliwoski.com/cannalawblog/california-cannabis-laws-2027-compliance/",
+   "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1965"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "1a2ce41f62b807bc",
+  "seen": "A California tent card saying Ask to see the lab report, starts January 1, 2027, a printed certificate of analysis and two pre-rolls. Fits a rule letting shoppers ask a dispensary for lab results. Nothing impossible or misspelled; passes for a studio photo at scrolling speed, a render on a close look.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-28",
+ "image": "img/ca-lab-report-on-request.jpg",
+ "thumb": "img/ca-lab-report-on-request-sq.jpg",
+ "published_at": "2026-12-28T16:32:04+00:00",
+ "minutes": 2
+}
