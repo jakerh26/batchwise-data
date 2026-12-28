@@ -3,7 +3,7 @@
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
   "tries": 2,
-  "told_jake": false,
+  "told_jake": true,
   "what": "Second try Dec 28 afternoon: maine.gov still won't open in WebFetch, the shell is blocked from it, no cloud browser. WABI (Dec 18) and Maine Wire (Dec 25) opened: they confirm the date, complaint, strains, 1.2 g pre-rolls, free South Berwick pre-rolls, pesticide and advice; nothing contradicts the s"
  }
 ]
