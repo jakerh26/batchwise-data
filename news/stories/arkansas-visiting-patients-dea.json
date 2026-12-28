@@ -1,0 +1,102 @@
+{
+ "id": "arkansas-visiting-patients-dea",
+ "cat": "medical",
+ "kind": "news",
+ "date": "2026-12-28",
+ "source": "The Marijuana Herald",
+ "url": "https://themarijuanaherald.com/2026/12/medical-marijuana-dispensary-accuses-dea-of-imposing-unlawful-residency-ban-proposes-compromise-on-out-of-state-patient-sales/",
+ "checked_against": [
+  "https://www.marijuanamoment.net/medical-marijuana-business-sues-dea-over-right-to-serve-patients-visiting-from-other-states/",
+  "https://themarijuanaherald.com/wp-content/uploads/2026/12/fed.pdf",
+  "https://themarijuanaherald.com/wp-content/uploads/2026/12/1111111.pdf"
+ ],
+ "tags": [
+  "federal",
+  "medical",
+  "state-law"
+ ],
+ "products": [],
+ "importance": 5,
+ "related": [
+  "dea-supply-rule-utah-patients",
+  "schedules-explained",
+  "dea-judge-schedule-i"
+ ],
+ "headline": "An Arkansas dispensary is turning away out-of-state patients over a DEA deal",
+ "dek": "The store says the DEA made it a condition of federal registration. Now it’s asking a court to step in.",
+ "short": [
+  "The condition bars one Arkansas medical marijuana dispensary from serving visiting patients.",
+  "It also covers people in their first 30 days as Arkansas residents.",
+  "The Justice Department says the store agreed to it to get its registration."
+ ],
+ "body": [
+  [
+   "p",
+   "An Arkansas medical marijuana dispensary called Beyond Cannabis El Dorado says it has had to turn away regular customers. The reason: a condition in its registration deal with the Drug Enforcement Administration (DEA)."
+  ],
+  [
+   "h",
+   "Who can’t buy there"
+  ],
+  [
+   "p",
+   "The condition bars the store from serving patients visiting from other states. It counts people in their first 30 days as Arkansas residents too. Even a visiting patient card from the Arkansas health department doesn’t get around it."
+  ],
+  [
+   "stat",
+   "3,572",
+   "Transactions with visiting patients at this store from the start of 2026 through October 31, according to the company."
+  ],
+  [
+   "h",
+   "What each side says"
+  ],
+  [
+   "p",
+   "The company calls the condition a residency ban and says the DEA never published it as a rule. It wants the court to put the condition on hold for now."
+  ],
+  [
+   "p",
+   "It also offered a compromise. It would serve only visitors whose card was based on a health care practitioner’s certification, and it would check each one before a sale."
+  ],
+  [
+   "p",
+   "The Justice Department says the store agreed to the condition to get its DEA registration. The department also says some places, like Washington, D.C., give out patient cards without a prescription."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "Planning to use your medical card in Arkansas? Call the dispensary before you travel. Ask if it’s serving visiting patients right now."
+  ]
+ ],
+ "callout": "This case is about one store. The company says the DEA puts the same condition on all Arkansas applicants, but that claim comes from its own court filing.",
+ "image_alt": "A folded sign saying an Arkansas dispensary makes no sales to out-of-state patients, beside a visiting patient card and a medical cannabis bottle",
+ "fact_review": {
+  "text": "2e1db194b28cf6d1",
+  "pages_opened": [
+   "https://themarijuanaherald.com/2026/12/medical-marijuana-dispensary-accuses-dea-of-imposing-unlawful-residency-ban-proposes-compromise-on-out-of-state-patient-sales/",
+   "https://www.marijuanamoment.net/medical-marijuana-business-sues-dea-over-right-to-serve-patients-visiting-from-other-states/",
+   "https://themarijuanaherald.com/wp-content/uploads/2026/12/fed.pdf",
+   "https://themarijuanaherald.com/wp-content/uploads/2026/12/1111111.pdf"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "141f53f77b20fb52",
+  "seen": "A folded sign: Arkansas dispensary, no sales to out-of-state patients, an amber bottle labeled medical cannabis, and a visiting patient card. Reviewer named the story at a glance, found no misspellings and nothing impossible, and said it probably passes as a staged studio photo on a phone; on a closer look the blank card and matching fonts could suggest a render.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-28",
+ "image": "img/arkansas-visiting-patients-dea.jpg",
+ "thumb": "img/arkansas-visiting-patients-dea-sq.jpg",
+ "published_at": "2026-12-28T22:11:11+00:00",
+ "minutes": 2
+}

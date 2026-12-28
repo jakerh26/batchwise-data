@@ -500,11 +500,6 @@
   "on": "2026-12-25"
  },
  {
-  "url": "https://lawsignals.com/new-laws/2027/cannabis",
-  "why": "Search result only, not opened: list of 2027 law changes; lead for around Jan 1, needs state pages",
-  "on": "2026-12-25"
- },
- {
   "url": "https://cannintel.com/laws/illinois-hemp-law-restricts-thc-beverage-sales-venues",
   "why": "Says Jan 1, 2027 but state release says Nov 12, 2026; not new, don't trust this date",
   "on": "2026-12-25"
@@ -717,6 +712,26 @@
  {
   "url": "https://outlawreport.com/vas-retail-rules-advance-with-gaps-md-opens-comment-on-sniff-jars/",
   "why": "Search result only, not opened: Maryland comment period on sniff jars, only proposed",
+  "on": "2026-12-28"
+ },
+ {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43240156/",
+  "why": "Swiss two-year study of people buying legal cannabis: page would not open. LEAD",
+  "on": "2026-12-28"
+ },
+ {
+  "url": "https://www.nature.com/articles/s44220-026-00775-6",
+  "why": "Review of single-dose THC and thinking, CBD unclear: page would not open, date not checked. LEAD",
+  "on": "2026-12-28"
+ },
+ {
+  "url": "https://lawsignals.com/new-laws/2027/cannabis",
+  "why": "Opened: updated Dec 20, 11 state laws; California lab reports already out, rest mostly for businesses. LEAD: New Hampshi",
+  "on": "2026-12-28"
+ },
+ {
+  "url": "https://weedpress.org/2026/12/15/doj-buyers-remorse-noahs-ark-dea-visiting-patient-ban-south-dakota-nonresident-cardholders/",
+  "why": "published as arkansas-visiting-patients-dea; LEAD: court ruling on the stay, and whether other states' deals have the sa",
   "on": "2026-12-28"
  }
 ]
