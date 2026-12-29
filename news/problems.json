@@ -2,8 +2,15 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 5,
+  "tries": 6,
   "told_jake": true,
-  "what": "Fifth try Dec 28 late night: tried the state's main cannabis page instead, same block (fetch permission not answered), no cloud browser. Nothing found contradicts the story."
+  "what": "Sixth try Dec 29 morning: state page still blocked (fetch permission not answered), and a search found no other page about this advisory. Nothing found contradicts the story."
+ },
+ {
+  "key": "daily-recheck-pages-blocked",
+  "since": "2026-12-29",
+  "tries": 1,
+  "told_jake": false,
+  "what": "Dec 29 morning recheck of 6 due stories: most of their source pages would not open (fetch permission not answered). Used other pages instead: DEA judge, Medicare and Virginia mostly confirmed, New Jersey partly, hemp states split and Maine Grove not rechecked. None marked audited, no fact shown wron"
  }
 ]
