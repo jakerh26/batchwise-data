@@ -1,6 +1,32 @@
 {
- "updated_at": "2026-12-28T22:11:11+00:00",
+ "updated_at": "2026-12-29T01:13:19+00:00",
  "stories": [
+  {
+   "id": "alaska-marijuana-records-private",
+   "cat": "laws",
+   "kind": "news",
+   "date": "2026-12-28",
+   "source": "Alaska Beacon",
+   "url": "https://alaskabeacon.com/2026/07/07/alaskans-with-certain-low-level-marijuana-convictions-can-keep-record-private-under-new-law/",
+   "tags": [
+    "state-law"
+   ],
+   "products": [
+    "flower"
+   ],
+   "importance": 4,
+   "related": [
+    "hawaii-blanket-pardon"
+   ],
+   "headline": "Alaskans can soon ask to hide a marijuana conviction from background checks",
+   "dek": "It covers possession of less than an ounce, and you have to ask for it.",
+   "image_alt": "A printed Alaska background check page saying a marijuana possession record is hidden on request, beside a jar of cannabis",
+   "last_checked": "2026-12-28",
+   "image": "img/alaska-marijuana-records-private.jpg",
+   "thumb": "img/alaska-marijuana-records-private-sq.jpg",
+   "published_at": "2026-12-29T01:13:19+00:00",
+   "minutes": 2
+  },
   {
    "id": "arkansas-visiting-patients-dea",
    "cat": "medical",
@@ -102,7 +128,9 @@
     "preroll"
    ],
    "importance": 4,
-   "related": [],
+   "related": [
+    "alaska-marijuana-records-private"
+   ],
    "image_alt": "A stack of record folders, the top one labeled Hawaii marijuana possession and stamped Pardoned, beside a pre-roll",
    "headline": "Hawaii pardons over 10,000 people for low-level drug crimes, marijuana included",
    "dek": "The pardon reaches convictions as far back as 1973, but it doesn’t erase them.",

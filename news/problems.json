@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 3,
+  "tries": 4,
   "told_jake": true,
-  "what": "Third try Dec 28 evening: maine.gov still won't open (fetch permission not answered), no cloud browser. WABI and Maine Wire opened earlier and nothing contradicts the story."
+  "what": "Fourth try Dec 28 evening: maine.gov still won't open (fetch permission not answered), no cloud browser. WABI and Maine Wire opened earlier and nothing contradicts the story."
  }
 ]

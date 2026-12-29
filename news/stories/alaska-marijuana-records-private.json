@@ -1,0 +1,89 @@
+{
+ "id": "alaska-marijuana-records-private",
+ "cat": "laws",
+ "kind": "news",
+ "date": "2026-12-28",
+ "source": "Alaska Beacon",
+ "url": "https://alaskabeacon.com/2026/07/07/alaskans-with-certain-low-level-marijuana-convictions-can-keep-record-private-under-new-law/",
+ "tags": [
+  "state-law"
+ ],
+ "products": [
+  "flower"
+ ],
+ "importance": 4,
+ "related": [
+  "hawaii-blanket-pardon"
+ ],
+ "headline": "Alaskans can soon ask to hide a marijuana conviction from background checks",
+ "dek": "It covers possession of less than an ounce, and you have to ask for it.",
+ "short": [
+  "From January 1, Alaskans can ask to keep some marijuana convictions off public background checks.",
+  "It’s for people who were 21 or older and had under an ounce.",
+  "Until 2028, you have to send the state a request."
+ ],
+ "body": [
+  [
+   "p",
+   "Requests open January 1, 2027. They go to the Alaska Department of Public Safety, and people who qualify can have their records held back from public background checks."
+  ],
+  [
+   "h",
+   "Who qualifies"
+  ],
+  [
+   "p",
+   "The conviction has to be for possessing less than an ounce of marijuana. You must have been 21 or older at the time. And you can’t have been convicted of any other crime in the same case."
+  ],
+  [
+   "p",
+   "Convictions under a similar local law count too."
+  ],
+  [
+   "stat",
+   "8,500",
+   "Roughly how many criminal history records will need to be reviewed one by one."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "If you think you qualify, ask the Department of Public Safety how to send a request. From January 1, 2028, you won’t need to ask."
+  ],
+  [
+   "p",
+   "Alaska Representative David Nelson said people are still facing barriers to jobs and housing."
+  ]
+ ],
+ "callout": "The law limits who can see the record, but it doesn’t erase the conviction. Government agencies can still use it for background and statistical information.",
+ "checked_against": [
+  "https://alaskabeacon.com/2026/07/07/alaskans-with-certain-low-level-marijuana-convictions-can-keep-record-private-under-new-law/",
+  "https://themarijuanaherald.com/2026/12/alaska-law-restricting-public-access-to-marijuana-possession-convictions-takes-effect-january-1/"
+ ],
+ "image_alt": "A printed Alaska background check page saying a marijuana possession record is hidden on request, beside a jar of cannabis",
+ "fact_review": {
+  "text": "f4652a236e33bec4",
+  "pages_opened": [
+   "https://alaskabeacon.com/2026/07/07/alaskans-with-certain-low-level-marijuana-convictions-can-keep-record-private-under-new-law/",
+   "https://themarijuanaherald.com/2026/12/alaska-law-restricting-public-access-to-marijuana-possession-convictions-takes-effect-january-1/"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "f80f92c419ee38ce",
+  "seen": "A printed Alaska public background check card saying marijuana possession is hidden on request, beside a jar of cannabis flower. Story: Alaskans can ask to have low-level marijuana records hidden. No real mistakes; passes for a studio still life at feed size, though at full size the reviewer found the buds and flat card render-like.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-28",
+ "image": "img/alaska-marijuana-records-private.jpg",
+ "thumb": "img/alaska-marijuana-records-private-sq.jpg",
+ "published_at": "2026-12-29T01:13:19+00:00",
+ "minutes": 2
+}
