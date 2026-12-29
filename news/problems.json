@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 4,
+  "tries": 5,
   "told_jake": true,
-  "what": "Fourth try Dec 28 evening: maine.gov still won't open (fetch permission not answered), no cloud browser. WABI and Maine Wire opened earlier and nothing contradicts the story."
+  "what": "Fifth try Dec 28 late night: tried the state's main cannabis page instead, same block (fetch permission not answered), no cloud browser. Nothing found contradicts the story."
  }
 ]
