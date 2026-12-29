@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 8,
+  "tries": 9,
   "told_jake": true,
-  "what": "Dec 29 afternoon: state page fails again (client_error); cloud browser not in this run. WABI and Maine Wire confirm the rest. Only the 60,000 and 10,000 yeast and mold numbers can't be rechecked; they matched the state page on Dec 21"
+  "what": "Dec 29, 4:48 PM run: state page blocked again (fetch permission), cloud browser not in this run. Only the 60,000 and 10,000 yeast and mold numbers can't be rechecked; they matched the state page on Dec 21"
  }
 ]

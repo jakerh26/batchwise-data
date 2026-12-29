@@ -1,6 +1,37 @@
 {
- "updated_at": "2026-12-29T01:13:19+00:00",
+ "updated_at": "2026-12-29T22:08:01+00:00",
  "stories": [
+  {
+   "id": "dea-decision-february-wait",
+   "cat": "laws",
+   "kind": "news",
+   "date": "2026-12-29",
+   "source": "Marijuana Moment",
+   "replaces": [
+    "dea-judge-schedule-i"
+   ],
+   "url": "https://www.marijuanamoment.net/dea-judge-gives-trump-administration-more-time-to-object-to-his-marijuana-rescheduling-recommendation-potentially-delaying-final-decision",
+   "headline": "The DEA’s decision on recreational weed could now slip to mid-February or later",
+   "dek": "A judge gave the government 20 more days to object to his recommendation. Here’s where things stand.",
+   "tags": [
+    "federal",
+    "medical"
+   ],
+   "products": [],
+   "importance": 7,
+   "related": [
+    "schedules-explained",
+    "medicare-medical-marijuana-june",
+    "dea-supply-rule-utah-patients",
+    "arkansas-visiting-patients-dea"
+   ],
+   "image_alt": "A stack of papers on a folder reading DEA case, recreational marijuana, with January 7 crossed out and January 27 below, beside two pre-rolls",
+   "last_checked": "2026-12-29",
+   "image": "img/dea-decision-february-wait.jpg",
+   "thumb": "img/dea-decision-february-wait-sq.jpg",
+   "published_at": "2026-12-29T22:08:01+00:00",
+   "minutes": 2
+  },
   {
    "id": "alaska-marijuana-records-private",
    "cat": "laws",
@@ -44,7 +75,7 @@
    "related": [
     "dea-supply-rule-utah-patients",
     "schedules-explained",
-    "dea-judge-schedule-i"
+    "dea-decision-february-wait"
    ],
    "headline": "An Arkansas dispensary is turning away out-of-state patients over a DEA deal",
    "dek": "The store says the DEA made it a condition of federal registration. Now it’s asking a court to step in.",
@@ -250,7 +281,7 @@
    "importance": 7,
    "related": [
     "schedules-explained",
-    "dea-judge-schedule-i"
+    "dea-decision-february-wait"
    ],
    "image_alt": "A June 2027 calendar page with June 1 circled for Medicare medical marijuana, beside a dropper bottle labeled medical marijuana",
    "headline": "Some Medicare patients could get medical marijuana from a doctor in 2027",
@@ -309,7 +340,7 @@
    ],
    "products": [],
    "related": [
-    "dea-judge-schedule-i",
+    "dea-decision-february-wait",
     "medicare-medical-marijuana-june",
     "election-massachusetts-idaho-votes",
     "dea-supply-rule-utah-patients",
@@ -322,38 +353,6 @@
    "published_at": "2026-12-22T04:04:44+00:00",
    "minutes": 2,
    "importance": 4
-  },
-  {
-   "id": "dea-judge-schedule-i",
-   "cat": "laws",
-   "kind": "news",
-   "date": "2026-12-18",
-   "source": "Marijuana Moment",
-   "replaces": [
-    "reschedule"
-   ],
-   "url": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/",
-   "headline": "A DEA judge just said no to moving recreational weed off Schedule I",
-   "dek": "It isn’t the final word. Here’s who decides next, and why medical marijuana is a separate case.",
-   "tags": [
-    "federal",
-    "medical"
-   ],
-   "products": [],
-   "image_alt": "A wooden gavel resting on its block beside a folder labeled Schedule I, Marijuana",
-   "image": "img/dea-judge-schedule-i.jpg",
-   "thumb": "img/dea-judge-schedule-i-sq.jpg",
-   "published_at": "2026-12-21T20:27:35+00:00",
-   "minutes": 2,
-   "first_edition": true,
-   "related": [
-    "schedules-explained",
-    "hemp-ban",
-    "medicare-medical-marijuana-june",
-    "dea-supply-rule-utah-patients",
-    "arkansas-visiting-patients-dea"
-   ],
-   "importance": 8
   },
   {
    "id": "dea-supply-rule-utah-patients",
@@ -370,7 +369,7 @@
    "importance": 6,
    "related": [
     "schedules-explained",
-    "dea-judge-schedule-i",
+    "dea-decision-february-wait",
     "arkansas-visiting-patients-dea"
    ],
    "image_alt": "A small white pharmacy shelf with two amber medical cannabis bottles and wide empty gaps, beside a sign about a DEA supply rule",
@@ -602,7 +601,7 @@
    "first_edition": true,
    "related": [
     "hemp-industry",
-    "dea-judge-schedule-i",
+    "dea-decision-february-wait",
     "hemp-ban-states-split",
     "farm-bill-hemp-ban-stays"
    ],

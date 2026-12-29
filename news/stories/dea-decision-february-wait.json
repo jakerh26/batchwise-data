@@ -1,0 +1,98 @@
+{
+ "id": "dea-decision-february-wait",
+ "cat": "laws",
+ "kind": "news",
+ "date": "2026-12-29",
+ "source": "Marijuana Moment",
+ "replaces": [
+  "dea-judge-schedule-i"
+ ],
+ "url": "https://www.marijuanamoment.net/dea-judge-gives-trump-administration-more-time-to-object-to-his-marijuana-rescheduling-recommendation-potentially-delaying-final-decision",
+ "checked_against": [
+  "https://www.marijuanamoment.net/dea-judge-gives-trump-administration-more-time-to-object-to-his-marijuana-rescheduling-recommendation-potentially-delaying-final-decision",
+  "https://www.foxrothschild.com/publications/dea-judge-wants-adult-use-marijuana-to-stay-in-schedule-i"
+ ],
+ "headline": "The DEA’s decision on recreational weed could now slip to mid-February or later",
+ "dek": "A judge gave the government 20 more days to object to his recommendation. Here’s where things stand.",
+ "short": [
+  "The government now has until January 27 to object, instead of January 7.",
+  "The judge recommended keeping recreational marijuana in Schedule I.",
+  "State-licensed medical marijuana is already in Schedule III."
+ ],
+ "body": [
+  [
+   "p",
+   "On December 18, a DEA judge recommended that recreational marijuana stay in Schedule I. On December 29, he gave the government more time to argue against that."
+  ],
+  [
+   "stat",
+   "20 days",
+   "The extra time the government got to file its objections"
+  ],
+  [
+   "h",
+   "Why the extra time"
+  ],
+  [
+   "p",
+   "The government pointed out that the judge’s recommendation is 55 pages long. Judge Derek Julius agreed there was good reason, citing its length and the holidays."
+  ],
+  [
+   "h",
+   "What happens next"
+  ],
+  [
+   "p",
+   "Some groups that oppose the change can respond to the government until February 17. The case goes to DEA Administrator Terrance Cole only after all objections and responses that arrive on time are processed. Marijuana Moment reports he may not get it until after the February deadline."
+  ],
+  [
+   "p",
+   "Cole makes the final decision. He can adopt the recommendation, reject it or change it."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "The recommendation doesn’t change marijuana’s federal status by itself. It covers marijuana that isn’t already in Schedule III, mainly what’s sold in the adult-use market."
+  ]
+ ],
+ "callout": "The news of the extra time was published on December 29, 2026. The final decision can be challenged in a federal appeals court.",
+ "tags": [
+  "federal",
+  "medical"
+ ],
+ "products": [],
+ "importance": 7,
+ "related": [
+  "schedules-explained",
+  "medicare-medical-marijuana-june",
+  "dea-supply-rule-utah-patients",
+  "arkansas-visiting-patients-dea"
+ ],
+ "image_alt": "A stack of papers on a folder reading DEA case, recreational marijuana, with January 7 crossed out and January 27 below, beside two pre-rolls",
+ "fact_review": {
+  "text": "bbee9e3305bcb269",
+  "pages_opened": [
+   "https://www.marijuanamoment.net/dea-judge-gives-trump-administration-more-time-to-object-to-his-marijuana-rescheduling-recommendation-potentially-delaying-final-decision",
+   "https://www.foxrothschild.com/publications/dea-judge-wants-adult-use-marijuana-to-stay-in-schedule-i"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "87c732c106e4378a",
+  "seen": "A stack of white paper on a manila folder with two pre-rolls beside it. DEA case, recreational marijuana: the government deadline moves from January 7 to January 27, a 20-day extension. Reviewer: yes, a scroller would take it for a studio photo; the folder is the weakest object.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-29",
+ "image": "img/dea-decision-february-wait.jpg",
+ "thumb": "img/dea-decision-february-wait-sq.jpg",
+ "published_at": "2026-12-29T22:08:01+00:00",
+ "minutes": 2
+}
