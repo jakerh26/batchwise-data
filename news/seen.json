@@ -265,11 +265,6 @@
   "on": "2026-12-23"
  },
  {
-  "url": "https://www.michiganvotes.org/legislation/2025/senate/bill-704",
-  "why": "Michigan S.B. 704 not shown as signed as of Dec 23; story once signed",
-  "on": "2026-12-23"
- },
- {
   "url": "https://couchlockdil.com/2026/12/14/missouri-cannabis-privacy-law-dispensary-customer-data/",
   "why": "Missouri HB 2641 customer data rule has been in force since Nov 12, not new; good background lead, needs state pages",
   "on": "2026-12-23"
@@ -887,6 +882,31 @@
  {
   "url": "https://www.igniteit.com/news/nevada-cannabis-delivery-testing-rules/",
   "why": "Moved to another address, not opened: Nevada delivery limits and testing rules. LEAD",
+  "on": "2026-12-29"
+ },
+ {
+  "url": "https://www.leg.state.nv.us/Register/2026Register/R103-26AP.pdf",
+  "why": "LEAD: adopted Nevada curbside and ID text, would not open Dec 29 (fetch permission). Draft R103-26I.pdf opens but is onl",
+  "on": "2026-12-29"
+ },
+ {
+  "url": "https://www.michiganvotes.org/legislation/2025/senate/bill-704",
+  "why": "Opened Dec 29: Michigan S.B. 704 passed House Dec 16, no signing recorded. Story once signed",
+  "on": "2026-12-29"
+ },
+ {
+  "url": "https://www.marijuanamoment.net/women-are-using-marijuana-hemp-and-cbd-to-manage-menopause-symptoms-like-sleep-problems-and-anxiety-with-most-describing-positive-experiences-study-shows/",
+  "why": "Headline only, not opened: study of Reddit posts on menopause, no change for shoppers",
+  "on": "2026-12-29"
+ },
+ {
+  "url": "https://themarijuanaherald.com/2026/12/florida-marijuana-2026/",
+  "why": "Headline only, not opened: Florida sales numbers, no change for shoppers",
+  "on": "2026-12-29"
+ },
+ {
+  "url": "https://themarijuanaherald.com/2026/12/kentucky-medical-marijuana-sales-top-17-5-million-as-active-cardholders-reach-33000/",
+  "why": "Headline only, not opened: Kentucky sales numbers, no change for shoppers",
   "on": "2026-12-29"
  }
 ]
