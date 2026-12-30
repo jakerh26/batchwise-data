@@ -3,8 +3,8 @@
  "cat": "laws",
  "kind": "news",
  "date": "2026-12-16",
- "source": "Virginia Cannabis Control Authority",
- "url": "https://cca.virginia.gov/retailmarijuanamarket",
+ "source": "Virginia Business",
+ "url": "https://virginiabusiness.com/virginia-cannabis-control-authority-approves-retail-marijuana-regulations-163-store-cap/",
  "tags": [
   "state-law"
  ],
@@ -17,22 +17,23 @@
  "related": [],
  "image_alt": "A brown paper shopping bag printed with Virginia cannabis store sales start July 1, 2027, beside a jar of cannabis flower",
  "checked_against": [
-  "https://cca.virginia.gov/retailmarijuanamarket",
-  "https://cca.virginia.gov/faq",
-  "https://www.cannabisbusinesstimes.com/us-states/virginia/news/16582169/virginia-cannabis-regulators-adopt-rules-for-adultuse-market-with-163dispensary-cap",
-  "https://www.newsbreak.com/igniteit-407855129/5075831341693-virginia-approves-adult-use-cannabis-regulations-sets-initial-cap-of-163-retail-licenses"
+  "https://virginiabusiness.com/virginia-cannabis-control-authority-approves-retail-marijuana-regulations-163-store-cap/",
+  "https://themarijuanaherald.com/2026/12/virginia-cannabis-control-authority-approves-recreational-marijuana-sales-regulations-ahead-of-july-1-launch/",
+  "https://www.newsbreak.com/the-marijuana-herald-2222119/5096956639582-virginia-cannabis-control-authority-submits-recreational-marijuana-sales-regulations-to-attorney-general-ahead-of-july-1-launch",
+  "https://law.lis.virginia.gov/vacodefull/title4.1/subtitleII/",
+  "https://outlawreport.com/virginia-cca-approves-adult-use-cannabis-regulations-2027/"
  ],
  "headline": "Virginia just set the rules for its adult-use cannabis stores",
- "dek": "Sales start July 1, 2027, for adults 21 and older. Until then, non-medical sales are still illegal.",
+ "dek": "Sales start July 1, 2027, for adults 21 and older.",
  "short": [
   "Virginia’s cannabis regulators adopted store rules on December 16.",
   "Retail sales start July 1, 2027, for adults 21 and older.",
-  "The limit is two ounces of flower in a single transaction."
+  "The limit is two ounces of marijuana in a single transaction."
  ],
  "body": [
   [
    "p",
-   "Virginia lets adults have cannabis and grow it at home, but non-medical sales are illegal. Retail sales begin July 1, 2027."
+   "Virginia adults will be able to buy cannabis at retail stores starting July 1, 2027."
   ],
   [
    "p",
@@ -53,7 +54,7 @@
   ],
   [
    "p",
-   "You must be at least 21 to go into a retail store or buy there."
+   "You must be at least 21 to buy at a retail store."
   ],
   [
    "h",
@@ -65,7 +66,7 @@
   ],
   [
    "p",
-   "Stores will be allowed to open from 6 a.m. to midnight. In-person delivery is allowed. Drive-through sales windows are not."
+   "Stores will be allowed to open from 6 a.m. to midnight, but local limits can apply. In-person delivery is allowed. Drive-through sales windows are not."
   ],
   [
    "h",
@@ -73,21 +74,10 @@
   ],
   [
    "p",
-   "You can’t buy at a retail store yet. Adults 21 and older may have up to two ounces outside their home and grow up to four plants per household."
+   "Retail stores can’t sell to you until July 1, 2027. Adults 21 and older may have up to two ounces in public and grow up to four plants per household."
   ]
  ],
- "callout": "The rules aren’t in force yet. They must be published in the Virginia Register for 30 days first. The state’s timeline has them published and in effect in January 2027. Applications for store licenses haven’t opened.",
- "fact_review": {
-  "text": "cec597583c589559",
-  "pages_opened": [
-   "https://cca.virginia.gov/retailmarijuanamarket",
-   "https://cca.virginia.gov/faq",
-   "https://www.cannabisbusinesstimes.com/us-states/virginia/news/16582169/virginia-cannabis-regulators-adopt-rules-for-adultuse-market-with-163dispensary-cap",
-   "https://www.newsbreak.com/igniteit-407855129/5075831341693-virginia-approves-adult-use-cannabis-regulations-sets-initial-cap-of-163-retail-licenses"
-  ],
-  "all_supported": true,
-  "problems": []
- },
+ "callout": "The rules aren’t in force yet. On December 28, they went to the attorney general’s office for review. They are expected to be published in January and take effect in February.",
  "cover_review": {
   "file": "0e3bfb848ca66b34",
   "seen": "A kraft paper shopping bag printed Virginia, cannabis store sales start July 1 2027, beside a glass jar of cannabis flower. Story: Virginia's legal retail sales starting July 1, 2027, obvious at a glance. No fatal mistakes; passes as a studio shot at phone size, though the flower looks a little uniform when enlarged.",
@@ -97,9 +87,23 @@
   "looks_real": true,
   "square_ok": true
  },
- "last_checked": "2026-12-22",
+ "correction": "An earlier version said the rules would be in effect in January 2027. News reports say they are expected to take effect in February.",
+ "fact_review": {
+  "text": "c46c4df125802012",
+  "pages_opened": [
+   "https://virginiabusiness.com/virginia-cannabis-control-authority-approves-retail-marijuana-regulations-163-store-cap/",
+   "https://themarijuanaherald.com/2026/12/virginia-cannabis-control-authority-approves-recreational-marijuana-sales-regulations-ahead-of-july-1-launch/",
+   "https://www.newsbreak.com/the-marijuana-herald-2222119/5096956639582-virginia-cannabis-control-authority-submits-recreational-marijuana-sales-regulations-to-attorney-general-ahead-of-july-1-launch",
+   "https://law.lis.virginia.gov/vacodefull/title4.1/subtitleII/",
+   "https://outlawreport.com/virginia-cca-approves-adult-use-cannabis-regulations-2027/"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "corrected_at": "2026-12-30T13:03:04+00:00",
+ "published_at": "2026-12-22T22:10:59+00:00",
+ "last_checked": "2026-12-30",
  "image": "img/va-retail-store-rules.jpg",
  "thumb": "img/va-retail-store-rules-sq.jpg",
- "published_at": "2026-12-22T22:10:59+00:00",
  "minutes": 2
 }
