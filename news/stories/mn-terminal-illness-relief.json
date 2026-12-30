@@ -1,0 +1,101 @@
+{
+ "id": "mn-terminal-illness-relief",
+ "url": "https://www.redlakenationnews.com/story/2026/12/30/news/terminally-ill-patients-report-increased-symptom-relief-from-medical-cannabis-in-office-of-cannabis-management-study/145042.html",
+ "headline": "Terminally ill cannabis patients: appetite improved at a higher rate than pain",
+ "dek": "In Minnesota, about 1 in 3 with moderate to severe pain improved at least 30%. For moderate to severe appetite loss, about half did.",
+ "short": [
+  "Of 263 patients with moderate to severe pain, 90 reported at least 30% improvement.",
+  "For moderate to severe appetite loss, 72 of 137 patients reported that much improvement.",
+  "Most side effects were mild, and dry mouth led the list."
+ ],
+ "body": [
+  [
+   "p",
+   "Minnesota's Office of Cannabis Management studied 426 patients with terminal illnesses in the state's medical cannabis program. Patients rated their own symptoms."
+  ],
+  [
+   "h",
+   "What got better"
+  ],
+  [
+   "p",
+   "The study looked for symptom scores that improved by at least 30% within four months. Among patients who started with moderate to severe pain, 34.2% got there. For moderate to severe nausea it was 49.2%, and for appetite loss that bad it was 52.6%."
+  ],
+  [
+   "stat",
+   "34.2%",
+   "Patients with moderate to severe pain who reported at least 30% improvement."
+  ],
+  [
+   "p",
+   "Anxiety, depression and disturbed sleep improved that much for a little over half of the patients who had them at moderate to severe levels."
+  ],
+  [
+   "h",
+   "Side effects"
+  ],
+  [
+   "p",
+   "Fifteen patients reported side effects they called severe, and brain fog was the most common of those."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "In Minnesota, terminal illness has qualified people for medical cannabis since the program began in 2014. The state recommends asking a medical professional about the right dose before starting."
+  ]
+ ],
+ "callout": "This was an observational study, so it can't show that cannabis caused the improvement.",
+ "checked_against": [
+  "https://themarijuanaherald.com/2026/12/study-terminally-ill-marijuana/",
+  "https://www.kimt.com/news/minnesota-study-medical-cannabis-helps-terminally-ill-patients/article_4fa4c56a-ca57-4234-8e43-509ced8c181a.html"
+ ],
+ "related": [
+  "thc-cbd-pain-sleep-review"
+ ],
+ "cat": "medical",
+ "kind": "research",
+ "source": "Minnesota Office of Cannabis Management",
+ "date": "2026-12-29",
+ "tags": [
+  "medical",
+  "pain",
+  "sleep"
+ ],
+ "products": [
+  "edible",
+  "tincture"
+ ],
+ "importance": 5,
+ "ev": 2,
+ "who": "426 terminally ill patients in Minnesota",
+ "journal": "Minnesota Office of Cannabis Management report",
+ "design": "Observational study using patients' own symptom ratings",
+ "image_alt": "A wooden tray with a medical cannabis dropper bottle and a folded card charting relief from pain, nausea and poor appetite",
+ "fact_review": {
+  "text": "7fd06dfd77d00093",
+  "pages_opened": [
+   "https://www.redlakenationnews.com/story/2026/12/30/news/terminally-ill-patients-report-increased-symptom-relief-from-medical-cannabis-in-office-of-cannabis-management-study/145042.html",
+   "https://themarijuanaherald.com/2026/12/study-terminally-ill-marijuana/",
+   "https://www.kimt.com/news/minnesota-study-medical-cannabis-helps-terminally-ill-patients/article_4fa4c56a-ca57-4234-8e43-509ced8c181a.html"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "636dffa32854ebdb",
+  "seen": "A wooden tray with a folded card headed Terminally ill patients, bars for the share at least 30% better (poor appetite 52.6%, nausea 49.2%, pain 34.2%), and an amber bottle labelled Medical cannabis. Story guess: a study finding symptoms eased in some terminally ill patients.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-30",
+ "image": "img/mn-terminal-illness-relief.jpg",
+ "thumb": "img/mn-terminal-illness-relief-sq.jpg",
+ "published_at": "2026-12-30T16:07:43+00:00",
+ "minutes": 2
+}

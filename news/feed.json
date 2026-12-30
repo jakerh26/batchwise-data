@@ -1,6 +1,39 @@
 {
- "updated_at": "2026-12-30T13:03:04+00:00",
+ "updated_at": "2026-12-30T16:07:43+00:00",
  "stories": [
+  {
+   "id": "mn-terminal-illness-relief",
+   "url": "https://www.redlakenationnews.com/story/2026/12/30/news/terminally-ill-patients-report-increased-symptom-relief-from-medical-cannabis-in-office-of-cannabis-management-study/145042.html",
+   "headline": "Terminally ill cannabis patients: appetite improved at a higher rate than pain",
+   "dek": "In Minnesota, about 1 in 3 with moderate to severe pain improved at least 30%. For moderate to severe appetite loss, about half did.",
+   "related": [
+    "thc-cbd-pain-sleep-review"
+   ],
+   "cat": "medical",
+   "kind": "research",
+   "source": "Minnesota Office of Cannabis Management",
+   "date": "2026-12-29",
+   "tags": [
+    "medical",
+    "pain",
+    "sleep"
+   ],
+   "products": [
+    "edible",
+    "tincture"
+   ],
+   "importance": 5,
+   "ev": 2,
+   "who": "426 terminally ill patients in Minnesota",
+   "journal": "Minnesota Office of Cannabis Management report",
+   "design": "Observational study using patients' own symptom ratings",
+   "image_alt": "A wooden tray with a medical cannabis dropper bottle and a folded card charting relief from pain, nausea and poor appetite",
+   "last_checked": "2026-12-30",
+   "image": "img/mn-terminal-illness-relief.jpg",
+   "thumb": "img/mn-terminal-illness-relief-sq.jpg",
+   "published_at": "2026-12-30T16:07:43+00:00",
+   "minutes": 2
+  },
   {
    "id": "dea-decision-february-wait",
    "cat": "laws",
@@ -1018,7 +1051,8 @@
    "dek": "Everyone in these studies had pain lasting more than three months.",
    "first_edition": true,
    "related": [
-    "sleep-wrist-monitor-study"
+    "sleep-wrist-monitor-study",
+    "mn-terminal-illness-relief"
    ],
    "cat": "medical",
    "kind": "research",
