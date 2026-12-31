@@ -1,0 +1,100 @@
+{
+ "id": "mi-state-testing-lab-law",
+ "cat": "laws",
+ "kind": "news",
+ "date": "2026-12-29",
+ "source": "Marijuana Moment",
+ "url": "https://www.marijuanamoment.net/michigan-governor-signs-marijuana-testing-bill-to-let-officials-audit-private-labs-and-combat-thc-potency-inflation",
+ "headline": "A new Michigan law lets the state double-check private labs’ THC numbers",
+ "dek": "It allows a state-run cannabis testing lab that can audit the private ones.",
+ "short": [
+  "The governor signed the law on December 29, and it has immediate effect.",
+  "The state lab will be able to check for products labeled with more THC than they have.",
+  "No start date for the testing had been announced as of December 28."
+ ],
+ "body": [
+  [
+   "p",
+   "Michigan’s governor signed a law on December 29 that lets the state run its own cannabis testing lab. Before the law, the state agency wasn’t legally allowed to take in cannabis for testing."
+  ],
+  [
+   "h",
+   "Why the state wants a second look"
+  ],
+  [
+   "p",
+   "The state lab will give regulators their own way to verify what private labs report. That includes spotting products labeled with more THC than they really have."
+  ],
+  [
+   "p",
+   "One worry is “lab shopping.” That’s when growers send a product to several labs until they get the result they want, MITechNews reports."
+  ],
+  [
+   "stat",
+   "17",
+   "Licensed private testing labs the state lab would help regulators oversee, according to Marijuana Moment."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "The state plans to begin with flower, then move on to edibles and concentrates. Private labs will still do the routine testing."
+  ],
+  [
+   "p",
+   "Curious about something you bought? Ask the store for its lab report."
+  ]
+ ],
+ "callout": "As of December 28, the state hadn’t said when testing will start, or whether shoppers would be told if a THC number is far off, MITechNews reports.",
+ "checked_against": [
+  "https://www.marijuanamoment.net/michigan-governor-signs-marijuana-testing-bill-to-let-officials-audit-private-labs-and-combat-thc-potency-inflation",
+  "https://themarijuanaherald.com/2026/12/michigan-governor-signs-bill-authorizing-state-run-marijuana-testing-laboratory/",
+  "https://mitechnews.com/news/marijuana-business/whitmer-plans-to-sign-michigan-cannabis-testing-lab-bill-when-could-testing-start/",
+  "https://mitechnews.com/news/marijuana-business/michigans-state-cannabis-lab-would-put-thc-claims-to-an-independent-test/"
+ ],
+ "tags": [
+  "state-law",
+  "testing",
+  "potency",
+  "labels"
+ ],
+ "products": [
+  "flower"
+ ],
+ "importance": 5,
+ "related": [
+  "mi-testing-lab-surrenders-licenses",
+  "guide-potency",
+  "ca-lab-report-on-request",
+  "nv-altered-after-testing"
+ ],
+ "image_alt": "A clipboard headed Michigan, who can check the THC, with private labs and the state lab both ticked, beside a jar of cannabis flower",
+ "fact_review": {
+  "text": "11ff3acf885f5ed7",
+  "pages_opened": [
+   "https://www.marijuanamoment.net/michigan-governor-signs-marijuana-testing-bill-to-let-officials-audit-private-labs-and-combat-thc-potency-inflation",
+   "https://themarijuanaherald.com/2026/12/michigan-governor-signs-bill-authorizing-state-run-marijuana-testing-laboratory/",
+   "https://mitechnews.com/news/marijuana-business/whitmer-plans-to-sign-michigan-cannabis-testing-lab-bill-when-could-testing-start/",
+   "https://mitechnews.com/news/marijuana-business/michigans-state-cannabis-lab-would-put-thc-claims-to-an-independent-test/"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "separate fact-check subagent; reworded lines rechecked, last two rewordings are the checker's own"
+ },
+ "cover_review": {
+  "file": "38ec643e5398a7f8",
+  "seen": "Clipboard headed Michigan, who can check the THC, private labs and state lab ticked, beside a jar of cannabis flower. Story guess: Michigan lets a state lab verify THC results. No real mistakes; reads as a photo at feed size, a close look may suspect a render.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-31",
+ "image": "img/mi-state-testing-lab-law.jpg",
+ "thumb": "img/mi-state-testing-lab-law-sq.jpg",
+ "published_at": "2026-12-31T16:10:27+00:00",
+ "minutes": 2
+}

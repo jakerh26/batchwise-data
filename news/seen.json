@@ -1090,23 +1090,33 @@
   "on": "2026-12-31"
  },
  {
-  "url": "https://www.michiganvotes.org/legislation/2025/senate/bill-704",
-  "why": "Search Dec 31 morning: no report of signing. Story once signed",
-  "on": "2026-12-31"
- },
- {
   "url": "https://pubmed.ncbi.nlm.nih.gov/43240156/",
   "why": "Swiss two-year study: PubMed rate limited again Dec 31 morning. LEAD",
   "on": "2026-12-31"
  },
  {
-  "url": "https://malegislature.gov/Bills/194/H5759",
-  "why": "LEAD: still on governor's desk in Dec 31 morning roundup; dies if unsigned Jan 5",
+  "url": "https://www.wskg.org/regional-news/2026-12-08/corning-cannabis-shops-can-operate-seven-days-a-week-city-projects-250k-annual-sales-tax-revenue",
+  "why": "Search result only, not opened: Dec 8, one New York town's Sunday sales",
   "on": "2026-12-31"
  },
  {
-  "url": "https://www.wskg.org/regional-news/2026-12-08/corning-cannabis-shops-can-operate-seven-days-a-week-city-projects-250k-annual-sales-tax-revenue",
-  "why": "Search result only, not opened: Dec 8, one New York town's Sunday sales",
+  "url": "https://inquirer.com/life/cannabis-lounge-food-drinks-allowed-20261231.html",
+  "why": "Search result only, not opened: New Jersey food sales, already out as nj-dispensary-snacks-expiration",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://malegislature.gov/Bills/194/H5759",
+  "why": "LEAD: Dec 31 late-morning search found no report of signing; dies if unsigned Jan 5",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://themarijuanaherald.com/2026/12/550-cannabis-studies-published-in-2026-organized-by-medical-condition-and-research-topic/",
+  "why": "Search result only, not opened: list of 2026 studies, no single new finding",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://www.michiganvotes.org/legislation/2025/senate/bill-704",
+  "why": "Signed Dec 29, published as mi-state-testing-lab-law. LEAD: when the state lab starts testing",
   "on": "2026-12-31"
  }
 ]

@@ -1,6 +1,38 @@
 {
- "updated_at": "2026-12-31T12:59:32+00:00",
+ "updated_at": "2026-12-31T16:10:27+00:00",
  "stories": [
+  {
+   "id": "mi-state-testing-lab-law",
+   "cat": "laws",
+   "kind": "news",
+   "date": "2026-12-29",
+   "source": "Marijuana Moment",
+   "url": "https://www.marijuanamoment.net/michigan-governor-signs-marijuana-testing-bill-to-let-officials-audit-private-labs-and-combat-thc-potency-inflation",
+   "headline": "A new Michigan law lets the state double-check private labs’ THC numbers",
+   "dek": "It allows a state-run cannabis testing lab that can audit the private ones.",
+   "tags": [
+    "state-law",
+    "testing",
+    "potency",
+    "labels"
+   ],
+   "products": [
+    "flower"
+   ],
+   "importance": 5,
+   "related": [
+    "mi-testing-lab-surrenders-licenses",
+    "guide-potency",
+    "ca-lab-report-on-request",
+    "nv-altered-after-testing"
+   ],
+   "image_alt": "A clipboard headed Michigan, who can check the THC, with private labs and the state lab both ticked, beside a jar of cannabis flower",
+   "last_checked": "2026-12-31",
+   "image": "img/mi-state-testing-lab-law.jpg",
+   "thumb": "img/mi-state-testing-lab-law-sq.jpg",
+   "published_at": "2026-12-31T16:10:27+00:00",
+   "minutes": 2
+  },
   {
    "id": "mn-terminal-illness-relief",
    "url": "https://www.redlakenationnews.com/story/2026/12/30/news/terminally-ill-patients-report-increased-symptom-relief-from-medical-cannabis-in-office-of-cannabis-management-study/145042.html",
@@ -138,7 +170,8 @@
    "importance": 6,
    "related": [
     "guide-potency",
-    "guide-pesticide"
+    "guide-pesticide",
+    "mi-state-testing-lab-law"
    ],
    "image_alt": "A store counter sign saying ask for the lab report, with a printed cannabis lab report and two pre-rolls",
    "last_checked": "2026-12-28",
@@ -216,7 +249,8 @@
    "related": [
     "guide-potency",
     "guide-pesticide",
-    "nv-altered-after-testing"
+    "nv-altered-after-testing",
+    "mi-state-testing-lab-law"
    ],
    "tags": [
     "testing",
@@ -605,7 +639,8 @@
     "guide-pesticide",
     "nv-altered-after-testing",
     "mi-testing-lab-surrenders-licenses",
-    "ca-lab-report-on-request"
+    "ca-lab-report-on-request",
+    "mi-state-testing-lab-law"
    ],
    "importance": 3
   },
@@ -1127,7 +1162,8 @@
     "ok-sol-terra-flower-november",
     "ok-mixed-batch-recall-october",
     "guide-potency",
-    "mi-testing-lab-surrenders-licenses"
+    "mi-testing-lab-surrenders-licenses",
+    "mi-state-testing-lab-law"
    ],
    "cat": "recalls",
    "kind": "recall",
