@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T16:07:43+00:00",
+ "updated_at": "2026-12-31T12:59:32+00:00",
  "stories": [
   {
    "id": "mn-terminal-illness-relief",
@@ -610,39 +610,6 @@
    "importance": 3
   },
   {
-   "id": "hemp-ban",
-   "cat": "laws",
-   "kind": "news",
-   "date": "2026-12-11",
-   "source": "Medical News Today",
-   "url": "https://www.medicalnewstoday.com/articles/how-the-new-us-hemp-ban-will-affect-access-to-thc-gummies-and-drinks",
-   "headline": "Those gas station THC gummies just lost their legal loophole",
-   "dek": "Since Dec 11, anything over 0.4 mg of THC per package no longer counts as hemp. Here’s what changed.",
-   "tags": [
-    "hemp",
-    "federal",
-    "edible",
-    "vape"
-   ],
-   "products": [
-    "edible",
-    "vape"
-   ],
-   "image_alt": "A bag of hemp THC gummies with sugar-coated gummies in front and a sign saying no longer sold as of Dec 11",
-   "image": "img/hemp-ban.jpg",
-   "thumb": "img/hemp-ban-sq.jpg",
-   "published_at": "2026-12-21T20:27:34+00:00",
-   "minutes": 2,
-   "first_edition": true,
-   "related": [
-    "hemp-industry",
-    "dea-decision-february-wait",
-    "hemp-ban-states-split",
-    "farm-bill-hemp-ban-stays"
-   ],
-   "importance": 10
-  },
-  {
    "id": "hemp-industry",
    "cat": "industry",
    "kind": "news",
@@ -699,6 +666,40 @@
     "teens-adults-four-year-study"
    ],
    "importance": 6
+  },
+  {
+   "id": "hemp-ban",
+   "cat": "laws",
+   "kind": "news",
+   "date": "2026-12-11",
+   "source": "Medical News Today",
+   "url": "https://www.medicalnewstoday.com/articles/how-the-new-us-hemp-ban-will-affect-access-to-thc-gummies-and-drinks",
+   "headline": "Those gas station THC gummies just lost their legal loophole",
+   "dek": "Since Dec 11, anything over 0.4 mg of THC per package no longer counts as hemp. Here’s what changed.",
+   "tags": [
+    "hemp",
+    "federal",
+    "edible",
+    "vape"
+   ],
+   "products": [
+    "edible",
+    "vape"
+   ],
+   "image_alt": "A bag of hemp THC gummies with sugar-coated gummies in front and a sign saying no longer sold as of Dec 11",
+   "image": "img/hemp-ban.jpg",
+   "thumb": "img/hemp-ban-sq.jpg",
+   "published_at": "2026-12-21T20:27:34+00:00",
+   "minutes": 2,
+   "last_checked": "2026-12-31",
+   "importance": 10,
+   "related": [
+    "hemp-ban-states-split",
+    "farm-bill-hemp-ban-stays",
+    "hemp-industry"
+   ],
+   "correction": "An earlier version said delta-8 made from CBD stopped counting as hemp on November 12. The date for that was December 11.",
+   "corrected_at": "2026-12-31T12:59:32+00:00"
   },
   {
    "id": "stress-study",

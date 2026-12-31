@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 17,
+  "tries": 18,
   "told_jake": true,
-  "what": "Dec 30, 10:48 PM run: maine.gov refused the Grove page again; the state's news-events copy hit a fetch permission block. New: centralmaine.com opens and carries the Press Herald story; with WABI it confirms strains, stores and the pesticide in free pre-rolls, no counts. Still unconfirmed on recheck:"
+  "what": "Dec 31, 7:48 AM run: state's Grove and Brigid Farm pages blocked for lack of fetch permission; the state's recalls list page opened but is an old copy ending Sept 18, 2026. Bangor Daily News confirms Brigid strain, stores and unsafe levels, no counts. Counts for both stories still not reconfirmed."
  }
 ]

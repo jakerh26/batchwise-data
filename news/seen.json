@@ -870,11 +870,6 @@
   "on": "2026-12-29"
  },
  {
-  "url": "https://www.michiganvotes.org/legislation/2025/senate/bill-704",
-  "why": "Opened Dec 29: Michigan S.B. 704 passed House Dec 16, no signing recorded. Story once signed",
-  "on": "2026-12-29"
- },
- {
   "url": "https://www.marijuanamoment.net/women-are-using-marijuana-hemp-and-cbd-to-manage-menopause-symptoms-like-sleep-problems-and-anxiety-with-most-describing-positive-experiences-study-shows/",
   "why": "Headline only, not opened: study of Reddit posts on menopause, no change for shoppers",
   "on": "2026-12-29"
@@ -1055,11 +1050,6 @@
   "on": "2026-12-30"
  },
  {
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43240156/",
-  "why": "Swiss two-year study: page came back empty again Dec 30 evening. LEAD",
-  "on": "2026-12-30"
- },
- {
   "url": "https://www.njoag.gov/attorney-general-davenport-announces-results-of-multi-county-enforcement-pilot-targeting-illicit-marijuana-hemp-and-vape-products/",
   "why": "Read only in a roundup: New Jersey enforcement pilot, 39 arrests, unlicensed sellers",
   "on": "2026-12-30"
@@ -1085,8 +1075,38 @@
   "on": "2026-12-30"
  },
  {
+  "url": "https://www.marijuanamoment.net/fed-worker-drug-testing-plan-ignores-medical-cannabis-rescheduling-newsletter-december-31-2026",
+  "why": "Roundup, opened: rest already out, a bill, or business news. LEAD: federal worker drug testing proposal ignores medical ",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://www.marijuanamoment.net/international-athletes-will-be-allowed-to-use-more-cannabis-compounds-than-just-cbd-but-thc-is-still-banned-under-new-anti-doping-list/",
+  "why": "Read only in a roundup: anti-doping list allows CBN and CBG from Jan 1, only matters to tested athletes",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://www.townhall.virginia.gov/L/viewstage.cfm?stageid=11416",
+  "why": "Read only in a roundup: attorney general certified Virginia rules. va-retail-store-rules still right; story or update wh",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://www.michiganvotes.org/legislation/2025/senate/bill-704",
+  "why": "Search Dec 31 morning: no report of signing. Story once signed",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43240156/",
+  "why": "Swiss two-year study: PubMed rate limited again Dec 31 morning. LEAD",
+  "on": "2026-12-31"
+ },
+ {
   "url": "https://malegislature.gov/Bills/194/H5759",
-  "why": "LEAD: would not open (fetch permission) Dec 30 night; no search result says signed yet",
-  "on": "2026-12-30"
+  "why": "LEAD: still on governor's desk in Dec 31 morning roundup; dies if unsigned Jan 5",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://www.wskg.org/regional-news/2026-12-08/corning-cannabis-shops-can-operate-seven-days-a-week-city-projects-250k-annual-sales-tax-revenue",
+  "why": "Search result only, not opened: Dec 8, one New York town's Sunday sales",
+  "on": "2026-12-31"
  }
 ]

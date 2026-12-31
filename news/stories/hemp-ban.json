@@ -24,15 +24,15 @@
   [
    "stat",
    "0.4 mg",
-   "The most total THC a hemp product can have per container. One 5 mg gummy has more than 12 times that."
+   "The most total THC a hemp product can have per container."
   ],
   [
    "h",
-   "What changed in November"
+   "What changed on which date"
   ],
   [
    "p",
-   "Cannabinoids made by converting CBD, like most delta-8, fell outside the legal definition of hemp on November 12. The per-container limit followed on December 11."
+   "On November 12, cannabinoids that can’t occur naturally in the plant, such as THC-O, stopped counting as hemp. Delta-8 made by converting CBD fell outside the definition on December 11, the same day the per-container limit began."
   ],
   [
    "h",
@@ -40,14 +40,14 @@
   ],
   [
    "p",
-   "If you buy from a licensed dispensary, this ban doesn’t cover those products. It applies only to products sold as federally legal hemp."
+   "The per-container limit applies only to products sold as federally legal hemp. It doesn’t cover state-regulated marijuana sold in licensed dispensaries."
   ],
   [
    "p",
-   "Hemp THC products weren’t regulated the way dispensary products are, and their labels didn’t always match what was inside."
+   "The director of the Addiction Institute at Mount Sinai says hemp products sold at gas stations and convenience stores weren’t regulated, and often didn’t contain what the label said."
   ]
  ],
- "callout": "Some states passed their own hemp rules with their own dates, so what’s legal can differ where you live.",
+ "callout": "States with legal cannabis are responding to the ban in different ways, so what’s legal can differ where you live.",
  "tags": [
   "hemp",
   "federal",
@@ -62,7 +62,7 @@
  "checked_against": [
   "https://www.medicalnewstoday.com/articles/how-the-new-us-hemp-ban-will-affect-access-to-thc-gummies-and-drinks",
   "https://vicentellp.com/insights/federal-hemp-definition-change-synthetic-and-artificial-are-now-prohibited/",
-  "https://www.everycrsreport.com/reports/LSB11496.html"
+  "https://vicentellp.com/press/federal-hemp-ban-takes-effect-december-11/"
  ],
  "image": "img/hemp-ban.jpg",
  "thumb": "img/hemp-ban-sq.jpg",
@@ -77,5 +77,23 @@
   "square_ok": true,
   "obvious": true
  },
- "last_checked": "2026-12-21"
+ "last_checked": "2026-12-31",
+ "importance": 10,
+ "related": [
+  "hemp-ban-states-split",
+  "farm-bill-hemp-ban-stays",
+  "hemp-industry"
+ ],
+ "correction": "An earlier version said delta-8 made from CBD stopped counting as hemp on November 12. The date for that was December 11.",
+ "fact_review": {
+  "text": "8da7d746d68451a9",
+  "pages_opened": [
+   "https://www.medicalnewstoday.com/articles/how-the-new-us-hemp-ban-will-affect-access-to-thc-gummies-and-drinks",
+   "https://vicentellp.com/insights/federal-hemp-definition-change-synthetic-and-artificial-are-now-prohibited/",
+   "https://vicentellp.com/press/federal-hemp-ban-takes-effect-december-11/"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "corrected_at": "2026-12-31T12:59:32+00:00"
 }
