@@ -1,0 +1,104 @@
+{
+ "id": "iowa-card-out-of-state-patients",
+ "cat": "medical",
+ "kind": "news",
+ "date": "2026-12-31",
+ "source": "Iowa Department of Health and Human Services",
+ "url": "https://www.legis.iowa.gov/docs/aco/arc/0786D.pdf",
+ "checked_against": [
+  "https://www.legis.iowa.gov/docs/iac/rule/11-25-2026.641.154.3.pdf",
+  "https://www.legis.iowa.gov/docs/code/2026/124E.html",
+  "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HF990&ga=91",
+  "https://www.legis.iowa.gov/docs/publications/iactc/91.2/CH1166.pdf",
+  "https://themarijuanaherald.com/2026/11/iowa-finalizes-medical-marijuana-rules-allowing-out-of-state-patients-and-restoring-reduced-fees-for-veterans/"
+ ],
+ "tags": [
+  "medical",
+  "state-law"
+ ],
+ "products": [],
+ "importance": 5,
+ "related": [
+  "ct-october-cannabis-changes",
+  "arkansas-visiting-patients-dea"
+ ],
+ "headline": "You don’t have to live in Iowa anymore to apply for its medical cannabis card",
+ "dek": "A 2026 law ended the residents-only requirement. The matching state rules start January 1.",
+ "short": [
+  "People from other states can apply for an Iowa medical cannabis card if they qualify.",
+  "They need a signed certification from a health care practitioner licensed in Iowa.",
+  "A card from another state doesn’t count as an Iowa card."
+ ],
+ "body": [
+  [
+   "p",
+   "Iowa’s medical cannabis program used to be for permanent residents of the state. Now patients who live somewhere else can apply for a card too."
+  ],
+  [
+   "p",
+   "The governor signed the change on June 2, 2026, and the state lists July 1 as the law’s effective date. The health department’s updated rules take effect January 1, 2027."
+  ],
+  [
+   "h",
+   "Who can apply"
+  ],
+  [
+   "p",
+   "You have to be at least 18 and have a condition on Iowa’s list. Chronic pain, PTSD, Crohn’s disease and Parkinson’s disease are all on it. A health care practitioner has to sign a certification that you have it. That practitioner has to be licensed in Iowa."
+  ],
+  [
+   "stat",
+   "$100",
+   "The standard fee for an Iowa patient card."
+  ],
+  [
+   "p",
+   "Under the rules that start January 1, the fee is $25 for military veterans, and for people who get Social Security disability, supplemental security insurance or medical assistance."
+  ],
+  [
+   "h",
+   "What the program covers"
+  ],
+  [
+   "p",
+   "Iowa calls it the medical cannabidiol program, and the law limits how much THC a dispensary can give out. The limit is 4.5 grams of total THC in 90 days for a patient and their main caregiver combined, with some exceptions."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "A medical card from your home state isn’t a valid Iowa registration card. An Iowa card lasts one year. Before you plan a trip, ask Iowa’s health department what someone from another state has to send in."
+  ]
+ ],
+ "callout": "Being able to apply doesn’t mean you’ll be approved. The rule says the department “may” give a card to a patient who meets the state’s criteria.",
+ "image_alt": "An open standing pamphlet saying the Iowa medical cannabis card is now open to out-of-state patients, beside a bottle labeled medical cannabis",
+ "fact_review": {
+  "text": "9ffed8a8d40ee5c0",
+  "pages_opened": [
+   "https://www.legis.iowa.gov/docs/aco/arc/0786D.pdf",
+   "https://www.legis.iowa.gov/docs/iac/rule/11-25-2026.641.154.3.pdf",
+   "https://www.legis.iowa.gov/docs/code/2026/124E.html",
+   "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HF990&ga=91",
+   "https://www.legis.iowa.gov/docs/publications/iactc/91.2/CH1166.pdf",
+   "https://themarijuanaherald.com/2026/11/iowa-finalizes-medical-marijuana-rules-allowing-out-of-state-patients-and-restoring-reduced-fees-for-veterans/"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "4d7609bcd3acf2d5",
+  "seen": "An open folded pamphlet: Iowa medical cannabis card, now open to out-of-state patients, signed certification required, beside an amber dropper bottle labeled medical cannabis. Reviewer named the story at once, found no misspellings and nothing impossible or floating, and said most people would take it for a staged studio photo; up close the faint shadows and very clean card could suggest a render.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-31",
+ "image": "img/iowa-card-out-of-state-patients.jpg",
+ "thumb": "img/iowa-card-out-of-state-patients-sq.jpg",
+ "published_at": "2026-12-31T19:06:59+00:00",
+ "minutes": 2
+}

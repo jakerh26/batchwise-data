@@ -1,6 +1,32 @@
 {
- "updated_at": "2026-12-31T16:10:27+00:00",
+ "updated_at": "2026-12-31T19:07:00+00:00",
  "stories": [
+  {
+   "id": "iowa-card-out-of-state-patients",
+   "cat": "medical",
+   "kind": "news",
+   "date": "2026-12-31",
+   "source": "Iowa Department of Health and Human Services",
+   "url": "https://www.legis.iowa.gov/docs/aco/arc/0786D.pdf",
+   "tags": [
+    "medical",
+    "state-law"
+   ],
+   "products": [],
+   "importance": 5,
+   "related": [
+    "ct-october-cannabis-changes",
+    "arkansas-visiting-patients-dea"
+   ],
+   "headline": "You don’t have to live in Iowa anymore to apply for its medical cannabis card",
+   "dek": "A 2026 law ended the residents-only requirement. The matching state rules start January 1.",
+   "image_alt": "An open standing pamphlet saying the Iowa medical cannabis card is now open to out-of-state patients, beside a bottle labeled medical cannabis",
+   "last_checked": "2026-12-31",
+   "image": "img/iowa-card-out-of-state-patients.jpg",
+   "thumb": "img/iowa-card-out-of-state-patients-sq.jpg",
+   "published_at": "2026-12-31T19:06:59+00:00",
+   "minutes": 2
+  },
   {
    "id": "mi-state-testing-lab-law",
    "cat": "laws",
@@ -140,7 +166,8 @@
    "related": [
     "dea-supply-rule-utah-patients",
     "schedules-explained",
-    "dea-decision-february-wait"
+    "dea-decision-february-wait",
+    "iowa-card-out-of-state-patients"
    ],
    "headline": "An Arkansas dispensary is turning away out-of-state patients over a DEA deal",
    "dek": "The store says the DEA made it a condition of federal registration. Now it’s asking a court to step in.",
@@ -1496,7 +1523,8 @@
    "related": [
     "ohio-edible-drink-limits",
     "nj-dispensary-snacks-expiration",
-    "election-massachusetts-idaho-votes"
+    "election-massachusetts-idaho-votes",
+    "iowa-card-out-of-state-patients"
    ],
    "cat": "laws",
    "kind": "news",
