@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 16,
+  "tries": 17,
   "told_jake": true,
-  "what": "Dec 30, 7:48 PM run: search did bring up the state's Grove page, but maine.gov refused it (4xx). Press Herald blocks readers. Maine Wire opened: confirms Grove's strains, pre-roll sizes, late November complaint, Dec 17 date and a pesticide in the free pre-rolls, no counts. Only the yeast and mold nu"
+  "what": "Dec 30, 10:48 PM run: maine.gov refused the Grove page again; the state's news-events copy hit a fetch permission block. New: centralmaine.com opens and carries the Press Herald story; with WABI it confirms strains, stores and the pesticide in free pre-rolls, no counts. Still unconfirmed on recheck:"
  }
 ]
