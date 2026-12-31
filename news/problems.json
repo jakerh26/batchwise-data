@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 15,
+  "tries": 16,
   "told_jake": true,
-  "what": "Dec 30, 4:48 PM run: both state pages refused again (fetch permission), a search did not bring them up. Bangor Daily News reopened: confirms the Brigid Farms advisory, Strawberry Candy, South Portland and Saco, but gives no counts. Only the yeast and mold numbers (Grove 60,000; Brigid 46,000 and 47,"
+  "what": "Dec 30, 7:48 PM run: search did bring up the state's Grove page, but maine.gov refused it (4xx). Press Herald blocks readers. Maine Wire opened: confirms Grove's strains, pre-roll sizes, late November complaint, Dec 17 date and a pesticide in the free pre-rolls, no counts. Only the yeast and mold nu"
  }
 ]

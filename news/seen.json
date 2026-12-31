@@ -835,11 +835,6 @@
   "on": "2026-12-29"
  },
  {
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43240156/",
-  "why": "Swiss two-year study: page came back empty again Dec 29, no other report found. LEAD",
-  "on": "2026-12-29"
- },
- {
   "url": "https://www.cann.dev/national-monthly-puff-national-cannabis-roundup-december-2026/",
   "why": "Search result only, not opened: company monthly roundup",
   "on": "2026-12-29"
@@ -1042,6 +1037,31 @@
  {
   "url": "https://green-ark.vercel.app/articles/illinois-bourbonnais-imposes-a-local-cannabis-retailers-tax-from-1-january-2027",
   "why": "Search result only, not opened: one Illinois town's 3% cannabis tax Jan 1; needs a reputable source",
+  "on": "2026-12-30"
+ },
+ {
+  "url": "https://stopthedrugwar.org/chronicle/drug-war-chronicle-daily-digest-december-30-2026",
+  "why": "Roundup, opened: everything already out, a lead, a bill or business news. Massachusetts H.5759 still unsigned",
+  "on": "2026-12-30"
+ },
+ {
+  "url": "https://www.nbcboston.com/news/local/fired-ccc-research-chief-says-she-was-punished-for-flagging-test-results/4069875/",
+  "why": "Opened: Dec 29, fired Massachusetts research chief's claims, no numbers, nothing changes for shoppers. LEAD: August stat",
+  "on": "2026-12-30"
+ },
+ {
+  "url": "https://www.wgbh.org/news/local/2026-12-29/fired-research-chief-at-mass-cannabis-agency-says-she-was-punished-for-flagging-test-results",
+  "why": "Would not open (fetch permission); same story read at NBC Boston",
+  "on": "2026-12-30"
+ },
+ {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43240156/",
+  "why": "Swiss two-year study: page came back empty again Dec 30 evening. LEAD",
+  "on": "2026-12-30"
+ },
+ {
+  "url": "https://www.njoag.gov/attorney-general-davenport-announces-results-of-multi-county-enforcement-pilot-targeting-illicit-marijuana-hemp-and-vape-products/",
+  "why": "Read only in a roundup: New Jersey enforcement pilot, 39 arrests, unlicensed sellers",
   "on": "2026-12-30"
  }
 ]
