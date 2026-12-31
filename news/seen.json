@@ -155,11 +155,6 @@
   "on": "2026-12-22"
  },
  {
-  "url": "https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/forms/cannabis/sb-3222-fact-sheet.pdf",
-  "why": "Illinois limits changed in June 2026, not new",
-  "on": "2026-12-22"
- },
- {
   "url": "https://www.cannabisbusinesstimes.com/us-states/virginia/news/16582169/virginia-cannabis-regulators-adopt-rules-for-adultuse-market-with-163dispensary-cap",
   "why": "published as va-retail-store-rules",
   "on": "2026-12-22"
@@ -395,11 +390,6 @@
   "on": "2026-12-24"
  },
  {
-  "url": "https://vtdigger.org/2026/12/14/brattleboros-first-recreational-dispensary-to-close-dec-31/",
-  "why": "Search result only, not opened: one Vermont store closing Dec 31, from Dec 14",
-  "on": "2026-12-24"
- },
- {
   "url": "https://gazette.com/2026/12/24/editorial-pots-perils-reaffirmed-rescheduling-derailed/",
   "why": "Opinion piece about the DEA judge story already out",
   "on": "2026-12-24"
@@ -575,11 +565,6 @@
   "on": "2026-12-25"
  },
  {
-  "url": "https://www.shawlocal.com/the-herald-news/2026/12/15/joliet-council-votes-tuesday-on-later-hours-curbside-service-at-cannabis-dispensaries/",
-  "why": "Search result only, not opened: Joliet, Illinois later hours and curbside vote, Dec 15; result not checked",
-  "on": "2026-12-25"
- },
- {
   "url": "https://dph.georgia.gov/document/document/noa-revisions-chapter-511-5-11-medical-cannabis-patient-registry/download",
   "why": "Georgia e-card adoption notice (adopted Dec 21, in force Jan 31 per Herald). Blocked again (fetch permission). LEAD: onl",
   "on": "2026-12-26"
@@ -737,11 +722,6 @@
  {
   "url": "https://content.govdelivery.com/accounts/MIEOG/bulletins/43763f4",
   "why": "Opened: Dec 22, Michigan S.B. 704 only planned to be signed",
-  "on": "2026-12-28"
- },
- {
-  "url": "https://themarijuanaherald.com/2026/12/study-finds-thc-rich-and-cbd-rich-cannabis-oils-inhibit-growth-of-intestinal-parasite-giardia/",
-  "why": "Read only in a roundup: lab-dish study, nothing for shoppers",
   "on": "2026-12-28"
  },
  {
@@ -1137,6 +1117,41 @@
  {
   "url": "https://respectmyregion.com/california-cannabis-january-1-2027-rules/",
   "why": "Opened: California Jan 1 rules, already out or noted",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/forms/cannabis/sb-3222-fact-sheet.pdf",
+  "why": "Opened: Illinois SB 3222 (June 12) doubled buying limits, medical sales at adult-use stores since Sept 10. Months old, n",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://www.shawlocal.com/the-herald-news/2026/12/15/joliet-council-votes-tuesday-on-later-hours-curbside-service-at-cannabis-dispensaries/",
+  "why": "LEAD, search result only, not opened: Joliet, Illinois vote Dec 15 on later hours and curbside, result not checked",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://vtdigger.org/2026/12/14/brattleboros-first-recreational-dispensary-to-close-dec-31/",
+  "why": "Search result only, not opened: one Vermont store closing Dec 31",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://www.timestribunenews.com/2026/12/30/troy-signs-community-benefits-agreement-with-cannabis-dispensary/",
+  "why": "Search result only, not opened: one town's agreement with a store",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+  "why": "Opened: already out as sleep-wrist-monitor-study",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://themarijuanaherald.com/2026/12/study-finds-thc-rich-and-cbd-rich-cannabis-oils-inhibit-growth-of-intestinal-parasite-giardia/",
+  "why": "Search result only, not opened: parasite study, no change for shoppers",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://www.marijuanamoment.net/",
+  "why": "Front page would not open Dec 31 4:47 PM run (fetch permission); Marijuana Herald front page the same",
   "on": "2026-12-31"
  }
 ]
