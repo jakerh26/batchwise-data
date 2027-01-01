@@ -1205,8 +1205,28 @@
   "on": "2027-01-01"
  },
  {
+  "url": "https://www.gc.nh.gov/rsa/html/XL/439-A/439-A-mrg.htm",
+  "why": "New Hampshire SB 624, in force Jan 1: hemp THC now 21 and over. Read only in the Marijuana Herald roundup; no change for",
+  "on": "2027-01-01"
+ },
+ {
+  "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026orLaw0118.pdf",
+  "why": "Search result only, not opened: Oregon HB 4142, care facilities and hospice patients, close to wa-hospitals-terminally-i",
+  "on": "2027-01-01"
+ },
+ {
+  "url": "https://www.nj.gov/cannabis/documents/news-events/Press%20Release%20-%20Social%20Equity%20Excise%20Fee%202027.pdf",
+  "why": "Read only in a roundup: New Jersey grower fee 2.50 to 5 dollars an ounce Jan 1, paid by growers, no shopper price change",
+  "on": "2027-01-01"
+ },
+ {
   "url": "https://malegislature.gov/Bills/194/H5759",
-  "why": "LEAD: Jan 1 morning search found no report of signing; dies if unsigned Jan 5",
+  "why": "LEAD: Jan 1, 10:48 AM search found no report of signing; dies if unsigned Jan 5",
+  "on": "2027-01-01"
+ },
+ {
+  "url": "https://themarijuanaherald.com/",
+  "why": "Front page would not open Jan 1, 10:48 AM run (fetch permission); Marijuana Moment front page the same",
   "on": "2027-01-01"
  }
 ]

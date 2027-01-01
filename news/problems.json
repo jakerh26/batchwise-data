@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 24,
+  "tries": 25,
   "told_jake": true,
-  "what": "Jan 1, 7:47 AM run: live state list opens at www1.maine.gov/dafs/ocp/resources/recalls and confirms Grove (Dec 17, same strains) and Brigid Farm (Dec 22, Strawberry Candy). Detail pages with the lab counts would not open (fetch permission). Counts not rechecked"
+  "what": "Jan 1, 10:48 AM run: Grove detail page and the www1.maine.gov list both refused (fetch permission not answered), no cloud browser in this session. Lab counts not rechecked. Names and strains were confirmed on the state list at 7:47 AM today"
  }
 ]
