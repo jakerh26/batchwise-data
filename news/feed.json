@@ -1,6 +1,35 @@
 {
- "updated_at": "2027-01-01T01:07:38+00:00",
+ "updated_at": "2027-01-01T13:10:05+00:00",
  "stories": [
+  {
+   "id": "ca-poison-help-edibles",
+   "cat": "laws",
+   "kind": "news",
+   "date": "2027-01-01",
+   "source": "California Legislature",
+   "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2532",
+   "headline": "New California rule: edible labels must list the Poison Help number",
+   "dek": "The rule covers cannabis drinks too. The state says it won’t enforce it until July 1, but stores have a job to do now.",
+   "tags": [
+    "edible",
+    "drinks",
+    "labels",
+    "state-law"
+   ],
+   "products": [
+    "edible"
+   ],
+   "importance": 5,
+   "related": [
+    "ca-lab-report-on-request"
+   ],
+   "image_alt": "A flat box of cannabis gummies with the Poison Help number printed on top, and sugar-coated gummies beside it",
+   "last_checked": "2027-01-01",
+   "image": "img/ca-poison-help-edibles.jpg",
+   "thumb": "img/ca-poison-help-edibles-sq.jpg",
+   "published_at": "2027-01-01T13:10:05+00:00",
+   "minutes": 2
+  },
   {
    "id": "wa-hospitals-terminally-ill-patients",
    "cat": "medical",
@@ -224,7 +253,8 @@
    "related": [
     "guide-potency",
     "guide-pesticide",
-    "mi-state-testing-lab-law"
+    "mi-state-testing-lab-law",
+    "ca-poison-help-edibles"
    ],
    "image_alt": "A store counter sign saying ask for the lab report, with a printed cannabis lab report and two pre-rolls",
    "last_checked": "2026-12-28",

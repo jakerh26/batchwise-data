@@ -1185,11 +1185,6 @@
   "on": "2026-12-31"
  },
  {
-  "url": "https://malegislature.gov/Bills/194/H5759",
-  "why": "LEAD: Dec 31 night search found no report of signing; dies if unsigned Jan 5",
-  "on": "2026-12-31"
- },
- {
   "url": "https://www.psypost.org/could-high-dose-thc-help-solve-psychedelic-researchs-biggest-blinding-problem/",
   "why": "Search result only, not opened, date not checked: about psychedelic trial design, no change for shoppers",
   "on": "2026-12-31"
@@ -1198,5 +1193,20 @@
   "url": "https://themarijuanaherald.com/2026/12/the-marijuana-heralds-20-most-viewed-articles-of-2026",
   "why": "Search result only, not opened: year in review",
   "on": "2026-12-31"
+ },
+ {
+  "url": "https://themarijuanaherald.com/2027/01/new-cannabis-laws-and-regulations-now-in-effect-in-at-least-10-states/",
+  "why": "Opened Jan 1: California Poison Help labels published as ca-poison-help-edibles; rest already out. LEAD: New Hampshire S",
+  "on": "2027-01-01"
+ },
+ {
+  "url": "https://www.marijuanamoment.net/2026-was-a-huge-year-for-marijuana-from-federal-rescheduling-to-a-hemp-ban-and-elections-that-tee-up-reform-in-2027/",
+  "why": "Opened: Dec 29 year in review, nothing new",
+  "on": "2027-01-01"
+ },
+ {
+  "url": "https://malegislature.gov/Bills/194/H5759",
+  "why": "LEAD: Jan 1 morning search found no report of signing; dies if unsigned Jan 5",
+  "on": "2027-01-01"
  }
 ]

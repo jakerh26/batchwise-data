@@ -1,0 +1,112 @@
+{
+ "id": "ca-poison-help-edibles",
+ "cat": "laws",
+ "kind": "news",
+ "date": "2027-01-01",
+ "source": "California Legislature",
+ "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2532",
+ "checked_against": [
+  "https://www.marijuanamoment.net/california-governor-signs-marijuana-bill-adding-new-packaging-and-labeling-requirements-for-thc-edibles-and-drinks/",
+  "https://themarijuanaherald.com/2026/11/california-delays-enforcement-of-new-marijuana-edible-and-beverage-labeling-requirement-until-july-2027/",
+  "https://billtexts.s3.amazonaws.com/ca/ca-analysishttps-leginfo-legislature-ca-gov-faces-billAnalysisClient-xhtml-bill-id-202520260AB2532-ca-analysis-404936.pdf",
+  "https://poisonhelp.hrsa.gov/about-us",
+  "https://www.cdph.ca.gov/Programs/CCDPHP/sapb/cannabis/Pages/Cannabis-Poisoning.aspx"
+ ],
+ "headline": "New California rule: edible labels must list the Poison Help number",
+ "dek": "The rule covers cannabis drinks too. The state says it won’t enforce it until July 1, but stores have a job to do now.",
+ "short": [
+  "California’s rule took effect January 1: edible and drink labels must list the Poison Help number.",
+  "The state won’t enforce it until July 1, 2027, The Marijuana Herald reports.",
+  "Until then, stores must give you a brochure if the package doesn’t show the number."
+ ],
+ "body": [
+  [
+   "p",
+   "A new label rule took effect in California on January 1, 2027. Edibles and cannabis drinks have to list the national Poison Help number on their labels and inserts."
+  ],
+  [
+   "h",
+   "What happens until July"
+  ],
+  [
+   "p",
+   "California’s cannabis department says it won’t enforce the rule until July 1, The Marijuana Herald reports."
+  ],
+  [
+   "stat",
+   "July 1, 2027",
+   "The day the state’s hold on enforcing the new label rule ends."
+  ],
+  [
+   "p",
+   "Until then, a store that sells you an edible or drink without the number on the package has to give you a consumer education brochure, the outlet reports."
+  ],
+  [
+   "h",
+   "Who picks up"
+  ],
+  [
+   "p",
+   "The Poison Help number is 1-800-222-1222. The call is free and confidential. You talk with a specially trained nurse, pharmacist or doctor at your local poison center. It works from anywhere in the United States."
+  ],
+  [
+   "h",
+   "Why lawmakers acted"
+  ],
+  [
+   "p",
+   "A state Senate analysis says calls to California’s poison control system rose between 2016 and 2024. The largest increases were for cannabis exposure among children 5 and under."
+  ],
+  [
+   "h",
+   "What to do"
+  ],
+  [
+   "p",
+   "Save the number in your phone now. California’s health department says to call it as soon as possible if a child has eaten cannabis or someone shows signs of using too much. Call 911 if it’s an emergency."
+  ]
+ ],
+ "callout": "The July 1 date comes from The Marijuana Herald’s report on a notice the state sent to licensed businesses.",
+ "tags": [
+  "edible",
+  "drinks",
+  "labels",
+  "state-law"
+ ],
+ "products": [
+  "edible"
+ ],
+ "importance": 5,
+ "related": [
+  "ca-lab-report-on-request"
+ ],
+ "image_alt": "A flat box of cannabis gummies with the Poison Help number printed on top, and sugar-coated gummies beside it",
+ "last_checked": "2027-01-01",
+ "fact_review": {
+  "text": "9b1f14e96d0a1e73",
+  "pages_opened": [
+   "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2532",
+   "https://www.marijuanamoment.net/california-governor-signs-marijuana-bill-adding-new-packaging-and-labeling-requirements-for-thc-edibles-and-drinks/",
+   "https://themarijuanaherald.com/2026/11/california-delays-enforcement-of-new-marijuana-edible-and-beverage-labeling-requirement-until-july-2027/",
+   "https://billtexts.s3.amazonaws.com/ca/ca-analysishttps-leginfo-legislature-ca-gov-faces-billAnalysisClient-xhtml-bill-id-202520260AB2532-ca-analysis-404936.pdf",
+   "https://poisonhelp.hrsa.gov/about-us",
+   "https://www.cdph.ca.gov/Programs/CCDPHP/sapb/cannabis/Pages/Cannabis-Poisoning.aspx"
+  ],
+  "all_supported": true,
+  "problems": [],
+  "by": "separate fact-check subagent; several sentences reworded and rechecked"
+ },
+ "cover_review": {
+  "file": "c0cfae1971e4c0af",
+  "seen": "A lidded box labeled Cannabis gummies, California, Poison Help 1-800-222-1222, with four sugar-coated cube gummies on woven fabric. Story: California requiring the poison control number on edible packaging. No misspellings or impossible objects; passes for a studio photo at scrolling speed, a render on a close look.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "image": "img/ca-poison-help-edibles.jpg",
+ "thumb": "img/ca-poison-help-edibles-sq.jpg",
+ "published_at": "2027-01-01T13:10:05+00:00",
+ "minutes": 2
+}

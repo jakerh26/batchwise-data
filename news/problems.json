@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 23,
+  "tries": 24,
   "told_jake": true,
-  "what": "Dec 31, 10:47 PM run: opened the state's recall list (stored copy of unknown date); newest entry is Sept 18, 2026, Grove not on that copy. Grove page not opened. WABI and Maine Wire confirmed everything but the mold counts in earlier runs; Brigid Farm confirmed. Counts were read on the state page De"
+  "what": "Jan 1, 7:47 AM run: live state list opens at www1.maine.gov/dafs/ocp/resources/recalls and confirms Grove (Dec 17, same strains) and Brigid Farm (Dec 22, Strawberry Candy). Detail pages with the lab counts would not open (fetch permission). Counts not rechecked"
  }
 ]
