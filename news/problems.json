@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 25,
+  "tries": 26,
   "told_jake": true,
-  "what": "Jan 1, 10:48 AM run: Grove detail page and the www1.maine.gov list both refused (fetch permission not answered), no cloud browser in this session. Lab counts not rechecked. Names and strains were confirmed on the state list at 7:47 AM today"
+  "what": "Jan 1, 1:48 PM run: Grove detail page refused again (fetch permission not answered), no cloud browser in this session. Lab counts not rechecked. Names and strains were confirmed on the state list at 7:47 AM today"
  }
 ]

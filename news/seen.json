@@ -360,11 +360,6 @@
   "on": "2026-12-24"
  },
  {
-  "url": "https://www.eurekalert.org/news-releases/1150655",
-  "why": "UCLA men/women study from Nov 5; same finding as sex-study, already out",
-  "on": "2026-12-24"
- },
- {
   "url": "https://sciencedaily.com/releases/2026/12/261209235648.htm",
   "why": "Sleep story from Dec 11, headline only; sleep-wrist-monitor-study may be the same study, not checked",
   "on": "2026-12-24"
@@ -1220,13 +1215,28 @@
   "on": "2027-01-01"
  },
  {
-  "url": "https://malegislature.gov/Bills/194/H5759",
-  "why": "LEAD: Jan 1, 10:48 AM search found no report of signing; dies if unsigned Jan 5",
+  "url": "https://themarijuanaherald.com/",
+  "why": "Front page would not open Jan 1, 10:48 AM run (fetch permission); Marijuana Moment front page the same",
   "on": "2027-01-01"
  },
  {
-  "url": "https://themarijuanaherald.com/",
-  "why": "Front page would not open Jan 1, 10:48 AM run (fetch permission); Marijuana Moment front page the same",
+  "url": "https://themarijuanaherald.com/2027/01/judge-lawsuit-marijuana-seed-dea/",
+  "why": "Opened: Dec 29 Michigan federal judge let 2 of 4 claims on the cannabis seed limit go on, law not blocked, nothing chang",
+  "on": "2027-01-01"
+ },
+ {
+  "url": "https://themarijuanaherald.com/2027/01/new-york-bill-would-require-hospitals-and-nursing-homes-to-allow-medical-marijuana-use-by-terminally-ill-patients/",
+  "why": "Search result only, not opened: just a bill",
+  "on": "2027-01-01"
+ },
+ {
+  "url": "https://www.eurekalert.org/news-releases/1150655",
+  "why": "Opened: UCLA trial, Nov 5, men and women and smoked cannabis, already out as sex-study",
+  "on": "2027-01-01"
+ },
+ {
+  "url": "https://malegislature.gov/Bills/194/H5759",
+  "why": "LEAD: Jan 1, 1:48 PM search found no report of signing, bill page would not open (fetch permission); dies if unsigned Ja",
   "on": "2027-01-01"
  }
 ]
