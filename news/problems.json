@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 26,
+  "tries": 27,
   "told_jake": true,
-  "what": "Jan 1, 1:48 PM run: Grove detail page refused again (fetch permission not answered), no cloud browser in this session. Lab counts not rechecked. Names and strains were confirmed on the state list at 7:47 AM today"
+  "what": "Jan 1, 4:48 PM run: with a fresh search result for the page, the fetch went through this time but the site itself refused it (client error). No cloud browser in this session. Lab counts still not rechecked"
  }
 ]

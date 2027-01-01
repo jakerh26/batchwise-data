@@ -1235,8 +1235,23 @@
   "on": "2027-01-01"
  },
  {
+  "url": "https://theseedtimes.com/2027/01/01/what-changes-for-cannabis-on-january-1-2027/",
+  "why": "Opened: January 1 changes, all already out or noted",
+  "on": "2027-01-01"
+ },
+ {
+  "url": "https://www.tahoedailytribune.com/news/nevadas-new-laws-cover-everything-from-cannabis-to-parking/",
+  "why": "LEAD: Nevada new laws including cannabis, site refuses automated reading, date not checked",
+  "on": "2027-01-01"
+ },
+ {
+  "url": "https://www.el-balad.com/17081272",
+  "why": "Opened: Dec 30 roundup of Jan 1 laws, already out or noted",
+  "on": "2027-01-01"
+ },
+ {
   "url": "https://malegislature.gov/Bills/194/H5759",
-  "why": "LEAD: Jan 1, 1:48 PM search found no report of signing, bill page would not open (fetch permission); dies if unsigned Ja",
+  "why": "LEAD: Jan 1, 4:48 PM search still found no report of signing; dies if unsigned Jan 5",
   "on": "2027-01-01"
  }
 ]
