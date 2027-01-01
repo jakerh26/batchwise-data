@@ -1,6 +1,31 @@
 {
- "updated_at": "2026-12-31T19:07:00+00:00",
+ "updated_at": "2027-01-01T01:07:38+00:00",
  "stories": [
+  {
+   "id": "wa-hospitals-terminally-ill-patients",
+   "cat": "medical",
+   "kind": "news",
+   "date": "2026-12-31",
+   "source": "Washington State Department of Health",
+   "url": "https://doh.wa.gov/you-and-your-family/cannabis/medical-cannabis/patient-information",
+   "tags": [
+    "medical",
+    "state-law"
+   ],
+   "products": [],
+   "importance": 5,
+   "related": [
+    "mn-terminal-illness-relief"
+   ],
+   "headline": "Washington hospitals must let some terminally ill patients use medical cannabis",
+   "dek": "Hospice care centers and nursing homes are covered too, with exceptions. The deadline is January 1, 2027.",
+   "image_alt": "A locked metal box labeled medical cannabis, with a hospital patient wristband lying in front of it",
+   "last_checked": "2026-12-31",
+   "image": "img/wa-hospitals-terminally-ill-patients.jpg",
+   "thumb": "img/wa-hospitals-terminally-ill-patients-sq.jpg",
+   "published_at": "2027-01-01T01:07:38+00:00",
+   "minutes": 2
+  },
   {
    "id": "iowa-card-out-of-state-patients",
    "cat": "medical",
@@ -65,7 +90,8 @@
    "headline": "Terminally ill cannabis patients: appetite improved at a higher rate than pain",
    "dek": "In Minnesota, about 1 in 3 with moderate to severe pain improved at least 30%. For moderate to severe appetite loss, about half did.",
    "related": [
-    "thc-cbd-pain-sleep-review"
+    "thc-cbd-pain-sleep-review",
+    "wa-hospitals-terminally-ill-patients"
    ],
    "cat": "medical",
    "kind": "research",

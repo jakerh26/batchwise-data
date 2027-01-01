@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 21,
+  "tries": 22,
   "told_jake": true,
-  "what": "Dec 31, 4:47 PM run: Grove page refused again (fetch permission), no cloud browser. WABI and Maine Wire confirmed everything but the mold counts in earlier runs; Brigid Farm confirmed. Counts were read on the state page Dec 21."
+  "what": "Dec 31, 7:47 PM run: Grove page refused again (fetch permission), no cloud browser; search did not list the page. WABI and Maine Wire confirmed everything but the mold counts in earlier runs; Brigid Farm confirmed. Counts were read on the state page Dec 21."
  }
 ]

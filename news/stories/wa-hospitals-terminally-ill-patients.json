@@ -1,0 +1,107 @@
+{
+ "id": "wa-hospitals-terminally-ill-patients",
+ "cat": "medical",
+ "kind": "news",
+ "date": "2026-12-31",
+ "source": "Washington State Department of Health",
+ "url": "https://doh.wa.gov/you-and-your-family/cannabis/medical-cannabis/patient-information",
+ "checked_against": [
+  "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/House/2152-S%20HBR%20PL%2026.pdf?q=20260323070142",
+  "https://www.marijuanamoment.net/oregon-governor-signs-bill-to-allow-medical-marijuana-use-in-hospices-and-other-health-facilities/",
+  "https://themarijuanaherald.com/2026/11/oregon-proposes-new-medical-marijuana-rules-expanding-hospice-access-updating-caregiver-requirements/"
+ ],
+ "tags": [
+  "medical",
+  "state-law"
+ ],
+ "products": [],
+ "importance": 5,
+ "related": [
+  "mn-terminal-illness-relief"
+ ],
+ "headline": "Washington hospitals must let some terminally ill patients use medical cannabis",
+ "dek": "Hospice care centers and nursing homes are covered too, with exceptions. The deadline is January 1, 2027.",
+ "short": [
+  "The law covers Washington hospitals, hospice care centers and nursing homes, with some exceptions.",
+  "It’s for qualifying patients with a terminal condition, and smoking and vaping are not allowed.",
+  "The patient or their designated provider has to get it and give it. Staff can’t give it."
+ ],
+ "body": [
+  [
+   "p",
+   "By January 1, 2027, Washington hospitals have to let qualifying patients with a terminal condition use medical cannabis on the premises. The state law is called Ryan’s Law. It covers hospice care centers and nursing homes as well, with some exceptions."
+  ],
+  [
+   "stat",
+   "Jan. 1",
+   "The 2027 deadline for these Washington facilities to comply."
+  ],
+  [
+   "h",
+   "Who it covers"
+  ],
+  [
+   "p",
+   "The patient must have a terminal condition. The law describes that as one that can’t be cured or reversed and that, in reasonable medical judgment, will cause death within a reasonable period. They also have to give the facility a copy of their medical cannabis authorization."
+  ],
+  [
+   "p",
+   "Emergency departments are left out. So are hospital patients who haven’t been admitted, and nursing homes run by a residential habilitation center."
+  ],
+  [
+   "h",
+   "The rules inside"
+  ],
+  [
+   "p",
+   "No smoking or vaping. The cannabis has to be kept in a locked container in the patient’s room, in a designated location, or with their designated provider."
+  ],
+  [
+   "p",
+   "Health care professionals and facility staff can’t give it to the patient or take it out of storage. The patient or their designated provider has to get it, give it and take it away."
+  ],
+  [
+   "h",
+   "Oregon has a law starting too"
+  ],
+  [
+   "p",
+   "Oregon’s version becomes operative January 1, 2027. It covers hospice, palliative and home care organizations and residential facilities, with some exceptions. Hospitals are exempt. It’s for registered patients with debilitating conditions."
+  ],
+  [
+   "h",
+   "What it means for you"
+  ],
+  [
+   "p",
+   "Ask the facility for its medical cannabis policy before you bring anything in. Have a copy of the authorization ready."
+  ]
+ ],
+ "callout": "Washington facilities may suspend this if the federal government takes enforcement action against a hospital related to its compliance, or issues a rule or notice expressly banning cannabis use in health care facilities. Being in Schedule I isn’t enough for them to refuse.",
+ "image_alt": "A locked metal box labeled medical cannabis, with a hospital patient wristband lying in front of it",
+ "fact_review": {
+  "text": "73c0b37dc0845f5f",
+  "pages_opened": [
+   "https://doh.wa.gov/you-and-your-family/cannabis/medical-cannabis/patient-information",
+   "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/House/2152-S%20HBR%20PL%2026.pdf?q=20260323070142",
+   "https://www.marijuanamoment.net/oregon-governor-signs-bill-to-allow-medical-marijuana-use-in-hospices-and-other-health-facilities/",
+   "https://themarijuanaherald.com/2026/11/oregon-proposes-new-medical-marijuana-rules-expanding-hospice-access-updating-caregiver-requirements/"
+  ],
+  "all_supported": true,
+  "problems": []
+ },
+ "cover_review": {
+  "file": "7e294ba9234992dc",
+  "seen": "A white metal lockbox labeled hospital patient's own supply, medical cannabis, with an unfastened hospital wristband reading hospital patient, Washington State. Reviewer named the story at once, found no misspellings and nothing floating or impossible, and said most news-app readers would take it for a staged studio photo; careful viewers may suspect a render.",
+  "obvious": true,
+  "matches_story": true,
+  "no_mistakes": true,
+  "looks_real": true,
+  "square_ok": true
+ },
+ "last_checked": "2026-12-31",
+ "image": "img/wa-hospitals-terminally-ill-patients.jpg",
+ "thumb": "img/wa-hospitals-terminally-ill-patients-sq.jpg",
+ "published_at": "2027-01-01T01:07:38+00:00",
+ "minutes": 2
+}
