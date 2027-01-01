@@ -1,7 +1,23 @@
 {
- "generated_at": "2026-12-31T19:48:25+00:00",
- "count": 22,
+ "generated_at": "2027-01-01T12:48:56+00:00",
+ "count": 23,
  "recalls": [
+  {
+   "type": "recall",
+   "id": "r309",
+   "date": "2027-01-01",
+   "undated": true,
+   "state": "NY",
+   "title": "Cannabis Advisory Board",
+   "reason": null,
+   "company": null,
+   "url": "https://cannabis.ny.gov/current-recalls",
+   "reported_by": null,
+   "confirmed": true,
+   "closed": false,
+   "products": [],
+   "product_count": 0
+  },
   {
    "type": "recall",
    "id": "r308",
