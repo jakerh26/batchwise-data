@@ -1065,11 +1065,6 @@
   "on": "2026-12-31"
  },
  {
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43240156/",
-  "why": "Swiss two-year study: PubMed rate limited again Dec 31 morning. LEAD",
-  "on": "2026-12-31"
- },
- {
   "url": "https://www.wskg.org/regional-news/2026-12-08/corning-cannabis-shops-can-operate-seven-days-a-week-city-projects-250k-annual-sales-tax-revenue",
   "why": "Search result only, not opened: Dec 8, one New York town's Sunday sales",
   "on": "2026-12-31"
@@ -1097,11 +1092,6 @@
  {
   "url": "https://www.yahoo.com/news/politics/articles/laws-effect-jan-1-2027-154828728.html",
   "why": "Opened: Minnesota Jan 1 edible limits, already out as mn-ratio-products-january",
-  "on": "2026-12-31"
- },
- {
-  "url": "https://malegislature.gov/Bills/194/H5759",
-  "why": "LEAD: Dec 31 afternoon search found no report of signing; dies if unsigned Jan 5",
   "on": "2026-12-31"
  },
  {
@@ -1182,6 +1172,31 @@
  {
   "url": "https://themarijuanaherald.com/2026/12/washington-and-oregon-will-require-certain-healthcare-facilities-to-allow-medical-marijuana-use-starting-january-1/",
   "why": "Published as wa-hospitals-terminally-ill-patients. LEAD: Oregon facility policies due June 30",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://www.marijuanamoment.net/new-york-governor-signs-bills-to-fix-marijuana-business-zoning-issue-that-threatened-closure-of-over-150-dispensaries/",
+  "why": "Opened: February 2026, old",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43240156/",
+  "why": "Swiss two-year study: PubMed page came back empty again Dec 31 night. LEAD",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://malegislature.gov/Bills/194/H5759",
+  "why": "LEAD: Dec 31 night search found no report of signing; dies if unsigned Jan 5",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://www.psypost.org/could-high-dose-thc-help-solve-psychedelic-researchs-biggest-blinding-problem/",
+  "why": "Search result only, not opened, date not checked: about psychedelic trial design, no change for shoppers",
+  "on": "2026-12-31"
+ },
+ {
+  "url": "https://themarijuanaherald.com/2026/12/the-marijuana-heralds-20-most-viewed-articles-of-2026",
+  "why": "Search result only, not opened: year in review",
   "on": "2026-12-31"
  }
 ]
