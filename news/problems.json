@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 27,
+  "tries": 28,
   "told_jake": true,
-  "what": "Jan 1, 4:48 PM run: with a fresh search result for the page, the fetch went through this time but the site itself refused it (client error). No cloud browser in this session. Lab counts still not rechecked"
+  "what": "Jan 1, 7:48 PM run: the page was refused again (fetch permission). The state's recall list opened, but as an older saved copy without this advisory and without counts. No cloud browser in this session. Lab counts still not rechecked"
  }
 ]
