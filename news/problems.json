@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 29,
+  "tries": 30,
   "told_jake": true,
-  "what": "Jan 1, 10:48 PM run: the state page failed again and the state's own news post about it was refused (fetch permission). New way tried: the Press Herald story on centralmaine.com opened and matches the product names, the free South Berwick pre-rolls, the pesticide and the unsafe bacteria, yeast and m"
+  "what": "Jan 2, 7:48 AM run: both Maine December pages refused again (fetch permission). New way: the state's main recall list opened, but as an old copy ending Sept 18, 2026, without Grove or Brigid Farm"
  }
 ]
