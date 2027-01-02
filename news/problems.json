@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 30,
+  "tries": 31,
   "told_jake": true,
-  "what": "Jan 2, 7:48 AM run: both Maine December pages refused again (fetch permission). New way: the state's main recall list opened, but as an old copy ending Sept 18, 2026, without Grove or Brigid Farm"
+  "what": "Jan 2, 10:48 AM run: both Maine December pages refused (fetch permission). New way: a search returned the Grove page, but opening it then failed at the site. WABI TV (Dec 18) opened: same 5 named products and South Berwick free pre-rolls as our story; it also says pesticides, which our story does no"
  }
 ]
