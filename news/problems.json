@@ -2,8 +2,8 @@
  {
   "key": "maine-grove-page-wont-open",
   "since": "2026-12-28",
-  "tries": 28,
+  "tries": 29,
   "told_jake": true,
-  "what": "Jan 1, 7:48 PM run: the page was refused again (fetch permission). The state's recall list opened, but as an older saved copy without this advisory and without counts. No cloud browser in this session. Lab counts still not rechecked"
+  "what": "Jan 1, 10:48 PM run: the state page failed again and the state's own news post about it was refused (fetch permission). New way tried: the Press Herald story on centralmaine.com opened and matches the product names, the free South Berwick pre-rolls, the pesticide and the unsafe bacteria, yeast and m"
  }
 ]

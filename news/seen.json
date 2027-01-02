@@ -1270,8 +1270,18 @@
   "on": "2027-01-01"
  },
  {
+  "url": "https://www.baltimoresun.com/2026/12/30/average-maryland-cannabis-consumer-spends-200-a-month-report-finds/",
+  "why": "Search result only, not opened (Washington Times copy would not open): Maryland average spending about 200 dollars a mon",
+  "on": "2027-01-01"
+ },
+ {
+  "url": "https://www.marijuanamoment.net/new-york-should-prepare-for-federal-marijuana-and-hemp-policy-changes-and-weigh-social-consumption-rules-officials-say-in-annual-report",
+  "why": "LEAD: search result only, not opened, date not checked: New York annual report, recommendations only",
+  "on": "2027-01-01"
+ },
+ {
   "url": "https://malegislature.gov/Bills/194/H5759",
-  "why": "LEAD: Jan 1, 7:48 PM search still found no report of signing; dies if unsigned Jan 5",
+  "why": "LEAD: Jan 1, 10:48 PM search still found no report of signing; dies if unsigned Jan 5",
   "on": "2027-01-01"
  }
 ]
