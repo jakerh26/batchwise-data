@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T19:47:03+00:00",
- "count": 23,
+ "generated_at": "2027-01-02T12:48:58+00:00",
+ "count": 21,
  "recalls": [
   {
    "type": "recall",
@@ -332,38 +332,6 @@
    "reason": "Upon retesting, the products failed due to pesticide levels above allowable limits.",
    "company": "Recall Issued for Pre-Rolls Processed by Alora 1112, L.L.C.",
    "url": "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-december-7-2026.html",
-   "reported_by": null,
-   "confirmed": true,
-   "closed": false,
-   "products": [],
-   "product_count": 0
-  },
-  {
-   "type": "recall",
-   "id": "r279",
-   "date": "2026-12-02",
-   "undated": true,
-   "state": "SD",
-   "title": "SD CLPPP Advisory Group",
-   "reason": null,
-   "company": null,
-   "url": "https://doh.sd.gov/programs/lead-poisoning/sd-clppp-advisory-group/",
-   "reported_by": null,
-   "confirmed": true,
-   "closed": false,
-   "products": [],
-   "product_count": 0
-  },
-  {
-   "type": "recall",
-   "id": "r277",
-   "date": "2026-12-02",
-   "undated": true,
-   "state": "VT",
-   "title": "POS flyers and warning labels",
-   "reason": "If the customer chooses not to take the flyer, the retailer must inform the customer that if the customer elects not to receive the flyer, the information contained in the flyer is available on the website for the Board.",
-   "company": null,
-   "url": "https://ccb.vermont.gov/pos-flyers-and-warning-labels",
    "reported_by": null,
    "confirmed": true,
    "closed": false,
